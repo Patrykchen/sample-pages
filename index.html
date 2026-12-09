@@ -1,321 +1,527 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>示例页面索引 · 三套配色 × 五个业务场景</title>
+<title>同花顺 AI 营销 · 配色方案</title>
 <link rel="preconnect" href="https://fonts.loli.net" crossorigin>
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-<link rel="stylesheet" href="https://fonts.loli.net/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.loli.net/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/misans@4.0.0/lib/Normal/MiSans-Regular.min.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/misans@4.0.0/lib/Normal/MiSans-Medium.min.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/misans@4.0.0/lib/Normal/MiSans-Semibold.min.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/misans@4.0.0/lib/Normal/MiSans-Bold.min.css">
 <style>
-/* ============================================================
-   ths-ai-marketing-blue — tokens extracted verbatim from preview.html
-   + locked shared primitives. Embed this whole block first.
-   ============================================================ */
-:root{
-  --font-base: "Inter", "MiSans VF", "MiSans", "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
-  --font-display: "Inter", "MiSans VF", "MiSans", "PingFang SC", "Noto Sans SC", sans-serif;
-  --font-code: "JetBrains Mono", "SF Mono", ui-monospace, monospace;
-  --fs-xs: 12px;
-  --fs-sm: 13px;
-  --fs-md: 14px;
-  --fs-lg: 16px;
-  --fs-xl: 20px;
-  --fs-2xl: 26px;
-  --fs-hero: 40px;
-  --fw-regular: 400;
-  --fw-medium: 500;
-  --fw-semibold: 600;
-  --fw-bold: 700;
-  --lh-xs: 18px;
-  --lh-sm: 20px;
-  --lh-md: 22px;
-  --lh-lg: 24px;
-  --lh-xl: 26px;
-  --lh-2xl: 28px;
-  --lh-3xl: 32px;
-  --lh-hero: 48px;
-  --space-0: 0px;
-  --space-1: 4px;
-  --space-2: 8px;
-  --space-3: 12px;
-  --space-4: 16px;
-  --space-5: 20px;
-  --space-6: 24px;
-  --space-7: 28px;
-  --space-8: 32px;
-  --space-10: 40px;
-  --space-12: 48px;
-  --space-16: 64px;
-  --radius-none: 0px;
-  --radius-xs: 6px;
-  --radius-sm: 8px;
-  --radius-md: 12px;
-  --radius-lg: 16px;
-  --radius-pill: 999px;
-  --radius-focus-inner: 14px;
-  --dur-fast: 120ms;
-  --dur-normal: 200ms;
-  --dur-slow: 300ms;
-  --dur-exit: 220ms;
-  --dur-ai: 1800ms;
-  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
-  --ease-enter: cubic-bezier(0, 0, 0.2, 1);
-  --ease-exit: cubic-bezier(0.4, 0, 1, 1);
-  --blur-glass: 20px;
-  --blur-ai: 22px;
-  --sat-glass: 165%;
-  --sat-ai: 160%;
-  --layout-max: 1440px;
-  --layout-header: 64px;
-  --layout-sidebar: 220px;
-  --c-brand: #1F6BFF;
-  --c-brand-hover: #1A52E6;
-  --c-brand-deco: #6E9BFF;
-  --c-brand-deco-alt: #5288FF;
-  --c-on-brand: #FFFFFF;
-  --c-brand-soft: rgba(31, 107, 255, 0.09);
-  --c-row-selected: rgba(31, 107, 255, 0.065);
-  --c-text: #111318;
-  --c-text-2: #4B5565;
-  --c-text-muted: #576275;
-  --c-success: #16A34A;
-  --c-warning: #D97706;
-  --c-error: #DC2626;
-  --c-canvas: radial-gradient(58% 42% at 10% 4%, rgba(167,139,250,0.12) 0%, transparent 60%), radial-gradient(56% 42% at 86% 6%, rgba(96,165,250,0.18) 0%, transparent 60%), radial-gradient(48% 38% at 72% 94%, rgba(244,196,174,0.12) 0%, transparent 60%), #EDF1F7;
-  --c-rim: linear-gradient(115deg, #D9B4F2 0%, #6E9BFF 52%, #5288FF 78%, #EFC5B2 100%);
-  --c-glow: 0 18px 40px -14px rgba(82,136,255,0.22), 0 6px 18px -8px rgba(217,180,242,0.14);
-  --c-ask-rim: rgba(31,107,255,0.16);
-  --c-prism-stage: radial-gradient(75% 68% at 50% 42%, rgba(110,155,255,0.20) 0%, rgba(217,180,242,0.12) 48%, transparent 78%), linear-gradient(180deg, #E7ECF6 0%, #DFE6F3 60%, #E8EDF7 100%);
-  --glass: rgba(255, 255, 255, 0.72);
-  --glass-nav: rgba(255, 255, 255, 0.68);
-  --glass-solid: #FFFFFF;
-  --ai-focus-glass: rgba(255, 255, 255, 0.95);
-  --ai-focus-scrim: rgba(255, 255, 255, 0.96);
-  --ai-strip-text: #161C30;
-  --ai-strip-code: rgba(22, 28, 48, 0.84);
-  --prism-frost: linear-gradient(180deg, rgba(246, 248, 253, 0.56) 0%, rgba(252, 253, 255, 0.84) 34%, rgba(255, 255, 255, 0.88) 100%);
-  --sub: rgba(15, 23, 42, 0.032);
-  --sub-hover: rgba(15, 23, 42, 0.055);
-  --table-head: rgba(15, 23, 42, 0.028);
-  --pill-bg: rgba(255, 255, 255, 0.88);
-  --ink: #14161B;
-  --ink-hover: #272B35;
-  --on-ink: #FFFFFF;
-  --hairline: rgba(15, 23, 42, 0.06);
-  --table-line: rgba(15, 23, 42, 0.085);
-  --glass-edge: rgba(15, 23, 42, 0.035);
-  --pill-edge: rgba(15, 23, 42, 0.05);
-  --shadow-glass: inset 0 1px 0 rgba(255, 255, 255, 0.78), 0 0 0 1px rgba(15, 23, 42, 0.035), 0 10px 26px -10px rgba(15, 35, 82, 0.10);
-  --shadow-nav: inset 0 1px 0 rgba(255, 255, 255, 0.78), 0 0 0 1px rgba(15, 23, 42, 0.035), 0 6px 20px -6px rgba(15, 35, 82, 0.08);
-  --error-ring: rgba(220, 38, 38, 0.22);
-  --error-bg: rgba(220, 38, 38, 0.08);
-}
-[data-theme="dark"]{
-  --c-brand: #528CFF;
-  --c-brand-hover: #7AA7FF;
-  --c-brand-deco: #7BA4FF;
-  --c-brand-deco-alt: #5F90FF;
-  --c-on-brand: #071126;
-  --c-brand-soft: rgba(82, 140, 255, 0.18);
-  --c-row-selected: rgba(82, 140, 255, 0.12);
-  --c-text: #F1F5F9;
-  --c-text-2: #A3B3C9;
-  --c-text-muted: #94A6BF;
-  --c-success: #22C55E;
-  --c-warning: #F5A524;
-  --c-error: #F87171;
-  --c-canvas: radial-gradient(58% 42% at 10% 4%, rgba(167,139,250,0.14) 0%, transparent 60%), radial-gradient(56% 42% at 86% 6%, rgba(59,130,246,0.22) 0%, transparent 60%), radial-gradient(48% 38% at 72% 94%, rgba(244,180,150,0.10) 0%, transparent 60%), #090D16;
-  --c-rim: linear-gradient(115deg, #D9B4F2 0%, #7BA4FF 52%, #5F90FF 78%, #EFC5B2 100%);
-  --c-glow: 0 20px 44px -14px rgba(82,140,255,0.28), 0 8px 22px -8px rgba(0,0,0,0.55);
-  --c-ask-rim: rgba(122,167,255,0.20);
-  --c-prism-stage: radial-gradient(75% 68% at 50% 42%, rgba(82,140,255,0.24) 0%, rgba(167,139,250,0.14) 48%, transparent 78%), linear-gradient(180deg, #161E31 0%, #111829 60%, #151D30 100%);
-  --glass: rgba(20, 26, 40, 0.66);
-  --glass-nav: rgba(20, 26, 40, 0.68);
-  --glass-solid: #141B29;
-  --ai-focus-glass: rgba(16, 22, 35, 0.94);
-  --ai-focus-scrim: rgba(16, 22, 35, 0.96);
-  --ai-strip-text: #161C30;
-  --ai-strip-code: rgba(22, 28, 48, 0.84);
-  --prism-frost: linear-gradient(180deg, rgba(16, 22, 36, 0.56) 0%, rgba(16, 22, 36, 0.84) 34%, rgba(16, 22, 36, 0.88) 100%);
-  --sub: rgba(255, 255, 255, 0.045);
-  --sub-hover: rgba(255, 255, 255, 0.085);
-  --table-head: rgba(255, 255, 255, 0.035);
-  --pill-bg: rgba(255, 255, 255, 0.10);
-  --ink: #F1F5F9;
-  --ink-hover: #DCE5F2;
-  --on-ink: #0B0E14;
-  --hairline: rgba(255, 255, 255, 0.08);
-  --table-line: rgba(255, 255, 255, 0.11);
-  --glass-edge: rgba(255, 255, 255, 0.06);
-  --pill-edge: rgba(255, 255, 255, 0.08);
-  --shadow-glass: inset 0 1px 0 rgba(255, 255, 255, 0.09), 0 0 0 1px rgba(255, 255, 255, 0.06), 0 12px 28px -10px rgba(0, 0, 0, 0.55);
-  --shadow-nav: inset 0 1px 0 rgba(255, 255, 255, 0.09), 0 0 0 1px rgba(255, 255, 255, 0.06), 0 8px 20px -6px rgba(0, 0, 0, 0.48);
-  --error-ring: rgba(248, 113, 113, 0.28);
-  --error-bg: rgba(248, 113, 113, 0.12);
-}
-/* ===== Locked shared primitives — embed verbatim, do not restyle ===== */
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;min-height:100vh;background:var(--c-canvas);background-attachment:fixed;color:var(--c-text);font-family:var(--font-base);font-size:var(--fs-md);line-height:var(--lh-md);-webkit-font-smoothing:antialiased}
-button{font-family:inherit;font-size:inherit;color:inherit;background:none;border:none;cursor:pointer}
-input,select,textarea{font-family:inherit;font-size:inherit;color:inherit}
-a{color:inherit;text-decoration:none}
-svg{display:block}
-.icon{width:16px;height:16px;fill:currentColor;flex:none}
-:focus-visible{outline:2px solid var(--c-brand);outline-offset:2px}
-::selection{background:var(--c-brand-soft)}
-.mono{font-family:var(--font-code);font-variant-numeric:tabular-nums}
-.tnum{font-variant-numeric:tabular-nums}
-.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-.glass{background:var(--glass);backdrop-filter:blur(var(--blur-glass)) saturate(var(--sat-glass));-webkit-backdrop-filter:blur(var(--blur-glass)) saturate(var(--sat-glass));box-shadow:var(--shadow-glass);border-radius:var(--radius-lg)}
-@supports not (backdrop-filter: blur(1px)){.glass{background:var(--glass-solid)}}
-.btn{height:38px;padding:0 var(--space-4);border-radius:var(--radius-pill);border:1px solid transparent;display:inline-flex;align-items:center;justify-content:center;gap:var(--space-2);font-size:var(--fs-md);font-weight:var(--fw-medium);line-height:1;white-space:nowrap;transition:background-color var(--dur-fast) var(--ease-standard),color var(--dur-fast) var(--ease-standard),transform var(--dur-fast) var(--ease-standard)}
-.btn:active{transform:scale(.98)}
-.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}
-.btn-primary{background:var(--ink);color:var(--on-ink)}
-.btn-primary:hover:not(:disabled){background:var(--ink-hover)}
-.btn-brand{background:var(--c-brand);color:var(--c-on-brand)}
-.btn-brand:hover:not(:disabled){background:var(--c-brand-hover)}
-.btn-ghost{background:var(--pill-bg);color:var(--c-text);box-shadow:0 0 0 1px var(--pill-edge)}
-.btn-ghost:hover{background:var(--sub-hover)}
-.btn-sm{height:30px;padding:0 var(--space-3);font-size:var(--fs-xs)}
-.chip{display:inline-flex;align-items:center;gap:var(--space-1);height:24px;padding:0 var(--space-3);border-radius:var(--radius-pill);font-size:var(--fs-xs);font-weight:var(--fw-medium);background:var(--c-brand-soft);color:var(--c-brand);white-space:nowrap}
-.chip.neutral{background:var(--sub);color:var(--c-text-2)}
-.status{display:inline-flex;align-items:center;gap:var(--space-1);font-size:var(--fs-xs);font-weight:var(--fw-medium);color:var(--c-text-2);white-space:nowrap}
-.status-dot{width:6px;height:6px;border-radius:50%;background:currentColor;flex:none}
-.status.ok{color:var(--c-success)}
-.status.warn{color:var(--c-warning)}
-.status.err{color:var(--c-error)}
-.status.brand{color:var(--c-brand)}
-.table-card{background:var(--glass);backdrop-filter:blur(var(--blur-glass)) saturate(var(--sat-glass));-webkit-backdrop-filter:blur(var(--blur-glass)) saturate(var(--sat-glass));box-shadow:var(--shadow-glass);border-radius:var(--radius-sm);overflow:hidden}
-@supports not (backdrop-filter: blur(1px)){.table-card{background:var(--glass-solid)}}
-table.data{width:100%;border-collapse:collapse;table-layout:fixed}
-.data thead th{height:44px;padding:var(--space-3) var(--space-4);font-size:var(--fs-xs);line-height:var(--lh-xs);font-weight:var(--fw-medium);color:var(--c-text-2);text-align:left;background:var(--table-head);border-top:1px solid var(--table-line);border-bottom:1px solid var(--table-line);white-space:nowrap}
-.data tbody td{height:52px;padding:0 var(--space-4);font-size:var(--fs-sm);line-height:var(--lh-sm);border-bottom:1px solid var(--hairline);vertical-align:middle}
-.data tbody tr:last-child td{border-bottom:0}
-.data .num{text-align:right;font-weight:var(--fw-medium);font-variant-numeric:tabular-nums}
-.ai-focus{position:relative;padding:2px;border-radius:var(--radius-lg);background:var(--c-rim);box-shadow:var(--c-glow)}
-.ai-focus-inner{border-radius:var(--radius-focus-inner);background:var(--ai-focus-glass);backdrop-filter:blur(var(--blur-ai)) saturate(var(--sat-ai));-webkit-backdrop-filter:blur(var(--blur-ai)) saturate(var(--sat-ai));overflow:hidden}
-.ai-focus-strip{height:26px;display:flex;align-items:center;justify-content:space-between;gap:var(--space-3);padding:0 var(--space-4);background:var(--c-rim);color:var(--ai-strip-text);font-size:var(--fs-xs);font-weight:var(--fw-medium)}
-.ai-focus-strip .mono{color:var(--ai-strip-code)}
-@media (prefers-reduced-motion: reduce){*,*::before,*::after{transition-duration:1ms !important;animation-duration:1ms !important;animation-iteration-count:1 !important;scroll-behavior:auto !important}}
-
-.idx-wrap{max-width:1240px;margin:0 auto;padding:48px 32px 64px}
-.idx-top{display:flex;align-items:flex-start;justify-content:space-between;gap:24px;padding-bottom:28px;border-bottom:1px solid var(--hairline)}
-.idx-brand{display:flex;align-items:center;gap:12px}
-.idx-mark{width:36px;height:36px;border-radius:var(--radius-sm);background:var(--c-rim);display:grid;place-items:center;color:var(--ai-strip-text)}
-.idx-mark svg{width:20px;height:20px;fill:currentColor}
-.idx-brand h1{font-family:var(--font-display);font-size:var(--fs-xl);line-height:var(--lh-2xl);font-weight:var(--fw-semibold);letter-spacing:-.015em;margin:0}
-.idx-brand p{margin:4px 0 0;font-size:var(--fs-xs);line-height:var(--lh-xs);color:var(--c-text-muted)}
-.idx-tools{display:flex;align-items:center;gap:8px}
-.idx-meta{font-size:var(--fs-xs);color:var(--c-text-muted)}
-.idx-row{margin-top:32px}
-.idx-rowhead{display:flex;align-items:baseline;gap:12px;margin-bottom:12px}
-.idx-dot{width:8px;height:8px;border-radius:50%;flex:none}
-.idx-rowhead h2{font-size:var(--fs-lg);line-height:var(--lh-lg);font-weight:var(--fw-semibold);letter-spacing:-.01em;margin:0}
-.idx-rowhead span{font-size:var(--fs-xs);color:var(--c-text-muted)}
-.idx-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
-.idx-card{display:flex;flex-direction:column;gap:12px;padding:16px;border-radius:var(--radius-md);background:var(--glass);backdrop-filter:blur(var(--blur-glass)) saturate(var(--sat-glass));-webkit-backdrop-filter:blur(var(--blur-glass)) saturate(var(--sat-glass));box-shadow:var(--shadow-glass);transition:transform var(--dur-fast) var(--ease-standard),background-color var(--dur-fast) var(--ease-standard)}
-.idx-card:hover{transform:translateY(-2px);background:var(--pill-bg)}
-.idx-card:active{transform:scale(.99)}
-.idx-card-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
-.idx-num{font-family:var(--font-code);font-size:var(--fs-xs);font-weight:var(--fw-medium);color:var(--c-text-muted)}
-.idx-card svg.arr{width:16px;height:16px;fill:var(--c-text-muted);transition:fill var(--dur-fast) var(--ease-standard)}
-.idx-card:hover svg.arr{fill:var(--c-brand)}
-.idx-card h3{font-size:var(--fs-md);line-height:var(--lh-md);font-weight:var(--fw-medium);margin:0}
-.idx-card p{font-size:var(--fs-xs);line-height:var(--lh-xs);color:var(--c-text-2);margin:0;min-height:36px}
-.idx-tag{font-size:12px;line-height:16px;color:var(--c-text-muted);margin-top:auto}
-@supports not (backdrop-filter: blur(1px)){.idx-card{background:var(--glass-solid)}}
-@media (max-width:1024px){.idx-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media (max-width:768px){.idx-wrap{padding:24px 16px 48px}.idx-grid{grid-template-columns:1fr 1fr}.idx-top{flex-direction:column}}
+  :root {
+    color-scheme: light;
+    --canvas: #f6f7f9;
+    --surface: #fff;
+    --text: #14161b;
+    --muted: #505969;
+    --line: #dbe0e8;
+    --focus: #1757ce;
+    --veil: rgba(12, 17, 27, .72);
+    --font: Inter, MiSans, "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+    --mono: "JetBrains Mono", ui-monospace, monospace;
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --canvas: #10141c;
+    --surface: #191f2a;
+    --text: #f0f3f8;
+    --muted: #b4bece;
+    --line: #384253;
+    --focus: #9cbbff;
+    --veil: rgba(0, 0, 0, .77);
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  body { margin: 0; background: var(--canvas); color: var(--text); font: 400 16px/1.55 var(--font); }
+  button { font: inherit; }
+  button, a { -webkit-tap-highlight-color: transparent; }
+  a { color: inherit; }
+  :focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+  [hidden] { display: none !important; }
+  .wrap { width: min(100%, 1232px); margin-inline: auto; padding: 0 32px 64px; }
+  .masthead {
+    min-height: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    border-bottom: 1px solid var(--line);
+    font-size: .875rem;
+    font-weight: 600;
+  }
+  .control {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 13px;
+    border: 1px solid var(--line);
+    border-radius: 7px;
+    background: var(--surface);
+    color: var(--text);
+    font-size: .875rem;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  .control:hover { background: var(--canvas); }
+  .control:disabled { color: var(--muted); cursor: default; }
+  .intro { padding-block: clamp(28px, 5vw, 56px) 24px; }
+  .intro h1 { margin: 0; font-size: clamp(2rem, 5vw, 3.625rem); line-height: 1.12; letter-spacing: -.045em; }
+  .intro p { margin: 10px 0 0; color: var(--muted); }
+  .options {
+    min-inline-size: 0;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    padding: 0;
+    margin: 0;
+    border: 0;
+  }
+  [data-scheme="blue"] {
+    --brand: #1f6bff;
+    --accent: #1757ce;
+    --banner: #101f3e;
+    --swatches: linear-gradient(90deg, #1f6bff 40%, #1a52e6 40% 60%, #6e9bff 60% 80%, #528cff 80%);
+    --pattern: repeating-linear-gradient(90deg, transparent 0 21px, #78a5ff40 21px 22px),
+      repeating-linear-gradient(0deg, transparent 0 21px, #78a5ff40 21px 22px);
+  }
+  [data-scheme="orange"] {
+    --brand: #d44000;
+    --accent: #b63600;
+    --banner: #3b190d;
+    --swatches: linear-gradient(90deg, #d44000 40%, #c93d10 40% 60%, #e64800 60% 80%, #ff7438 80%);
+    --pattern: repeating-linear-gradient(125deg, transparent 0 15px, #ff92534d 15px 17px, transparent 17px 23px, #ff925326 23px 30px);
+  }
+  [data-scheme="coral"] {
+    --brand: #e02448;
+    --accent: #bd1c3b;
+    --banner: #3b1020;
+    --swatches: linear-gradient(90deg, #e02448 40%, #c2193a 40% 60%, #ff385c 60% 80%, #ff6b85 80%);
+    --pattern: repeating-radial-gradient(ellipse at 96% 105%, transparent 0 13px, #ff8ba558 14px 15px, transparent 16px 24px);
+  }
+  [data-theme="dark"] [data-scheme="blue"] { --accent: #9cbbff; }
+  [data-theme="dark"] [data-scheme="orange"] { --accent: #ffac88; }
+  [data-theme="dark"] [data-scheme="coral"] { --accent: #ffa0b2; }
+  .option {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--surface);
+  }
+  .option[data-active] { border-color: var(--accent); }
+  .pick-banner {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    align-items: center;
+    min-height: 92px;
+    margin: 0;
+    padding: 16px 20px;
+    overflow: hidden;
+    border-radius: 11px 11px 0 0;
+    background: var(--banner);
+    color: #fff;
+  }
+  .pick-banner::before {
+    position: absolute;
+    z-index: -1;
+    inset: 0 0 0 30%;
+    background: var(--pattern);
+    mask-image: linear-gradient(90deg, transparent, #000 62%);
+    content: "";
+  }
+  .pick-name, .pick-english { display: block; }
+  .pick-name { font-size: clamp(1.5rem, 2.5vw, 2.125rem); font-weight: 700; line-height: 1.1; }
+  .pick-english { margin-top: 5px; font-size: .875rem; font-weight: 500; }
+  .pick-body { flex: 1; padding: 15px 16px 12px; }
+  .pick-position { display: block; font-size: 1.0625rem; font-weight: 700; }
+  .pick-description { display: block; margin-top: 3px; color: var(--muted); font-size: .875rem; }
+  .palette { display: flex; align-items: center; gap: 10px; margin-top: 12px; }
+  .swatches { flex: 1; height: 8px; border-radius: 2px; background: var(--swatches); }
+  .hex { color: var(--accent); font: 500 .75rem/1 var(--mono); }
+  .vi-trigger {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 12px;
+    margin: 0 16px 16px;
+    min-height: 44px;
+    padding: 8px;
+    border: 1px solid var(--line);
+    border-radius: 7px;
+    color: var(--text);
+    background: var(--canvas);
+    font-size: .875rem;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .vi-trigger:hover { border-color: var(--accent); }
+  .vi-trigger img { display: block; width: 100%; height: 62px; object-fit: cover; object-position: center top; border-radius: 3px; }
+  .vi-action { padding-inline: 3px; white-space: nowrap; }
+  .vi-action span { margin-left: 4px; color: var(--accent); }
+  .example-jump {
+    gap: 8px;
+    margin: 0 16px 8px;
+    border-color: var(--accent);
+    background: var(--accent);
+    color: var(--surface);
+  }
+  .example-jump:hover {
+    background: var(--canvas);
+    color: var(--accent);
+  }
+  .examples { margin-top: 32px; scroll-margin-top: 12px; }
+  .examples-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    padding-bottom: 12px;
+  }
+  .examples-header h2 { margin: 0; font-size: 1.375rem; }
+  .scheme-switch { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+  .scheme-switch-label { color: var(--muted); font-size: .875rem; white-space: nowrap; }
+  .scheme-tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+  .scheme-tab { padding-inline: 10px; white-space: nowrap; }
+  .scheme-tab[aria-selected="true"] {
+    border-color: var(--accent);
+    background: var(--accent);
+    color: var(--surface);
+  }
+  .example-panel { padding-top: 12px; border-top: 2px solid var(--accent); scroll-margin-top: 12px; }
+  .example-panel + .example-panel { margin-top: 20px; }
+  .examples[data-active] .example-panel { margin-top: 0; }
+  .example-panel h3 { margin: 0 0 12px; color: var(--accent); font-size: 1rem; }
+  .example-list { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 0; padding: 0; list-style: none; }
+  .example-list a {
+    display: flex;
+    min-height: 100%;
+    flex-direction: column;
+    gap: 5px;
+    padding: 12px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--surface);
+    text-decoration: none;
+  }
+  .example-list a:hover { border-color: var(--accent); }
+  .example-name { display: flex; justify-content: space-between; gap: 6px; font-weight: 600; font-size: .875rem; }
+  .example-arrow { color: var(--accent); }
+  .example-copy { color: var(--muted); font-size: .8125rem; }
+  .vi-dialog {
+    width: min(940px, calc(100% - 24px));
+    max-width: none;
+    max-height: none;
+    height: min(90dvh, 1040px);
+    margin: auto;
+    padding: 0;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--surface);
+    color: var(--text);
+  }
+  .vi-dialog[open] { display: flex; flex-direction: column; }
+  .vi-dialog::backdrop { background: var(--veil); }
+  html:has(.vi-dialog[open]) { overflow: hidden; }
+  .vi-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 8px 12px;
+    border-bottom: 1px solid var(--line);
+  }
+  .vi-header h2 { margin: 0; font-size: 1rem; }
+  .vi-tools { display: flex; gap: 8px; }
+  .vi-scroll { min-height: 0; flex: 1; overflow: auto; overscroll-behavior: contain; }
+  .vi-scroll:focus-visible { outline-offset: -3px; }
+  .vi-scroll img { display: block; width: 100%; height: auto; }
+  .vi-scroll.is-zoomed img { width: max(100%, 1200px); }
+  .vi-status { margin: 0; padding: 16px; color: var(--muted); }
+  @media (max-width: 950px) {
+    .example-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+  @media (max-width: 760px) {
+    .wrap { padding-inline: 16px; }
+    .options { grid-template-columns: 1fr; gap: 14px; }
+    .pick-banner { min-height: 62px; padding: 10px 16px; }
+    .pick-name, .pick-english { display: inline; }
+    .pick-english { margin-inline-start: 8px; }
+    .pick-body { padding-block: 10px; }
+    .palette { margin-top: 8px; }
+    .vi-trigger { margin-bottom: 10px; padding: 5px; }
+    .vi-trigger img { height: 32px; }
+    .examples-header { align-items: flex-start; flex-direction: column; }
+    .example-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 360px) {
+    .example-list { grid-template-columns: 1fr; }
+  }
 </style>
 </head>
 <body>
-<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
-<symbol id="i-sparkle" viewBox="0 0 256 256"><path d="M197.58,129.06,146,110l-19-51.62a15.92,15.92,0,0,0-29.88,0L78,110l-51.62,19a15.92,15.92,0,0,0,0,29.88L78,178l19,51.62a15.92,15.92,0,0,0,29.88,0L146,178l51.62-19a15.92,15.92,0,0,0,0-29.88ZM137,164.22a8,8,0,0,0-4.74,4.74L112,223.85,91.78,169A8,8,0,0,0,87,164.22L32.15,144,87,123.78A8,8,0,0,0,91.78,119L112,64.15,132.22,119a8,8,0,0,0,4.74,4.74L191.85,144ZM144,40a8,8,0,0,1,8-8h16V16a8,8,0,0,1,16,0V32h16a8,8,0,0,1,0,16H184V64a8,8,0,0,1-16,0V48H152A8,8,0,0,1,144,40ZM248,88a8,8,0,0,1-8,8h-8v8a8,8,0,0,1-16,0V96h-8a8,8,0,0,1,0-16h8V72a8,8,0,0,1,16,0v8h8A8,8,0,0,1,248,88Z"/></symbol>
-<symbol id="i-arrow-up-right" viewBox="0 0 256 256"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></symbol>
-<symbol id="i-sun" viewBox="0 0 256 256"><path d="M120,40V16a8,8,0,0,1,16,0V40a8,8,0,0,1-16,0Zm72,88a64,64,0,1,1-64-64A64.07,64.07,0,0,1,192,128Zm-16,0a48,48,0,1,0-48,48A48.05,48.05,0,0,0,176,128ZM58.34,69.66A8,8,0,0,0,69.66,58.34l-16-16A8,8,0,0,0,42.34,53.66Zm0,116.68-16,16a8,8,0,0,0,11.32,11.32l16-16a8,8,0,0,0-11.32-11.32ZM192,72a8,8,0,0,0,5.66-2.34l16-16a8,8,0,0,0-11.32-11.32l-16,16A8,8,0,0,0,192,72Zm5.66,114.34a8,8,0,0,0-11.32,11.32l16,16a8,8,0,0,0,11.32-11.32ZM48,128a8,8,0,0,0-8-8H16a8,8,0,0,0,0,16H40A8,8,0,0,0,48,128Zm80,80a8,8,0,0,0-8,8v24a8,8,0,0,0,16,0V216A8,8,0,0,0,128,208Zm112-88H216a8,8,0,0,0,0,16h24a8,8,0,0,0,0-16Z"/></symbol>
-<symbol id="i-moon" viewBox="0 0 256 256"><path d="M233.54,142.23a8,8,0,0,0-8-2,88.08,88.08,0,0,1-109.8-109.8,8,8,0,0,0-10-10,104.84,104.84,0,0,0-52.91,37A104,104,0,0,0,136,224a103.09,103.09,0,0,0,62.52-20.88,104.84,104.84,0,0,0,37-52.91A8,8,0,0,0,233.54,142.23ZM188.9,190.34A88,88,0,0,1,65.66,67.11a89,89,0,0,1,31.4-26A106,106,0,0,0,96,56,104.11,104.11,0,0,0,200,160a106,106,0,0,0,14.92-1.06A89,89,0,0,1,188.9,190.34Z"/></symbol>
-</svg>
-
-<div class="idx-wrap">
-  <header class="idx-top">
-    <div class="idx-brand">
-      <div class="idx-mark"><svg aria-hidden="true"><use href="#i-sparkle"/></svg></div>
-      <div>
-        <h1>示例页面索引</h1>
-        <p>同花顺 AI 营销设计体系 · 3 套锁定制品 × 5 个业务场景 · 15 个单文件示例页</p>
-      </div>
-    </div>
-    <div class="idx-tools">
-      <span class="idx-meta">1440px · 可离线打开</span>
-      <button class="btn btn-ghost btn-sm" id="themeToggle" type="button" aria-pressed="false">
-        <svg class="icon" style="width:14px;height:14px;fill:currentColor" aria-hidden="true"><use href="#i-moon" id="themeIcon"/></svg>
-        <span id="themeLabel">深色</span>
-      </button>
-    </div>
+<div class="wrap">
+  <header class="masthead">
+    <span>同花顺 AI 营销视觉体系</span>
+    <button class="control" id="theme-toggle" type="button" aria-pressed="false">深色模式</button>
   </header>
 
-  <section class="idx-row">
-    <div class="idx-rowhead"><span class="idx-dot" style="background:#1F6BFF"></span><h2>蓝 · Atmospheric</h2><span>冷静理性，数据先行</span></div>
-    <div class="idx-grid">
-      <a class="idx-card" href="blue/01-juliang-overview.html"><div class="idx-card-top"><span class="idx-num">01</span><svg class="arr" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></div><h3>巨量营销 · 投放工作台</h3><p>账户余额条、待处理单据、6 项分时 KPI 与 AI 账户诊断。</p><span class="idx-tag">默认浅色</span></a>
-      <a class="idx-card" href="blue/02-libtv-gallery.html"><div class="idx-card-top"><span class="idx-num">02</span><svg class="arr" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></div><h3>LibTV · 创作精选</h3><p>分类 Tab、4 列 16:9 画廊与 AI 生成同款抽屉。</p><span class="idx-tag">默认深色</span></a>
-      <a class="idx-card" href="blue/03-chanmama-kol.html"><div class="idx-card-top"><span class="idx-num">03</span><svg class="arr" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></div><h3>蝉妈妈 · 达人数据</h3><p>5 宫格快捷入口、硬朗数据表与 30 日趋势线。</p><span class="idx-tag">默认浅色</span></a>
-      <a class="idx-card" href="blue/04-jichuang-inspiration.html"><div class="idx-card-top"><span class="idx-num">04</span><svg class="arr" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></div><h3>即创 · AI 灵感广场</h3><p>主推 Banner、6 列 3:4 素材墙与六态生成面板。</p><span class="idx-tag">默认深色</span></a>
-      <a class="idx-card" href="blue/05-miaosi-studio.html"><div class="idx-card-top"><span class="idx-num">05</span><svg class="arr" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></div><h3>腾讯妙思 · 创意中心</h3><p>居中 Hero、三栏能力大卡与生成弹窗。</p><span class="idx-tag">默认浅色</span></a>
+  <main>
+    <div class="intro">
+      <h1>三套配色方案</h1>
+      <p>在同样的五个业务场景中对比三套配色。</p>
     </div>
-  </section>
 
-  <section class="idx-row">
-    <div class="idx-rowhead"><span class="idx-dot" style="background:#D44000"></span><h2>橙 · EmberGlow</h2><span>深橙承载操作，活力橙只做氛围</span></div>
-    <div class="idx-grid">
-      <a class="idx-card" href="orange/01-juliang-overview.html"><div class="idx-card-top"><span class="idx-num">01</span><svg class="arr" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></div><h3>巨量营销 · 投放工作台</h3><p>账户余额条、待处理单据、6 项分时 KPI 与 AI 账户诊断。</p><span class="idx-tag">默认浅色</span></a>
-      <a class="idx-card" href="orange/02-libtv-gallery.html"><div class="idx-card-top"><span class="idx-num">02</span><svg class="arr" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></div><h3>LibTV · 创作精选</h3><p>分类 Tab、4 列 16:9 画廊与 AI 生成同款抽屉。</p><span class="idx-tag">默认深色</span></a>
-      <a class="idx-card" href="orange/03-chanmama-kol.html"><div class="idx-card-top"><span class="idx-num">03</span><svg class="arr" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></div><h3>蝉妈妈 · 达人数据</h3><p>5 宫格快捷入口、硬朗数据表与 30 日趋势线。</p><span class="idx-tag">默认浅色</span></a>
-      <a class="idx-card" href="orange/04-jichuang-inspiration.html"><div class="idx-card-top"><span class="idx-num">04</span><svg class="arr" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></div><h3>即创 · AI 灵感广场</h3><p>主推 Banner、6 列 3:4 素材墙与六态生成面板。</p><span class="idx-tag">默认深色</span></a>
-      <a class="idx-card" href="orange/05-miaosi-studio.html"><div class="idx-card-top"><span class="idx-num">05</span><svg class="arr" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></div><h3>腾讯妙思 · 创意中心</h3><p>居中 Hero、三栏能力大卡与生成弹窗。</p><span class="idx-tag">默认浅色</span></a>
+    <div class="options">
+      <article class="option" data-scheme="blue">
+        <h2 class="pick-banner"><span><span class="pick-name">蓝</span><span class="pick-english" lang="en">Atmospheric</span></span></h2>
+        <div class="pick-body">
+          <span class="pick-position">专业信任</span>
+          <span class="pick-description">冷静克制，突出数据和决策信息。</span>
+          <span class="palette" aria-hidden="true"><span class="swatches"></span><span class="hex">#1F6BFF</span></span>
+        </div>
+        <a class="control example-jump" href="#examples-blue">查看蓝色示例 <span aria-hidden="true">↓</span></a>
+        <a class="vi-trigger" href="assets/vi/blue.png" aria-label="放大蓝色 Atmospheric VI">
+          <img src="assets/vi/blue-preview.webp" width="900" height="540" alt="">
+          <span class="vi-action">放大 VI<span aria-hidden="true">↗</span></span>
+        </a>
+      </article>
+      <article class="option" data-scheme="orange">
+        <h2 class="pick-banner"><span><span class="pick-name">橙</span><span class="pick-english" lang="en">EmberGlow</span></span></h2>
+        <div class="pick-body">
+          <span class="pick-position">增长行动</span>
+          <span class="pick-description">深橙突出关键操作，亮橙增加活力。</span>
+          <span class="palette" aria-hidden="true"><span class="swatches"></span><span class="hex">#D44000</span></span>
+        </div>
+        <a class="control example-jump" href="#examples-orange">查看橙色示例 <span aria-hidden="true">↓</span></a>
+        <a class="vi-trigger" href="assets/vi/orange.png" aria-label="放大橙色 EmberGlow VI">
+          <img src="assets/vi/orange-preview.webp" width="900" height="540" alt="">
+          <span class="vi-action">放大 VI<span aria-hidden="true">↗</span></span>
+        </a>
+      </article>
+      <article class="option" data-scheme="coral">
+        <h2 class="pick-banner"><span><span class="pick-name">珊瑚红</span><span class="pick-english" lang="en">Coral</span></span></h2>
+        <div class="pick-body">
+          <span class="pick-position">创意表达</span>
+          <span class="pick-description">鲜明温润，突出内容与 AI 推荐。</span>
+          <span class="palette" aria-hidden="true"><span class="swatches"></span><span class="hex">#E02448</span></span>
+        </div>
+        <a class="control example-jump" href="#examples-coral">查看珊瑚红示例 <span aria-hidden="true">↓</span></a>
+        <a class="vi-trigger" href="assets/vi/coral.png" aria-label="放大珊瑚红 Coral VI">
+          <img src="assets/vi/coral-preview.webp" width="900" height="540" alt="">
+          <span class="vi-action">放大 VI<span aria-hidden="true">↗</span></span>
+        </a>
+      </article>
     </div>
-  </section>
 
-  <section class="idx-row">
-    <div class="idx-rowhead"><span class="idx-dot" style="background:#E02448"></span><h2>珊瑚红 · Coral</h2><span>状态永远图标 + 文字双保险</span></div>
-    <div class="idx-grid">
-      <a class="idx-card" href="coral/01-juliang-overview.html"><div class="idx-card-top"><span class="idx-num">01</span><svg class="arr" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></div><h3>巨量营销 · 投放工作台</h3><p>账户余额条、待处理单据、6 项分时 KPI 与 AI 账户诊断。</p><span class="idx-tag">默认浅色</span></a>
-      <a class="idx-card" href="coral/02-libtv-gallery.html"><div class="idx-card-top"><span class="idx-num">02</span><svg class="arr" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></div><h3>LibTV · 创作精选</h3><p>分类 Tab、4 列 16:9 画廊与 AI 生成同款抽屉。</p><span class="idx-tag">默认深色</span></a>
-      <a class="idx-card" href="coral/03-chanmama-kol.html"><div class="idx-card-top"><span class="idx-num">03</span><svg class="arr" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></div><h3>蝉妈妈 · 达人数据</h3><p>5 宫格快捷入口、硬朗数据表与 30 日趋势线。</p><span class="idx-tag">默认浅色</span></a>
-      <a class="idx-card" href="coral/04-jichuang-inspiration.html"><div class="idx-card-top"><span class="idx-num">04</span><svg class="arr" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></div><h3>即创 · AI 灵感广场</h3><p>主推 Banner、6 列 3:4 素材墙与六态生成面板。</p><span class="idx-tag">默认深色</span></a>
-      <a class="idx-card" href="coral/05-miaosi-studio.html"><div class="idx-card-top"><span class="idx-num">05</span><svg class="arr" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></div><h3>腾讯妙思 · 创意中心</h3><p>居中 Hero、三栏能力大卡与生成弹窗。</p><span class="idx-tag">默认浅色</span></a>
-    </div>
-  </section>
-
-  <footer class="idx-row" style="border-top:1px solid var(--hairline);padding-top:20px;margin-top:40px">
-    <p class="idx-meta" style="margin:0">按 skill-design-system · build-page 流程生成；每页为单文件，含浅/深色切换与返回索引入口。示例数据仅用于版式演示。</p>
-  </footer>
+    <section class="examples" id="examples" aria-labelledby="examples-title">
+      <header class="examples-header">
+        <h2 id="examples-title">业务示例</h2>
+        <div class="scheme-switch" id="scheme-switch" hidden>
+          <span class="scheme-switch-label" id="scheme-switch-label">切换方案</span>
+          <div class="scheme-tabs" id="scheme-tabs" role="tablist" aria-labelledby="scheme-switch-label">
+            <button class="control scheme-tab" type="button" role="tab" id="tab-blue" data-scheme="blue" aria-controls="examples-blue">蓝色</button>
+            <button class="control scheme-tab" type="button" role="tab" id="tab-orange" data-scheme="orange" aria-controls="examples-orange">橙色</button>
+            <button class="control scheme-tab" type="button" role="tab" id="tab-coral" data-scheme="coral" aria-controls="examples-coral">珊瑚红</button>
+          </div>
+        </div>
+      </header>
+      <section class="example-panel" data-scheme="blue" id="examples-blue" aria-labelledby="examples-blue-title">
+        <h3 id="examples-blue-title">蓝色</h3>
+        <ul class="example-list">
+          <li><a href="blue/01-juliang-overview.html"><span class="example-name">巨量营销 · 投放工作台 <span class="example-arrow" aria-hidden="true">↗</span></span><span class="example-copy">账户余额、分时指标与 AI 账户诊断</span></a></li>
+          <li><a href="blue/02-libtv-gallery.html"><span class="example-name">LibTV · 创作精选 <span class="example-arrow" aria-hidden="true">↗</span></span><span class="example-copy">分类画廊与 AI 生成同款</span></a></li>
+          <li><a href="blue/03-chanmama-kol.html"><span class="example-name">蝉妈妈 · 达人数据 <span class="example-arrow" aria-hidden="true">↗</span></span><span class="example-copy">达人数据表与 30 日趋势</span></a></li>
+          <li><a href="blue/04-jichuang-inspiration.html"><span class="example-name">即创 · AI 灵感广场 <span class="example-arrow" aria-hidden="true">↗</span></span><span class="example-copy">素材墙与 AI 生成面板</span></a></li>
+          <li><a href="blue/05-miaosi-studio.html"><span class="example-name">腾讯妙思 · 创意中心 <span class="example-arrow" aria-hidden="true">↗</span></span><span class="example-copy">创意工具与生成弹窗</span></a></li>
+        </ul>
+      </section>
+      <section class="example-panel" data-scheme="orange" id="examples-orange" aria-labelledby="examples-orange-title">
+        <h3 id="examples-orange-title">橙色</h3>
+        <ul class="example-list">
+          <li><a href="orange/01-juliang-overview.html"><span class="example-name">巨量营销 · 投放工作台 <span class="example-arrow" aria-hidden="true">↗</span></span><span class="example-copy">账户余额、分时指标与 AI 账户诊断</span></a></li>
+          <li><a href="orange/02-libtv-gallery.html"><span class="example-name">LibTV · 创作精选 <span class="example-arrow" aria-hidden="true">↗</span></span><span class="example-copy">分类画廊与 AI 生成同款</span></a></li>
+          <li><a href="orange/03-chanmama-kol.html"><span class="example-name">蝉妈妈 · 达人数据 <span class="example-arrow" aria-hidden="true">↗</span></span><span class="example-copy">达人数据表与 30 日趋势</span></a></li>
+          <li><a href="orange/04-jichuang-inspiration.html"><span class="example-name">即创 · AI 灵感广场 <span class="example-arrow" aria-hidden="true">↗</span></span><span class="example-copy">素材墙与 AI 生成面板</span></a></li>
+          <li><a href="orange/05-miaosi-studio.html"><span class="example-name">腾讯妙思 · 创意中心 <span class="example-arrow" aria-hidden="true">↗</span></span><span class="example-copy">创意工具与生成弹窗</span></a></li>
+        </ul>
+      </section>
+      <section class="example-panel" data-scheme="coral" id="examples-coral" aria-labelledby="examples-coral-title">
+        <h3 id="examples-coral-title">珊瑚红</h3>
+        <ul class="example-list">
+          <li><a href="coral/01-juliang-overview.html"><span class="example-name">巨量营销 · 投放工作台 <span class="example-arrow" aria-hidden="true">↗</span></span><span class="example-copy">账户余额、分时指标与 AI 账户诊断</span></a></li>
+          <li><a href="coral/02-libtv-gallery.html"><span class="example-name">LibTV · 创作精选 <span class="example-arrow" aria-hidden="true">↗</span></span><span class="example-copy">分类画廊与 AI 生成同款</span></a></li>
+          <li><a href="coral/03-chanmama-kol.html"><span class="example-name">蝉妈妈 · 达人数据 <span class="example-arrow" aria-hidden="true">↗</span></span><span class="example-copy">达人数据表与 30 日趋势</span></a></li>
+          <li><a href="coral/04-jichuang-inspiration.html"><span class="example-name">即创 · AI 灵感广场 <span class="example-arrow" aria-hidden="true">↗</span></span><span class="example-copy">素材墙与 AI 生成面板</span></a></li>
+          <li><a href="coral/05-miaosi-studio.html"><span class="example-name">腾讯妙思 · 创意中心 <span class="example-arrow" aria-hidden="true">↗</span></span><span class="example-copy">创意工具与生成弹窗</span></a></li>
+        </ul>
+      </section>
+    </section>
+  </main>
 </div>
 
+<dialog class="vi-dialog" id="vi-dialog" aria-labelledby="vi-title">
+  <header class="vi-header">
+    <h2 id="vi-title">VI 原图</h2>
+    <div class="vi-tools">
+      <button class="control" id="vi-zoom" type="button" aria-pressed="false">放大细读</button>
+      <form method="dialog"><button class="control" type="submit" autofocus>关闭</button></form>
+    </div>
+  </header>
+  <div class="vi-scroll" id="vi-scroll" role="region" aria-label="VI 原图滚动区域" tabindex="0">
+    <img id="vi-image" width="1800" height="5120" alt="" hidden>
+    <p class="vi-status" id="vi-status" role="status" hidden></p>
+  </div>
+</dialog>
+
 <script>
-(function () {
-  var root = document.documentElement;
-  var btn = document.getElementById('themeToggle');
-  var label = document.getElementById('themeLabel');
-  var icon = document.getElementById('themeIcon');
-  function apply(mode) {
-    root.dataset.theme = mode;
-    var dark = mode === 'dark';
-    btn.setAttribute('aria-pressed', String(dark));
-    label.textContent = dark ? '浅色' : '深色';
-    icon.setAttribute('href', dark ? '#i-sun' : '#i-moon');
-  }
-  btn.addEventListener('click', function () {
-    apply(root.dataset.theme === 'dark' ? 'light' : 'dark');
+  const themeToggle = document.getElementById('theme-toggle');
+  themeToggle.addEventListener('click', () => {
+    const dark = document.documentElement.dataset.theme !== 'dark';
+    document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+    themeToggle.setAttribute('aria-pressed', String(dark));
   });
-})();
+
+  const examples = document.getElementById('examples');
+  const schemeTabs = document.getElementById('scheme-tabs');
+  const tabs = Array.from(schemeTabs.querySelectorAll('[role="tab"]'));
+  const panels = Array.from(examples.querySelectorAll('.example-panel'));
+  const schemeCards = document.querySelectorAll('.option');
+  const storageKey = 'sample-pages:scheme';
+
+  function selectTab(tab) {
+    const scheme = tab.dataset.scheme;
+    examples.dataset.active = scheme;
+    for (const item of tabs) {
+      const active = item === tab;
+      item.setAttribute('aria-selected', String(active));
+      item.tabIndex = active ? 0 : -1;
+    }
+    for (const panel of panels) {
+      panel.hidden = panel.dataset.scheme !== scheme;
+    }
+    for (const card of schemeCards) {
+      card.toggleAttribute('data-active', card.dataset.scheme === scheme);
+    }
+    try {
+      sessionStorage.setItem(storageKey, scheme);
+    } catch {
+      // The preview can switch even when browser storage is unavailable.
+    }
+  }
+
+  function tabFromHash() {
+    return tabs.find(tab => `#${tab.getAttribute('aria-controls')}` === location.hash);
+  }
+
+  let previous;
+  try {
+    previous = sessionStorage.getItem(storageKey);
+  } catch {
+    // A fresh preview uses the first tab.
+  }
+  for (const panel of panels) {
+    const tab = tabs.find(item => item.getAttribute('aria-controls') === panel.id);
+    panel.setAttribute('role', 'tabpanel');
+    panel.setAttribute('aria-labelledby', tab.id);
+    panel.querySelector('h3').hidden = true;
+  }
+  selectTab(tabFromHash() || tabs.find(tab => tab.dataset.scheme === previous) || tabs[0]);
+  document.getElementById('scheme-switch').hidden = false;
+
+  for (const tab of tabs) {
+    tab.addEventListener('click', () => selectTab(tab));
+  }
+  schemeTabs.addEventListener('keydown', event => {
+    const index = tabs.indexOf(event.target);
+    if (index === -1) return;
+    let next;
+    switch (event.key) {
+      case 'ArrowRight': next = tabs[(index + 1) % tabs.length]; break;
+      case 'ArrowLeft': next = tabs[(index + tabs.length - 1) % tabs.length]; break;
+      case 'Home': next = tabs[0]; break;
+      case 'End': next = tabs[tabs.length - 1]; break;
+      default: return;
+    }
+    event.preventDefault();
+    selectTab(next);
+    next.focus();
+  });
+  window.addEventListener('hashchange', () => {
+    const tab = tabFromHash();
+    if (tab) {
+      selectTab(tab);
+      examples.scrollIntoView({ block: 'start' });
+    }
+  });
+  for (const link of document.querySelectorAll('.example-jump')) {
+    link.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      const tab = tabs.find(item => `#${item.getAttribute('aria-controls')}` === link.hash);
+      selectTab(tab);
+      tab.focus({ preventScroll: true });
+      examples.scrollIntoView({ block: 'start' });
+    });
+  }
+
+  const dialog = document.getElementById('vi-dialog');
+  const viTitle = document.getElementById('vi-title');
+  const viImage = document.getElementById('vi-image');
+  const viStatus = document.getElementById('vi-status');
+  const viScroll = document.getElementById('vi-scroll');
+  const viZoom = document.getElementById('vi-zoom');
+  let opener;
+
+  function setZoom(zoomed) {
+    viScroll.classList.toggle('is-zoomed', zoomed);
+    viZoom.setAttribute('aria-pressed', String(zoomed));
+    if (!zoomed) viScroll.scrollLeft = 0;
+  }
+
+  viZoom.addEventListener('click', () => {
+    setZoom(viZoom.getAttribute('aria-pressed') !== 'true');
+  });
+  viImage.addEventListener('load', () => {
+    viStatus.hidden = true;
+    viImage.hidden = false;
+    viZoom.disabled = false;
+  });
+  viImage.addEventListener('error', () => {
+    viStatus.textContent = '图片加载失败。关闭窗口后可重新打开。';
+  });
+  dialog.addEventListener('close', () => opener?.focus({ preventScroll: true }));
+
+  if (typeof dialog.showModal === 'function') {
+    for (const link of document.querySelectorAll('.vi-trigger')) {
+      link.setAttribute('aria-haspopup', 'dialog');
+      link.addEventListener('click', event => {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        opener = link;
+        const name = link.closest('.option').querySelector('.pick-name').textContent;
+        viTitle.textContent = `${name} · VI 原图`;
+        viImage.alt = `${name}方案的简版 VI，涵盖设计风格、浅深模式、品牌色、语义色、字体和交互规范`;
+        setZoom(false);
+        if (viImage.src !== link.href || !viImage.naturalWidth) {
+          viZoom.disabled = true;
+          viImage.hidden = true;
+          viStatus.textContent = '正在加载原图…';
+          viStatus.hidden = false;
+          viImage.src = link.href;
+        }
+        dialog.showModal();
+        viScroll.scrollTop = 0;
+      });
+    }
+  }
 </script>
 </body>
 </html>
