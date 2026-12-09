@@ -1,0 +1,1587 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>创作精选 · LibTV</title>
+<link rel="preconnect" href="https://fonts.loli.net" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://fonts.loli.net/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/misans@4.0.0/lib/Normal/MiSans-Regular.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/misans@4.0.0/lib/Normal/MiSans-Medium.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/misans@4.0.0/lib/Normal/MiSans-Semibold.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/misans@4.0.0/lib/Normal/MiSans-Bold.min.css">
+<style>
+/* === BASE START === */
+/* ============================================================
+   ths-ai-marketing-blue — tokens extracted verbatim from preview.html
+   + locked shared primitives. Embed this whole block first.
+   ============================================================ */
+:root{
+  --font-base: "Inter", "MiSans VF", "MiSans", "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  --font-display: "Inter", "MiSans VF", "MiSans", "PingFang SC", "Noto Sans SC", sans-serif;
+  --font-code: "JetBrains Mono", "SF Mono", ui-monospace, monospace;
+  --fs-xs: 12px;
+  --fs-sm: 13px;
+  --fs-md: 14px;
+  --fs-lg: 16px;
+  --fs-xl: 20px;
+  --fs-2xl: 26px;
+  --fs-hero: 40px;
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+  --lh-xs: 18px;
+  --lh-sm: 20px;
+  --lh-md: 22px;
+  --lh-lg: 24px;
+  --lh-xl: 26px;
+  --lh-2xl: 28px;
+  --lh-3xl: 32px;
+  --lh-hero: 48px;
+  --space-0: 0px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 28px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --radius-none: 0px;
+  --radius-xs: 6px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+  --radius-focus-inner: 14px;
+  --dur-fast: 120ms;
+  --dur-normal: 200ms;
+  --dur-slow: 300ms;
+  --dur-exit: 220ms;
+  --dur-ai: 1800ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ease-enter: cubic-bezier(0, 0, 0.2, 1);
+  --ease-exit: cubic-bezier(0.4, 0, 1, 1);
+  --blur-glass: 20px;
+  --blur-ai: 22px;
+  --sat-glass: 165%;
+  --sat-ai: 160%;
+  --layout-max: 1440px;
+  --layout-header: 64px;
+  --layout-sidebar: 220px;
+  --c-brand: #1F6BFF;
+  --c-brand-hover: #1A52E6;
+  --c-brand-deco: #6E9BFF;
+  --c-brand-deco-alt: #5288FF;
+  --c-on-brand: #FFFFFF;
+  --c-brand-soft: rgba(31, 107, 255, 0.09);
+  --c-row-selected: rgba(31, 107, 255, 0.065);
+  --c-text: #111318;
+  --c-text-2: #4B5565;
+  --c-text-muted: #576275;
+  --c-success: #16A34A;
+  --c-warning: #D97706;
+  --c-error: #DC2626;
+  --c-canvas: radial-gradient(58% 42% at 10% 4%, rgba(167,139,250,0.12) 0%, transparent 60%), radial-gradient(56% 42% at 86% 6%, rgba(96,165,250,0.18) 0%, transparent 60%), radial-gradient(48% 38% at 72% 94%, rgba(244,196,174,0.12) 0%, transparent 60%), #EDF1F7;
+  --c-rim: linear-gradient(115deg, #D9B4F2 0%, #6E9BFF 52%, #5288FF 78%, #EFC5B2 100%);
+  --c-glow: 0 18px 40px -14px rgba(82,136,255,0.22), 0 6px 18px -8px rgba(217,180,242,0.14);
+  --c-ask-rim: rgba(31,107,255,0.16);
+  --c-prism-stage: radial-gradient(75% 68% at 50% 42%, rgba(110,155,255,0.20) 0%, rgba(217,180,242,0.12) 48%, transparent 78%), linear-gradient(180deg, #E7ECF6 0%, #DFE6F3 60%, #E8EDF7 100%);
+  --glass: rgba(255, 255, 255, 0.72);
+  --glass-nav: rgba(255, 255, 255, 0.68);
+  --glass-solid: #FFFFFF;
+  --ai-focus-glass: rgba(255, 255, 255, 0.95);
+  --ai-focus-scrim: rgba(255, 255, 255, 0.96);
+  --ai-strip-text: #161C30;
+  --ai-strip-code: rgba(22, 28, 48, 0.84);
+  --prism-frost: linear-gradient(180deg, rgba(246, 248, 253, 0.56) 0%, rgba(252, 253, 255, 0.84) 34%, rgba(255, 255, 255, 0.88) 100%);
+  --sub: rgba(15, 23, 42, 0.032);
+  --sub-hover: rgba(15, 23, 42, 0.055);
+  --table-head: rgba(15, 23, 42, 0.028);
+  --pill-bg: rgba(255, 255, 255, 0.88);
+  --ink: #14161B;
+  --ink-hover: #272B35;
+  --on-ink: #FFFFFF;
+  --hairline: rgba(15, 23, 42, 0.06);
+  --table-line: rgba(15, 23, 42, 0.085);
+  --glass-edge: rgba(15, 23, 42, 0.035);
+  --pill-edge: rgba(15, 23, 42, 0.05);
+  --shadow-glass: inset 0 1px 0 rgba(255, 255, 255, 0.78), 0 0 0 1px rgba(15, 23, 42, 0.035), 0 10px 26px -10px rgba(15, 35, 82, 0.10);
+  --shadow-nav: inset 0 1px 0 rgba(255, 255, 255, 0.78), 0 0 0 1px rgba(15, 23, 42, 0.035), 0 6px 20px -6px rgba(15, 35, 82, 0.08);
+  --error-ring: rgba(220, 38, 38, 0.22);
+  --error-bg: rgba(220, 38, 38, 0.08);
+}
+[data-theme="dark"]{
+  --c-brand: #528CFF;
+  --c-brand-hover: #7AA7FF;
+  --c-brand-deco: #7BA4FF;
+  --c-brand-deco-alt: #5F90FF;
+  --c-on-brand: #071126;
+  --c-brand-soft: rgba(82, 140, 255, 0.18);
+  --c-row-selected: rgba(82, 140, 255, 0.12);
+  --c-text: #F1F5F9;
+  --c-text-2: #A3B3C9;
+  --c-text-muted: #94A6BF;
+  --c-success: #22C55E;
+  --c-warning: #F5A524;
+  --c-error: #F87171;
+  --c-canvas: radial-gradient(58% 42% at 10% 4%, rgba(167,139,250,0.14) 0%, transparent 60%), radial-gradient(56% 42% at 86% 6%, rgba(59,130,246,0.22) 0%, transparent 60%), radial-gradient(48% 38% at 72% 94%, rgba(244,180,150,0.10) 0%, transparent 60%), #090D16;
+  --c-rim: linear-gradient(115deg, #D9B4F2 0%, #7BA4FF 52%, #5F90FF 78%, #EFC5B2 100%);
+  --c-glow: 0 20px 44px -14px rgba(82,140,255,0.28), 0 8px 22px -8px rgba(0,0,0,0.55);
+  --c-ask-rim: rgba(122,167,255,0.20);
+  --c-prism-stage: radial-gradient(75% 68% at 50% 42%, rgba(82,140,255,0.24) 0%, rgba(167,139,250,0.14) 48%, transparent 78%), linear-gradient(180deg, #161E31 0%, #111829 60%, #151D30 100%);
+  --glass: rgba(20, 26, 40, 0.66);
+  --glass-nav: rgba(20, 26, 40, 0.68);
+  --glass-solid: #141B29;
+  --ai-focus-glass: rgba(16, 22, 35, 0.94);
+  --ai-focus-scrim: rgba(16, 22, 35, 0.96);
+  --ai-strip-text: #161C30;
+  --ai-strip-code: rgba(22, 28, 48, 0.84);
+  --prism-frost: linear-gradient(180deg, rgba(16, 22, 36, 0.56) 0%, rgba(16, 22, 36, 0.84) 34%, rgba(16, 22, 36, 0.88) 100%);
+  --sub: rgba(255, 255, 255, 0.045);
+  --sub-hover: rgba(255, 255, 255, 0.085);
+  --table-head: rgba(255, 255, 255, 0.035);
+  --pill-bg: rgba(255, 255, 255, 0.10);
+  --ink: #F1F5F9;
+  --ink-hover: #DCE5F2;
+  --on-ink: #0B0E14;
+  --hairline: rgba(255, 255, 255, 0.08);
+  --table-line: rgba(255, 255, 255, 0.11);
+  --glass-edge: rgba(255, 255, 255, 0.06);
+  --pill-edge: rgba(255, 255, 255, 0.08);
+  --shadow-glass: inset 0 1px 0 rgba(255, 255, 255, 0.09), 0 0 0 1px rgba(255, 255, 255, 0.06), 0 12px 28px -10px rgba(0, 0, 0, 0.55);
+  --shadow-nav: inset 0 1px 0 rgba(255, 255, 255, 0.09), 0 0 0 1px rgba(255, 255, 255, 0.06), 0 8px 20px -6px rgba(0, 0, 0, 0.48);
+  --error-ring: rgba(248, 113, 113, 0.28);
+  --error-bg: rgba(248, 113, 113, 0.12);
+}
+/* ===== Locked shared primitives — embed verbatim, do not restyle ===== */
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;background:var(--c-canvas);background-attachment:fixed;color:var(--c-text);font-family:var(--font-base);font-size:var(--fs-md);line-height:var(--lh-md);-webkit-font-smoothing:antialiased}
+button{font-family:inherit;font-size:inherit;color:inherit;background:none;border:none;cursor:pointer}
+input,select,textarea{font-family:inherit;font-size:inherit;color:inherit}
+a{color:inherit;text-decoration:none}
+svg{display:block}
+.icon{width:16px;height:16px;fill:currentColor;flex:none}
+:focus-visible{outline:2px solid var(--c-brand);outline-offset:2px}
+::selection{background:var(--c-brand-soft)}
+.mono{font-family:var(--font-code);font-variant-numeric:tabular-nums}
+.tnum{font-variant-numeric:tabular-nums}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.glass{background:var(--glass);backdrop-filter:blur(var(--blur-glass)) saturate(var(--sat-glass));-webkit-backdrop-filter:blur(var(--blur-glass)) saturate(var(--sat-glass));box-shadow:var(--shadow-glass);border-radius:var(--radius-lg)}
+@supports not (backdrop-filter: blur(1px)){.glass{background:var(--glass-solid)}}
+.btn{height:38px;padding:0 var(--space-4);border-radius:var(--radius-pill);border:1px solid transparent;display:inline-flex;align-items:center;justify-content:center;gap:var(--space-2);font-size:var(--fs-md);font-weight:var(--fw-medium);line-height:1;white-space:nowrap;transition:background-color var(--dur-fast) var(--ease-standard),color var(--dur-fast) var(--ease-standard),transform var(--dur-fast) var(--ease-standard)}
+.btn:active{transform:scale(.98)}
+.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}
+.btn-primary{background:var(--ink);color:var(--on-ink)}
+.btn-primary:hover:not(:disabled){background:var(--ink-hover)}
+.btn-brand{background:var(--c-brand);color:var(--c-on-brand)}
+.btn-brand:hover:not(:disabled){background:var(--c-brand-hover)}
+.btn-ghost{background:var(--pill-bg);color:var(--c-text);box-shadow:0 0 0 1px var(--pill-edge)}
+.btn-ghost:hover{background:var(--sub-hover)}
+.btn-sm{height:30px;padding:0 var(--space-3);font-size:var(--fs-xs)}
+.chip{display:inline-flex;align-items:center;gap:var(--space-1);height:24px;padding:0 var(--space-3);border-radius:var(--radius-pill);font-size:var(--fs-xs);font-weight:var(--fw-medium);background:var(--c-brand-soft);color:var(--c-brand);white-space:nowrap}
+.chip.neutral{background:var(--sub);color:var(--c-text-2)}
+.status{display:inline-flex;align-items:center;gap:var(--space-1);font-size:var(--fs-xs);font-weight:var(--fw-medium);color:var(--c-text-2);white-space:nowrap}
+.status-dot{width:6px;height:6px;border-radius:50%;background:currentColor;flex:none}
+.status.ok{color:var(--c-success)}
+.status.warn{color:var(--c-warning)}
+.status.err{color:var(--c-error)}
+.status.brand{color:var(--c-brand)}
+.table-card{background:var(--glass);backdrop-filter:blur(var(--blur-glass)) saturate(var(--sat-glass));-webkit-backdrop-filter:blur(var(--blur-glass)) saturate(var(--sat-glass));box-shadow:var(--shadow-glass);border-radius:var(--radius-sm);overflow:hidden}
+@supports not (backdrop-filter: blur(1px)){.table-card{background:var(--glass-solid)}}
+table.data{width:100%;border-collapse:collapse;table-layout:fixed}
+.data thead th{height:44px;padding:var(--space-3) var(--space-4);font-size:var(--fs-xs);line-height:var(--lh-xs);font-weight:var(--fw-medium);color:var(--c-text-2);text-align:left;background:var(--table-head);border-top:1px solid var(--table-line);border-bottom:1px solid var(--table-line);white-space:nowrap}
+.data tbody td{height:52px;padding:0 var(--space-4);font-size:var(--fs-sm);line-height:var(--lh-sm);border-bottom:1px solid var(--hairline);vertical-align:middle}
+.data tbody tr:last-child td{border-bottom:0}
+.data .num{text-align:right;font-weight:var(--fw-medium);font-variant-numeric:tabular-nums}
+.ai-focus{position:relative;padding:2px;border-radius:var(--radius-lg);background:var(--c-rim);box-shadow:var(--c-glow)}
+.ai-focus-inner{border-radius:var(--radius-focus-inner);background:var(--ai-focus-glass);backdrop-filter:blur(var(--blur-ai)) saturate(var(--sat-ai));-webkit-backdrop-filter:blur(var(--blur-ai)) saturate(var(--sat-ai));overflow:hidden}
+.ai-focus-strip{height:26px;display:flex;align-items:center;justify-content:space-between;gap:var(--space-3);padding:0 var(--space-4);background:var(--c-rim);color:var(--ai-strip-text);font-size:var(--fs-xs);font-weight:var(--fw-medium)}
+.ai-focus-strip .mono{color:var(--ai-strip-code)}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{transition-duration:1ms !important;animation-duration:1ms !important;animation-iteration-count:1 !important;scroll-behavior:auto !important}}
+/* === BASE END === */
+
+/* ===== Page 02 · LibTV 创作精选画廊 ===== */
+[hidden]{display:none !important}
+.tt{display:inline-flex;align-items:center;gap:var(--space-1)}
+[data-theme="dark"] .tt-light{display:none}
+[data-theme="light"] .tt-dark{display:none}
+body{overflow-x:hidden}
+.icon{width:16px;height:16px;fill:currentColor;flex:none}
+.icon-20{width:20px;height:20px}
+.icon-24{width:24px;height:24px}
+
+/* ---------- 左侧固定栏 ---------- */
+.lv-nav{position:fixed;top:0;left:0;bottom:0;width:var(--layout-sidebar);height:100vh;display:flex;flex-direction:column;padding:0 var(--space-3) var(--space-4);overflow-y:auto;overflow-x:hidden;background:var(--glass-nav);backdrop-filter:blur(var(--blur-glass)) saturate(var(--sat-glass));-webkit-backdrop-filter:blur(var(--blur-glass)) saturate(var(--sat-glass));box-shadow:var(--shadow-nav);border-right:1px solid var(--hairline);z-index:100;scrollbar-width:thin}
+@supports not (backdrop-filter: blur(1px)){.lv-nav{background:var(--glass-solid)}}
+.lv-brand{display:flex;align-items:center;gap:var(--space-2);height:64px;padding:0 var(--space-2);flex:none;color:var(--c-text)}
+.lv-brand svg{width:26px;height:26px;color:var(--c-brand)}
+.lv-nav-close{display:none;margin-left:auto;width:32px;height:32px;border-radius:var(--radius-xs);align-items:center;justify-content:center;color:var(--c-text-2)}
+.lv-nav-close:hover{background:var(--sub-hover);color:var(--c-text)}
+.lv-brand b{font-size:var(--fs-lg);line-height:var(--lh-lg);font-weight:var(--fw-semibold);letter-spacing:-0.01em}
+.lv-nav-list{display:flex;flex-direction:column;gap:var(--space-1);flex:none}
+.lv-item{display:flex;align-items:center;gap:var(--space-2);width:100%;height:38px;padding:0 var(--space-3);border-radius:var(--radius-sm);color:var(--c-text-2);font-size:var(--fs-md);text-align:left;transition:background-color var(--dur-fast) var(--ease-standard),color var(--dur-fast) var(--ease-standard)}
+.lv-item:hover{background:var(--sub);color:var(--c-text)}
+.lv-item .icon{width:20px;height:20px;color:var(--c-text-muted);transition:color var(--dur-fast) var(--ease-standard)}
+.lv-item:hover .icon{color:var(--c-text-2)}
+.lv-item.is-active{background:var(--sub);color:var(--c-text);font-weight:var(--fw-medium)}
+.lv-item.is-active .icon{color:var(--c-brand)}
+.lv-item-label{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lv-flag{font-size:var(--fs-xs);line-height:var(--lh-xs);font-weight:var(--fw-medium);color:var(--c-brand);background:var(--c-brand-soft);border-radius:var(--radius-xs);padding:1px var(--space-1);flex:none}
+.lv-caret{width:14px;height:14px;color:var(--c-text-muted)}
+.lv-group{margin:var(--space-5) 0 var(--space-2);padding:0 var(--space-3);font-size:var(--fs-xs);line-height:var(--lh-xs);font-weight:var(--fw-medium);color:var(--c-text-muted);flex:none}
+
+/* ---------- 侧栏底部 ---------- */
+.lv-side-foot{margin-top:auto;padding-top:var(--space-6);flex:none}
+.lv-promo{padding:var(--space-3);border-radius:var(--radius-md);display:flex;flex-direction:column;gap:var(--space-2)}
+.lv-promo-art{border-radius:var(--radius-sm);overflow:hidden;background:#0D1119}
+.lv-promo-art svg{width:100%;height:auto;display:block}
+.lv-promo-t{font-size:var(--fs-sm);line-height:var(--lh-sm);font-weight:var(--fw-medium)}
+.lv-promo-sub{font-size:var(--fs-xs);line-height:var(--lh-xs);color:var(--c-text-muted);margin-top:calc(-1 * var(--space-1))}
+.lv-dl{display:flex;align-items:center;gap:var(--space-2);height:32px;padding:0 var(--space-2);border-radius:var(--radius-xs);font-size:var(--fs-sm);color:var(--c-text-2);transition:background-color var(--dur-fast) var(--ease-standard),color var(--dur-fast) var(--ease-standard)}
+.lv-dl:hover{background:var(--sub-hover);color:var(--c-text)}
+.lv-dl .icon{width:16px;height:16px;color:var(--c-text-muted)}
+.lv-dl span{flex:1;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lv-credit{white-space:nowrap}
+.lv-side-row{display:flex;align-items:center;justify-content:space-between;gap:var(--space-2);padding:var(--space-2) 0 0}
+.lv-ver{display:inline-flex;align-items:center;gap:var(--space-1);height:32px;padding:0 var(--space-2);border-radius:var(--radius-xs);font-size:var(--fs-xs);color:var(--c-text-muted);transition:color var(--dur-fast) var(--ease-standard)}
+.lv-ver:hover{color:var(--c-text-2)}
+.lv-ver .mono{color:var(--c-text-2)}
+.lv-help{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;color:var(--c-text-2);background:var(--pill-bg);box-shadow:0 0 0 1px var(--pill-edge);transition:background-color var(--dur-fast) var(--ease-standard),color var(--dur-fast) var(--ease-standard)}
+.lv-help:hover{background:var(--sub-hover);color:var(--c-text)}
+
+/* ---------- 主区域 ---------- */
+.lv-body{margin-left:var(--layout-sidebar);min-height:100vh;display:flex;flex-direction:column}
+.lv-top{height:72px;display:flex;align-items:center;justify-content:space-between;gap:var(--space-4);padding:0 var(--space-8);flex:none}
+.lv-menu{display:none;width:40px;height:40px;border-radius:var(--radius-sm);align-items:center;justify-content:center;color:var(--c-text)}
+.lv-menu:hover{background:var(--sub)}
+.lv-top-actions{display:flex;align-items:center;gap:var(--space-2);min-width:0}
+.lv-toplink{display:inline-flex;align-items:center;gap:var(--space-2);height:32px;padding:0 var(--space-2);border-radius:var(--radius-pill);font-size:var(--fs-sm);color:var(--c-text-2);transition:color var(--dur-fast) var(--ease-standard),background-color var(--dur-fast) var(--ease-standard)}
+.lv-toplink:hover{color:var(--c-text);background:var(--sub)}
+.lv-toplink .icon{width:16px;height:16px;color:var(--c-text-muted)}
+.lv-credit{display:inline-flex;align-items:center;height:20px;padding:0 var(--space-1);border-radius:var(--radius-xs);background:var(--c-brand-soft);color:var(--c-brand);font-size:var(--fs-xs);font-weight:var(--fw-medium);font-variant-numeric:tabular-nums}
+.lv-member{display:inline-flex;align-items:center;gap:var(--space-2);height:32px;padding:0 var(--space-2);border-radius:var(--radius-pill);font-size:var(--fs-sm);color:var(--c-text);transition:background-color var(--dur-fast) var(--ease-standard)}
+.lv-member:hover{background:var(--sub)}
+.lv-member .icon{width:16px;height:16px;color:var(--c-brand)}
+.lv-member em{font-style:normal;font-size:var(--fs-xs);color:var(--c-brand)}
+.lv-login{height:36px}
+.lv-sep{width:1px;height:20px;background:var(--hairline);margin:0 var(--space-1)}
+
+/* ---------- 标题行 ---------- */
+.lv-main{flex:1;padding:0 var(--space-8) var(--space-10)}
+.lv-titlebar{display:flex;align-items:center;justify-content:space-between;gap:var(--space-6);padding-top:var(--space-4)}
+.lv-h1{margin:0;font-size:var(--fs-xl);line-height:var(--lh-2xl);font-weight:var(--fw-semibold);letter-spacing:-0.015em}
+.lv-search{position:relative;width:320px;flex:none}
+.lv-search input{width:100%;height:38px;padding:0 var(--space-10) 0 var(--space-4);border:1px solid var(--pill-edge);border-radius:var(--radius-pill);background:var(--pill-bg);font-size:var(--fs-sm);color:var(--c-text);transition:border-color var(--dur-fast) var(--ease-standard),background-color var(--dur-fast) var(--ease-standard)}
+.lv-search input::placeholder{color:var(--c-text-muted)}
+.lv-search input::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none}
+.lv-search input:hover{border-color:var(--c-ask-rim)}
+.lv-search input:focus{outline:none;border-color:var(--c-brand)}
+.lv-search .icon{position:absolute;right:var(--space-4);top:50%;margin-top:-8px;color:var(--c-text-muted);pointer-events:none}
+
+/* ---------- 分类 Tab ---------- */
+.lv-tabs{display:flex;align-items:center;gap:var(--space-4);margin-top:var(--space-5);border-bottom:1px solid var(--hairline);overflow-x:auto;overflow-y:hidden;scrollbar-width:none}
+.lv-tabs::-webkit-scrollbar{display:none}
+.lv-tab{position:relative;flex:none;height:40px;display:inline-flex;align-items:center;gap:var(--space-1);font-size:var(--fs-md);line-height:var(--lh-md);color:var(--c-text-2);transition:color var(--dur-fast) var(--ease-standard)}
+.lv-tab .icon{width:14px;height:14px}
+.lv-tab:hover{color:var(--c-text)}
+.lv-tab::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--c-brand);transform:scaleX(0);transform-origin:center;transition:transform var(--dur-fast) var(--ease-standard)}
+.lv-tab[aria-selected="true"]{color:var(--c-text);font-weight:var(--fw-medium)}
+.lv-tab[aria-selected="true"]::after{transform:scaleX(1)}
+.lv-tab[aria-selected="true"] .icon{color:var(--c-brand)}
+
+/* ---------- 卡片墙 ---------- */
+.lv-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--space-5) var(--space-4);margin-top:var(--space-5)}
+.lv-card{display:block;width:100%;padding:0;text-align:left;border-radius:var(--radius-md)}
+.lv-cover{position:relative;display:block;aspect-ratio:16/9;border-radius:var(--radius-md);overflow:hidden;background:#0B0F17;box-shadow:0 10px 24px -16px rgba(0,0,0,0.7)}
+.lv-cover svg{width:100%;height:100%;transition:transform var(--dur-fast) var(--ease-standard)}
+.lv-dur{position:absolute;right:var(--space-3);bottom:var(--space-3);padding:1px var(--space-2);border-radius:var(--radius-xs);background:rgba(6,9,15,0.66);color:rgba(255,255,255,0.92);font-size:var(--fs-xs);line-height:16px;letter-spacing:0.02em;font-variant-numeric:tabular-nums}
+.lv-meta{display:block;padding-top:var(--space-3)}
+.lv-title{display:block;font-size:var(--fs-md);line-height:var(--lh-md);font-weight:var(--fw-medium);color:var(--c-text-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:color var(--dur-fast) var(--ease-standard)}
+.lv-card:hover .lv-title{color:var(--c-text)}
+.lv-author{display:flex;align-items:center;gap:var(--space-2);margin-top:var(--space-1)}
+.lv-avatar{width:22px;height:22px;border-radius:var(--radius-xs);display:inline-flex;align-items:center;justify-content:center;flex:none;font-size:var(--fs-xs);line-height:1;color:rgba(255,255,255,0.92)}
+.lv-author-name{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:var(--fs-sm);line-height:var(--lh-sm);color:var(--c-text-muted);transition:color var(--dur-fast) var(--ease-standard)}
+.lv-card:hover .lv-author-name{color:var(--c-text-2)}
+.lv-dots{width:16px;height:16px;color:var(--c-text-muted)}
+@media (hover:hover) and (pointer:fine){.lv-card:hover .lv-cover svg{transform:scale(1.02)}}
+@keyframes lvCardIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.lv-in{animation:lvCardIn var(--dur-normal) var(--ease-enter) both}
+
+/* ---------- 空态 ---------- */
+.lv-empty{display:flex;flex-direction:column;align-items:center;text-align:center;gap:var(--space-3);padding:var(--space-12) 0}
+.lv-empty-orb{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;color:var(--c-brand);background:radial-gradient(circle,var(--c-brand-soft) 0%,var(--c-brand-soft) 42%,transparent 72%)}
+.lv-empty-orb .icon{width:24px;height:24px}
+.lv-empty-t{margin:0;font-size:var(--fs-md);line-height:var(--lh-md);color:var(--c-text-2);max-width:420px}
+
+/* ---------- 页脚 ---------- */
+.lv-foot{display:flex;align-items:center;justify-content:space-between;gap:var(--space-4);padding:var(--space-5) var(--space-8) var(--space-8);border-top:1px solid var(--hairline);font-size:var(--fs-xs);line-height:var(--lh-xs);color:var(--c-text-muted)}
+
+/* ---------- 遮罩 ---------- */
+.lv-scrim{position:fixed;top:0;right:0;bottom:0;left:0;background:rgba(11,16,28,0.34);opacity:0;pointer-events:none;transition:opacity var(--dur-slow) var(--ease-enter);z-index:299}
+.lv-scrim.on{opacity:1;pointer-events:auto}
+.lv-navscrim{position:fixed;top:0;right:0;bottom:0;left:0;background:rgba(11,16,28,0.34);opacity:0;pointer-events:none;transition:opacity var(--dur-normal) var(--ease-enter);z-index:400}
+.lv-navscrim.on{opacity:1;pointer-events:auto}
+body.lv-locked{overflow:hidden}
+
+/* ---------- 右侧抽屉 ---------- */
+.lv-drawer{position:fixed;top:0;right:0;bottom:0;width:480px;max-width:100vw;display:flex;flex-direction:column;background:var(--glass);backdrop-filter:blur(var(--blur-glass)) saturate(var(--sat-glass));-webkit-backdrop-filter:blur(var(--blur-glass)) saturate(var(--sat-glass));box-shadow:var(--shadow-glass);border-radius:var(--radius-lg);z-index:300;transform:translateX(100%);pointer-events:none;transition:transform var(--dur-exit) var(--ease-exit)}
+@supports not (backdrop-filter: blur(1px)){.lv-drawer{background:var(--glass-solid)}}
+.lv-drawer.on{transform:none;pointer-events:auto;transition:transform var(--dur-slow) var(--ease-enter)}
+.dw-top{display:flex;align-items:center;justify-content:space-between;gap:var(--space-3);padding:var(--space-4) var(--space-6);flex:none}
+.dw-top-label{font-size:var(--fs-xs);line-height:var(--lh-xs);letter-spacing:0.04em;color:var(--c-text-muted)}
+.dw-close{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;color:var(--c-text-2);transition:background-color var(--dur-fast) var(--ease-standard),color var(--dur-fast) var(--ease-standard)}
+.dw-close:hover{background:var(--sub-hover);color:var(--c-text)}
+.dw-scroll{overflow-y:auto;padding:0 var(--space-6) var(--space-6);flex:1}
+.dw-hero{aspect-ratio:16/9;border-radius:var(--radius-md);overflow:hidden;background:#0B0F17}
+.dw-hero svg{width:100%;height:100%;display:block}
+.dw-title{margin:var(--space-4) 0 0;font-size:var(--fs-xl);line-height:var(--lh-2xl);font-weight:var(--fw-semibold);letter-spacing:-0.015em}
+.dw-byline{display:flex;align-items:center;gap:var(--space-2);margin-top:var(--space-2);font-size:var(--fs-sm);line-height:var(--lh-sm);color:var(--c-text-muted)}
+.dw-author{font-weight:var(--fw-medium);color:var(--c-text-2)}
+.dw-tags{display:flex;flex-wrap:wrap;gap:var(--space-2);margin-top:var(--space-3)}
+.dw-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-2);margin-top:var(--space-4)}
+.dw-fact{display:flex;flex-direction:column;gap:var(--space-1);padding:var(--space-3);border-radius:var(--radius-md);background:var(--sub)}
+.dw-fact-k{font-size:var(--fs-xs);line-height:var(--lh-xs);color:var(--c-text-muted)}
+.dw-fact-v{font-size:var(--fs-lg);line-height:var(--lh-lg);font-weight:var(--fw-semibold)}
+.dw-status{margin:var(--space-3) 0 0}
+.dw-actions{display:grid;grid-template-columns:1fr auto;gap:var(--space-3);margin-top:var(--space-4)}
+.dw-use{height:40px}
+.dw-fav{height:40px}
+.dw-fav[aria-pressed="true"]{color:var(--c-brand);background:var(--c-brand-soft);box-shadow:0 0 0 1px var(--c-ask-rim)}
+.dw-ai-entry{display:flex;align-items:center;gap:var(--space-2);width:100%;height:44px;margin-top:var(--space-4);padding:0 var(--space-4);border:1px solid var(--c-ask-rim);border-radius:var(--radius-pill);background:var(--sub);color:var(--c-text);font-size:var(--fs-md);font-weight:var(--fw-medium);text-align:left;transition:background-color var(--dur-fast) var(--ease-standard),border-color var(--dur-fast) var(--ease-standard)}
+.dw-ai-entry:hover{background:var(--sub-hover);border-color:var(--c-brand)}
+.dw-ai-entry .icon{color:var(--c-brand)}
+.dw-ai-entry-hint{margin-left:auto;font-size:var(--fs-xs);line-height:var(--lh-xs);color:var(--c-text-muted);font-weight:var(--fw-regular)}
+.dw-ai{margin-top:var(--space-4);padding:var(--space-4);border:1px solid var(--c-ask-rim);border-radius:var(--radius-md);background:var(--sub)}
+.dw-ai-head{display:flex;align-items:baseline;justify-content:space-between;gap:var(--space-2)}
+.dw-ai-title{display:inline-flex;align-items:center;gap:var(--space-2);margin:0;font-size:var(--fs-lg);line-height:var(--lh-lg);font-weight:var(--fw-semibold)}
+.dw-ai-title .icon{color:var(--c-brand)}
+.dw-ai-hint{font-size:var(--fs-xs);line-height:var(--lh-xs);color:var(--c-text-muted);text-align:right}
+.dw-stages{display:flex;flex-wrap:wrap;gap:var(--space-4);margin:var(--space-3) 0 0;padding:0;list-style:none}
+.dw-stage{display:inline-flex;align-items:center;gap:var(--space-1);font-size:var(--fs-xs);line-height:var(--lh-xs);color:var(--c-text-muted);transition:color var(--dur-fast) var(--ease-standard)}
+.dw-stage-dot{width:6px;height:6px;border-radius:50%;background:currentColor;flex:none}
+.dw-stage[data-state="run"]{color:var(--c-brand);font-weight:var(--fw-medium)}
+.dw-stage[data-state="done"]{color:var(--c-text-2)}
+@keyframes dwPulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.7);opacity:0.4}}
+.dw-stage[data-state="run"] .dw-stage-dot{background:var(--c-brand);animation:dwPulse var(--dur-ai) ease-in-out infinite}
+.dw-out{margin-top:var(--space-3);font-size:var(--fs-sm);line-height:var(--lh-sm)}
+.dw-out-idle{margin:0;color:var(--c-text-muted)}
+.dw-line{display:grid;grid-template-columns:auto minmax(0,1fr);gap:var(--space-3);padding:var(--space-3);border-radius:var(--radius-md);background:var(--pill-bg)}
+.dw-line + .dw-line,.dw-line + .dw-note{margin-top:var(--space-2)}
+.dw-line .idx{font-size:var(--fs-xs);line-height:var(--lh-sm);font-weight:var(--fw-semibold);color:var(--c-brand);font-variant-numeric:tabular-nums}
+.dw-line .txt{color:var(--c-text-2)}
+.dw-note{margin:var(--space-2) 0 0;font-size:var(--fs-xs);line-height:var(--lh-xs);color:var(--c-text-muted)}
+.dw-ai-foot{display:flex;align-items:center;gap:var(--space-2);margin-top:var(--space-3)}
+.dw-ai-cost{margin-left:auto;font-size:var(--fs-xs);line-height:var(--lh-xs);color:var(--c-text-muted);font-variant-numeric:tabular-nums}
+.dw-disclaimer{margin:var(--space-3) 0 0;font-size:var(--fs-xs);line-height:var(--lh-xs);color:var(--c-text-muted)}
+.dw-toast{position:absolute;left:var(--space-6);right:var(--space-6);bottom:var(--space-6);padding:var(--space-3) var(--space-4);border-radius:var(--radius-md);background:var(--glass-solid);box-shadow:var(--shadow-glass);font-size:var(--fs-sm);line-height:var(--lh-sm);color:var(--c-text);opacity:0;transform:translateY(6px);pointer-events:none;transition:opacity var(--dur-normal) var(--ease-enter),transform var(--dur-normal) var(--ease-enter)}
+.dw-toast.on{opacity:1;transform:none}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .lv-main{padding:0 var(--space-4) var(--space-8)}
+  .lv-top{padding:0 var(--space-4)}
+  .lv-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .lv-foot{padding:var(--space-5) var(--space-4) var(--space-8)}
+  .lv-search{width:260px}
+  .lv-hide-md{display:none}
+  .lv-drawer{width:440px}
+}
+@media (min-width:769px) and (max-width:1024px){
+  .lv-nav{width:64px;padding:0 var(--space-2) var(--space-4)}
+  .lv-brand{padding:0;justify-content:center}
+  .lv-brand b{display:none}
+  .lv-item{width:40px;margin:0 auto;padding:0;justify-content:center}
+  .lv-item-label,.lv-flag,.lv-mini,.lv-caret,.lv-group,.lv-side-foot{display:none}
+  .lv-body{margin-left:64px}
+}
+@media (max-width:768px){
+  .lv-nav{width:240px;padding:0 var(--space-3) var(--space-4);transform:translateX(-100%);transition:transform var(--dur-slow) var(--ease-enter);z-index:401;background:var(--glass-solid);box-shadow:none;border-right:1px solid var(--hairline)}
+  body.nav-open .lv-nav{transform:none;box-shadow:var(--shadow-glass)}
+  .lv-body{margin-left:0}
+  .lv-menu{display:inline-flex}
+  .lv-nav-close{display:inline-flex}
+  .lv-top{height:64px}
+  .lv-titlebar{flex-direction:column;align-items:stretch;gap:var(--space-3);padding-top:var(--space-2)}
+  .lv-search{width:100%}
+  .lv-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-4) var(--space-3)}
+  .lv-drawer{width:100%;border-radius:var(--radius-none)}
+  .lv-foot{flex-direction:column;align-items:flex-start;gap:var(--space-2)}
+  .lv-member em,.lv-hide-sm{display:none}
+}
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-house" viewBox="0 0 256 256"><path d="M219.31,108.68l-80-80a16,16,0,0,0-22.62,0l-80,80A15.87,15.87,0,0,0,32,120v96a8,8,0,0,0,8,8h64a8,8,0,0,0,8-8V160h32v56a8,8,0,0,0,8,8h64a8,8,0,0,0,8-8V120A15.87,15.87,0,0,0,219.31,108.68ZM208,208H160V152a8,8,0,0,0-8-8H104a8,8,0,0,0-8,8v56H48V120l80-80,80,80Z"/></symbol>
+<symbol id="i-magnifying-glass" viewBox="0 0 256 256"><path d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"/></symbol>
+<symbol id="i-bell" viewBox="0 0 256 256"><path d="M221.8,175.94C216.25,166.38,208,139.33,208,104a80,80,0,1,0-160,0c0,35.34-8.26,62.38-13.81,71.94A16,16,0,0,0,48,200H88.81a40,40,0,0,0,78.38,0H208a16,16,0,0,0,13.8-24.06ZM128,216a24,24,0,0,1-22.62-16h45.24A24,24,0,0,1,128,216ZM48,184c7.7-13.24,16-43.92,16-80a64,64,0,1,1,128,0c0,36.05,8.28,66.73,16,80Z"/></symbol>
+<symbol id="i-gear-six" viewBox="0 0 256 256"><path d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160Zm109.94-52.79a8,8,0,0,0-3.89-5.4l-29.83-17-.12-33.62a8,8,0,0,0-2.83-6.08,111.91,111.91,0,0,0-36.72-20.67,8,8,0,0,0-6.46.59L128,41.85,97.88,25a8,8,0,0,0-6.47-.6A112.1,112.1,0,0,0,54.73,45.15a8,8,0,0,0-2.83,6.07l-.15,33.65-29.83,17a8,8,0,0,0-3.89,5.4,106.47,106.47,0,0,0,0,41.56,8,8,0,0,0,3.89,5.4l29.83,17,.12,33.62a8,8,0,0,0,2.83,6.08,111.91,111.91,0,0,0,36.72,20.67,8,8,0,0,0,6.46-.59L128,214.15,158.12,231a7.91,7.91,0,0,0,3.9,1,8.09,8.09,0,0,0,2.57-.42,112.1,112.1,0,0,0,36.68-20.73,8,8,0,0,0,2.83-6.07l.15-33.65,29.83-17a8,8,0,0,0,3.89-5.4A106.47,106.47,0,0,0,237.94,107.21Zm-15,34.91-28.57,16.25a8,8,0,0,0-3,3c-.58,1-1.19,2.06-1.81,3.06a7.94,7.94,0,0,0-1.22,4.21l-.15,32.25a95.89,95.89,0,0,1-25.37,14.3L134,199.13a8,8,0,0,0-3.91-1h-.19c-1.21,0-2.43,0-3.64,0a8.08,8.08,0,0,0-4.1,1l-28.84,16.1A96,96,0,0,1,67.88,201l-.11-32.2a8,8,0,0,0-1.22-4.22c-.62-1-1.23-2-1.8-3.06a8.09,8.09,0,0,0-3-3.06l-28.6-16.29a90.49,90.49,0,0,1,0-28.26L61.67,97.63a8,8,0,0,0,3-3c.58-1,1.19-2.06,1.81-3.06a7.94,7.94,0,0,0,1.22-4.21l.15-32.25a95.89,95.89,0,0,1,25.37-14.3L122,56.87a8,8,0,0,0,4.1,1c1.21,0,2.43,0,3.64,0a8.08,8.08,0,0,0,4.1-1l28.84-16.1A96,96,0,0,1,188.12,55l.11,32.2a8,8,0,0,0,1.22,4.22c.62,1,1.23,2,1.8,3.06a8.09,8.09,0,0,0,3,3.06l28.6,16.29A90.49,90.49,0,0,1,222.9,142.12Z"/></symbol>
+<symbol id="i-user-circle" viewBox="0 0 256 256"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24ZM74.08,197.5a64,64,0,0,1,107.84,0,87.83,87.83,0,0,1-107.84,0ZM96,120a32,32,0,1,1,32,32A32,32,0,0,1,96,120Zm97.76,66.41a79.66,79.66,0,0,0-36.06-28.75,48,48,0,1,0-59.4,0,79.66,79.66,0,0,0-36.06,28.75,88,88,0,1,1,131.52,0Z"/></symbol>
+<symbol id="i-caret-down" viewBox="0 0 256 256"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></symbol>
+<symbol id="i-caret-right" viewBox="0 0 256 256"><path d="M181.66,133.66l-80,80a8,8,0,0,1-11.32-11.32L164.69,128,90.34,53.66a8,8,0,0,1,11.32-11.32l80,80A8,8,0,0,1,181.66,133.66Z"/></symbol>
+<symbol id="i-arrow-right" viewBox="0 0 256 256"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></symbol>
+<symbol id="i-arrow-up-right" viewBox="0 0 256 256"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></symbol>
+<symbol id="i-arrow-down-right" viewBox="0 0 256 256"><path d="M200,88V192a8,8,0,0,1-8,8H88a8,8,0,0,1,0-16h84.69L58.34,69.66A8,8,0,0,1,69.66,58.34L184,172.69V88a8,8,0,0,1,16,0Z"/></symbol>
+<symbol id="i-download-simple" viewBox="0 0 256 256"><path d="M224,144v64a8,8,0,0,1-8,8H40a8,8,0,0,1-8-8V144a8,8,0,0,1,16,0v56H208V144a8,8,0,0,1,16,0Zm-101.66,5.66a8,8,0,0,0,11.32,0l40-40a8,8,0,0,0-11.32-11.32L136,124.69V32a8,8,0,0,0-16,0v92.69L93.66,98.34a8,8,0,0,0-11.32,11.32Z"/></symbol>
+<symbol id="i-play" viewBox="0 0 256 256"><path d="M232.4,114.49,88.32,26.35a16,16,0,0,0-16.2-.3A15.86,15.86,0,0,0,64,39.87V216.13A15.94,15.94,0,0,0,80,232a16.07,16.07,0,0,0,8.36-2.35L232.4,141.51a15.81,15.81,0,0,0,0-27ZM80,215.94V40l143.83,88Z"/></symbol>
+<symbol id="i-pause" viewBox="0 0 256 256"><path d="M200,32H160a16,16,0,0,0-16,16V208a16,16,0,0,0,16,16h40a16,16,0,0,0,16-16V48A16,16,0,0,0,200,32Zm0,176H160V48h40ZM96,32H56A16,16,0,0,0,40,48V208a16,16,0,0,0,16,16H96a16,16,0,0,0,16-16V48A16,16,0,0,0,96,32Zm0,176H56V48H96Z"/></symbol>
+<symbol id="i-stop" viewBox="0 0 256 256"><path d="M200,40H56A16,16,0,0,0,40,56V200a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V56A16,16,0,0,0,200,40Zm0,160H56V56H200V200Z"/></symbol>
+<symbol id="i-check" viewBox="0 0 256 256"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></symbol>
+<symbol id="i-x" viewBox="0 0 256 256"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></symbol>
+<symbol id="i-plus" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></symbol>
+<symbol id="i-minus" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128Z"/></symbol>
+<symbol id="i-dots-three" viewBox="0 0 256 256"><path d="M140,128a12,12,0,1,1-12-12A12,12,0,0,1,140,128Zm56-12a12,12,0,1,0,12,12A12,12,0,0,0,196,116ZM60,116a12,12,0,1,0,12,12A12,12,0,0,0,60,116Z"/></symbol>
+<symbol id="i-dots-three-vertical" viewBox="0 0 256 256"><path d="M140,128a12,12,0,1,1-12-12A12,12,0,0,1,140,128ZM128,72a12,12,0,1,0-12-12A12,12,0,0,0,128,72Zm0,112a12,12,0,1,0,12,12A12,12,0,0,0,128,184Z"/></symbol>
+<symbol id="i-fire" viewBox="0 0 256 256"><path d="M183.89,153.34a57.6,57.6,0,0,1-46.56,46.55A8.75,8.75,0,0,1,136,200a8,8,0,0,1-1.32-15.89c16.57-2.79,30.63-16.85,33.44-33.45a8,8,0,0,1,15.78,2.68ZM216,144a88,88,0,0,1-176,0c0-27.92,11-56.47,32.66-84.85a8,8,0,0,1,11.93-.89l24.12,23.41,22-60.41a8,8,0,0,1,12.63-3.41C165.21,36,216,84.55,216,144Zm-16,0c0-46.09-35.79-85.92-58.21-106.33L119.52,98.74a8,8,0,0,1-13.09,3L80.06,76.16C64.09,99.21,56,122,56,144a72,72,0,0,0,144,0Z"/></symbol>
+<symbol id="i-clock" viewBox="0 0 256 256"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm64-88a8,8,0,0,1-8,8H128a8,8,0,0,1-8-8V72a8,8,0,0,1,16,0v48h48A8,8,0,0,1,192,128Z"/></symbol>
+<symbol id="i-calendar-blank" viewBox="0 0 256 256"><path d="M208,32H184V24a8,8,0,0,0-16,0v8H88V24a8,8,0,0,0-16,0v8H48A16,16,0,0,0,32,48V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V48A16,16,0,0,0,208,32ZM72,48v8a8,8,0,0,0,16,0V48h80v8a8,8,0,0,0,16,0V48h24V80H48V48ZM208,208H48V96H208V208Z"/></symbol>
+<symbol id="i-warning-circle" viewBox="0 0 256 256"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm-8-80V80a8,8,0,0,1,16,0v56a8,8,0,0,1-16,0Zm20,36a12,12,0,1,1-12-12A12,12,0,0,1,140,172Z"/></symbol>
+<symbol id="i-prohibit" viewBox="0 0 256 256"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm88,104a87.56,87.56,0,0,1-20.41,56.28L71.72,60.4A88,88,0,0,1,216,128ZM40,128A87.56,87.56,0,0,1,60.41,71.72L184.28,195.6A88,88,0,0,1,40,128Z"/></symbol>
+<symbol id="i-shield-check" viewBox="0 0 256 256"><path d="M208,40H48A16,16,0,0,0,32,56v56c0,52.72,25.52,84.67,46.93,102.19,23.06,18.86,46,25.26,47,25.53a8,8,0,0,0,4.2,0c1-.27,23.91-6.67,47-25.53C198.48,196.67,224,164.72,224,112V56A16,16,0,0,0,208,40Zm0,72c0,37.07-13.66,67.16-40.6,89.42A129.3,129.3,0,0,1,128,223.62a128.25,128.25,0,0,1-38.92-21.81C61.82,179.51,48,149.3,48,112l0-56,160,0ZM82.34,141.66a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35a8,8,0,0,1,11.32,11.32l-56,56a8,8,0,0,1-11.32,0Z"/></symbol>
+<symbol id="i-robot" viewBox="0 0 256 256"><path d="M200,48H136V16a8,8,0,0,0-16,0V48H56A32,32,0,0,0,24,80V192a32,32,0,0,0,32,32H200a32,32,0,0,0,32-32V80A32,32,0,0,0,200,48Zm16,144a16,16,0,0,1-16,16H56a16,16,0,0,1-16-16V80A16,16,0,0,1,56,64H200a16,16,0,0,1,16,16Zm-52-56H92a28,28,0,0,0,0,56h72a28,28,0,0,0,0-56Zm-24,16v24H116V152ZM80,164a12,12,0,0,1,12-12h8v24H92A12,12,0,0,1,80,164Zm84,12h-8V152h8a12,12,0,0,1,0,24ZM72,108a12,12,0,1,1,12,12A12,12,0,0,1,72,108Zm88,0a12,12,0,1,1,12,12A12,12,0,0,1,160,108Z"/></symbol>
+<symbol id="i-sliders-horizontal" viewBox="0 0 256 256"><path d="M40,88H73a32,32,0,0,0,62,0h81a8,8,0,0,0,0-16H135a32,32,0,0,0-62,0H40a8,8,0,0,0,0,16Zm64-24A16,16,0,1,1,88,80,16,16,0,0,1,104,64ZM216,168H199a32,32,0,0,0-62,0H40a8,8,0,0,0,0,16h97a32,32,0,0,0,62,0h17a8,8,0,0,0,0-16Zm-48,24a16,16,0,1,1,16-16A16,16,0,0,1,168,192Z"/></symbol>
+<symbol id="i-funnel" viewBox="0 0 256 256"><path d="M230.6,49.53A15.81,15.81,0,0,0,216,40H40A16,16,0,0,0,28.19,66.76l.08.09L96,139.17V216a16,16,0,0,0,24.87,13.32l32-21.34A16,16,0,0,0,160,194.66V139.17l67.74-72.32.08-.09A15.8,15.8,0,0,0,230.6,49.53ZM40,56h0Zm106.18,74.58A8,8,0,0,0,144,136v58.66L112,216V136a8,8,0,0,0-2.16-5.47L40,56H216Z"/></symbol>
+<symbol id="i-sort-ascending" viewBox="0 0 256 256"><path d="M128,128a8,8,0,0,1-8,8H48a8,8,0,0,1,0-16h72A8,8,0,0,1,128,128ZM48,72H184a8,8,0,0,0,0-16H48a8,8,0,0,0,0,16Zm56,112H48a8,8,0,0,0,0,16h56a8,8,0,0,0,0-16Zm125.66-21.66a8,8,0,0,0-11.32,0L192,188.69V112a8,8,0,0,0-16,0v76.69l-26.34-26.35a8,8,0,0,0-11.32,11.32l40,40a8,8,0,0,0,11.32,0l40-40A8,8,0,0,0,229.66,162.34Z"/></symbol>
+<symbol id="i-sort-descending" viewBox="0 0 256 256"><path d="M40,128a8,8,0,0,1,8-8h72a8,8,0,0,1,0,16H48A8,8,0,0,1,40,128Zm8-56h56a8,8,0,0,0,0-16H48a8,8,0,0,0,0,16ZM184,184H48a8,8,0,0,0,0,16H184a8,8,0,0,0,0-16ZM229.66,82.34l-40-40a8,8,0,0,0-11.32,0l-40,40a8,8,0,0,0,11.32,11.32L176,67.31V144a8,8,0,0,0,16,0V67.31l26.34,26.35a8,8,0,0,0,11.32-11.32Z"/></symbol>
+<symbol id="i-arrow-clockwise" viewBox="0 0 256 256"><path d="M240,56v48a8,8,0,0,1-8,8H184a8,8,0,0,1,0-16H211.4L184.81,71.64l-.25-.24a80,80,0,1,0-1.67,114.78,8,8,0,0,1,11,11.63A95.44,95.44,0,0,1,128,224h-1.32A96,96,0,1,1,195.75,60L224,85.8V56a8,8,0,1,1,16,0Z"/></symbol>
+<symbol id="i-arrows-clockwise" viewBox="0 0 256 256"><path d="M224,48V96a8,8,0,0,1-8,8H168a8,8,0,0,1,0-16h28.69L182.06,73.37a79.56,79.56,0,0,0-56.13-23.43h-.45A79.52,79.52,0,0,0,69.59,72.71,8,8,0,0,1,58.41,61.27a96,96,0,0,1,135,.79L208,76.69V48a8,8,0,0,1,16,0ZM186.41,183.29a80,80,0,0,1-112.47-.66L59.31,168H88a8,8,0,0,0,0-16H40a8,8,0,0,0-8,8v48a8,8,0,0,0,16,0V179.31l14.63,14.63A95.43,95.43,0,0,0,130,222.06h.53a95.36,95.36,0,0,0,67.07-27.33,8,8,0,0,0-11.18-11.44Z"/></symbol>
+<symbol id="i-copy" viewBox="0 0 256 256"><path d="M216,32H88a8,8,0,0,0-8,8V80H40a8,8,0,0,0-8,8V216a8,8,0,0,0,8,8H168a8,8,0,0,0,8-8V176h40a8,8,0,0,0,8-8V40A8,8,0,0,0,216,32ZM160,208H48V96H160Zm48-48H176V88a8,8,0,0,0-8-8H96V48H208Z"/></symbol>
+<symbol id="i-export" viewBox="0 0 256 256"><path d="M216,112v96a16,16,0,0,1-16,16H56a16,16,0,0,1-16-16V112A16,16,0,0,1,56,96H80a8,8,0,0,1,0,16H56v96H200V112H176a8,8,0,0,1,0-16h24A16,16,0,0,1,216,112ZM93.66,69.66,120,43.31V136a8,8,0,0,0,16,0V43.31l26.34,26.35a8,8,0,0,0,11.32-11.32l-40-40a8,8,0,0,0-11.32,0l-40,40A8,8,0,0,0,93.66,69.66Z"/></symbol>
+<symbol id="i-chart-line-up" viewBox="0 0 256 256"><path d="M232,208a8,8,0,0,1-8,8H32a8,8,0,0,1-8-8V48a8,8,0,0,1,16,0V156.69l50.34-50.35a8,8,0,0,1,11.32,0L128,132.69,180.69,80H160a8,8,0,0,1,0-16h40a8,8,0,0,1,8,8v40a8,8,0,0,1-16,0V91.31l-58.34,58.35a8,8,0,0,1-11.32,0L96,123.31l-56,56V200H224A8,8,0,0,1,232,208Z"/></symbol>
+<symbol id="i-chart-bar" viewBox="0 0 256 256"><path d="M224,200h-8V40a8,8,0,0,0-8-8H152a8,8,0,0,0-8,8V80H96a8,8,0,0,0-8,8v40H48a8,8,0,0,0-8,8v64H32a8,8,0,0,0,0,16H224a8,8,0,0,0,0-16ZM160,48h40V200H160ZM104,96h40V200H104ZM56,144H88v56H56Z"/></symbol>
+<symbol id="i-trend-up" viewBox="0 0 256 256"><path d="M240,56v64a8,8,0,0,1-16,0V75.31l-82.34,82.35a8,8,0,0,1-11.32,0L96,123.31,29.66,189.66a8,8,0,0,1-11.32-11.32l72-72a8,8,0,0,1,11.32,0L136,140.69,212.69,64H168a8,8,0,0,1,0-16h64A8,8,0,0,1,240,56Z"/></symbol>
+<symbol id="i-trend-down" viewBox="0 0 256 256"><path d="M240,128v64a8,8,0,0,1-8,8H168a8,8,0,0,1,0-16h44.69L136,107.31l-34.34,34.35a8,8,0,0,1-11.32,0l-72-72A8,8,0,0,1,29.66,58.34L96,124.69l34.34-34.35a8,8,0,0,1,11.32,0L224,172.69V128a8,8,0,0,1,16,0Z"/></symbol>
+<symbol id="i-wallet" viewBox="0 0 256 256"><path d="M216,64H56a8,8,0,0,1,0-16H192a8,8,0,0,0,0-16H56A24,24,0,0,0,32,56V184a24,24,0,0,0,24,24H216a16,16,0,0,0,16-16V80A16,16,0,0,0,216,64Zm0,128H56a8,8,0,0,1-8-8V78.63A23.84,23.84,0,0,0,56,80H216Zm-48-60a12,12,0,1,1,12,12A12,12,0,0,1,168,132Z"/></symbol>
+<symbol id="i-currency-circle-dollar" viewBox="0 0 256 256"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm40-68a28,28,0,0,1-28,28h-4v8a8,8,0,0,1-16,0v-8H104a8,8,0,0,1,0-16h36a12,12,0,0,0,0-24H116a28,28,0,0,1,0-56h4V72a8,8,0,0,1,16,0v8h16a8,8,0,0,1,0,16H116a12,12,0,0,0,0,24h24A28,28,0,0,1,168,148Z"/></symbol>
+<symbol id="i-chat-circle" viewBox="0 0 256 256"><path d="M128,24A104,104,0,0,0,36.18,176.88L24.83,210.93a16,16,0,0,0,20.24,20.24l34.05-11.35A104,104,0,1,0,128,24Zm0,192a87.87,87.87,0,0,1-44.06-11.81,8,8,0,0,0-6.54-.67L40,216,52.47,178.6a8,8,0,0,0-.66-6.54A88,88,0,1,1,128,216Z"/></symbol>
+<symbol id="i-paper-plane-tilt" viewBox="0 0 256 256"><path d="M227.32,28.68a16,16,0,0,0-15.66-4.08l-.15,0L19.57,82.84a16,16,0,0,0-2.49,29.8L102,154l41.3,84.87A15.86,15.86,0,0,0,157.74,248q.69,0,1.38-.06a15.88,15.88,0,0,0,14-11.51l58.2-191.94c0-.05,0-.1,0-.15A16,16,0,0,0,227.32,28.68ZM157.83,231.85l-.05.14,0-.07-40.06-82.3,48-48a8,8,0,0,0-11.31-11.31l-48,48L24.08,98.25l-.07,0,.14,0L216,40Z"/></symbol>
+<symbol id="i-eye" viewBox="0 0 256 256"><path d="M247.31,124.76c-.35-.79-8.82-19.58-27.65-38.41C194.57,61.26,162.88,48,128,48S61.43,61.26,36.34,86.35C17.51,105.18,9,124,8.69,124.76a8,8,0,0,0,0,6.5c.35.79,8.82,19.57,27.65,38.4C61.43,194.74,93.12,208,128,208s66.57-13.26,91.66-38.34c18.83-18.83,27.3-37.61,27.65-38.4A8,8,0,0,0,247.31,124.76ZM128,192c-30.78,0-57.67-11.19-79.93-33.25A133.47,133.47,0,0,1,25,128,133.33,133.33,0,0,1,48.07,97.25C70.33,75.19,97.22,64,128,64s57.67,11.19,79.93,33.25A133.46,133.46,0,0,1,231.05,128C223.84,141.46,192.43,192,128,192Zm0-112a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160Z"/></symbol>
+<symbol id="i-cursor-click" viewBox="0 0 256 256"><path d="M88,24V16a8,8,0,0,1,16,0v8a8,8,0,0,1-16,0ZM16,104h8a8,8,0,0,0,0-16H16a8,8,0,0,0,0,16ZM124.42,39.16a8,8,0,0,0,10.74-3.58l8-16a8,8,0,0,0-14.31-7.16l-8,16A8,8,0,0,0,124.42,39.16Zm-96,81.69-16,8a8,8,0,0,0,7.16,14.31l16-8a8,8,0,1,0-7.16-14.31ZM219.31,184a16,16,0,0,1,0,22.63l-12.68,12.68a16,16,0,0,1-22.63,0L132.7,168,115,214.09c0,.1-.08.21-.13.32a15.83,15.83,0,0,1-14.6,9.59l-.79,0a15.83,15.83,0,0,1-14.41-11L32.8,52.92A16,16,0,0,1,52.92,32.8L213,85.07a16,16,0,0,1,1.41,29.8l-.32.13L168,132.69ZM208,195.31,156.69,144h0a16,16,0,0,1,4.93-26l.32-.14,45.95-17.64L48,48l52.2,159.86,17.65-46c0-.11.08-.22.13-.33a16,16,0,0,1,11.69-9.34,16.72,16.72,0,0,1,3-.28,16,16,0,0,1,11.3,4.69L195.31,208Z"/></symbol>
+<symbol id="i-target" viewBox="0 0 256 256"><path d="M221.87,83.16A104.1,104.1,0,1,1,195.67,49l22.67-22.68a8,8,0,0,1,11.32,11.32l-96,96a8,8,0,0,1-11.32-11.32l27.72-27.72a40,40,0,1,0,17.87,31.09,8,8,0,1,1,16-.9,56,56,0,1,1-22.38-41.65L184.3,60.39a87.88,87.88,0,1,0,23.13,29.67,8,8,0,0,1,14.44-6.9Z"/></symbol>
+<symbol id="i-list-checks" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H128a8,8,0,0,1,0-16h88A8,8,0,0,1,224,128ZM128,72h88a8,8,0,0,0,0-16H128a8,8,0,0,0,0,16Zm88,112H128a8,8,0,0,0,0,16h88a8,8,0,0,0,0-16ZM82.34,42.34,56,68.69,45.66,58.34A8,8,0,0,0,34.34,69.66l16,16a8,8,0,0,0,11.32,0l32-32A8,8,0,0,0,82.34,42.34Zm0,64L56,132.69,45.66,122.34a8,8,0,0,0-11.32,11.32l16,16a8,8,0,0,0,11.32,0l32-32a8,8,0,0,0-11.32-11.32Zm0,64L56,196.69,45.66,186.34a8,8,0,0,0-11.32,11.32l16,16a8,8,0,0,0,11.32,0l32-32a8,8,0,0,0-11.32-11.32Z"/></symbol>
+<symbol id="i-clipboard-text" viewBox="0 0 256 256"><path d="M168,152a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,152Zm-8-40H96a8,8,0,0,0,0,16h64a8,8,0,0,0,0-16Zm56-64V216a16,16,0,0,1-16,16H56a16,16,0,0,1-16-16V48A16,16,0,0,1,56,32H92.26a47.92,47.92,0,0,1,71.48,0H200A16,16,0,0,1,216,48ZM96,64h64a32,32,0,0,0-64,0ZM200,48H173.25A47.93,47.93,0,0,1,176,64v8a8,8,0,0,1-8,8H88a8,8,0,0,1-8-8V64a47.93,47.93,0,0,1,2.75-16H56V216H200Z"/></symbol>
+<symbol id="i-seal-check" viewBox="0 0 256 256"><path d="M225.86,102.82c-3.77-3.94-7.67-8-9.14-11.57-1.36-3.27-1.44-8.69-1.52-13.94-.15-9.76-.31-20.82-8-28.51s-18.75-7.85-28.51-8c-5.25-.08-10.67-.16-13.94-1.52-3.56-1.47-7.63-5.37-11.57-9.14C146.28,23.51,138.44,16,128,16s-18.27,7.51-25.18,14.14c-3.94,3.77-8,7.67-11.57,9.14C88,40.64,82.56,40.72,77.31,40.8c-9.76.15-20.82.31-28.51,8S41,67.55,40.8,77.31c-.08,5.25-.16,10.67-1.52,13.94-1.47,3.56-5.37,7.63-9.14,11.57C23.51,109.72,16,117.56,16,128s7.51,18.27,14.14,25.18c3.77,3.94,7.67,8,9.14,11.57,1.36,3.27,1.44,8.69,1.52,13.94.15,9.76.31,20.82,8,28.51s18.75,7.85,28.51,8c5.25.08,10.67.16,13.94,1.52,3.56,1.47,7.63,5.37,11.57,9.14C109.72,232.49,117.56,240,128,240s18.27-7.51,25.18-14.14c3.94-3.77,8-7.67,11.57-9.14,3.27-1.36,8.69-1.44,13.94-1.52,9.76-.15,20.82-.31,28.51-8s7.85-18.75,8-28.51c.08-5.25.16-10.67,1.52-13.94,1.47-3.56,5.37-7.63,9.14-11.57C232.49,146.28,240,138.44,240,128S232.49,109.73,225.86,102.82Zm-11.55,39.29c-4.79,5-9.75,10.17-12.38,16.52-2.52,6.1-2.63,13.07-2.73,19.82-.1,7-.21,14.33-3.32,17.43s-10.39,3.22-17.43,3.32c-6.75.1-13.72.21-19.82,2.73-6.35,2.63-11.52,7.59-16.52,12.38S132,224,128,224s-9.15-4.92-14.11-9.69-10.17-9.75-16.52-12.38c-6.1-2.52-13.07-2.63-19.82-2.73-7-.1-14.33-.21-17.43-3.32s-3.22-10.39-3.32-17.43c-.1-6.75-.21-13.72-2.73-19.82-2.63-6.35-7.59-11.52-12.38-16.52S32,132,32,128s4.92-9.15,9.69-14.11,9.75-10.17,12.38-16.52c2.52-6.1,2.63-13.07,2.73-19.82.1-7,.21-14.33,3.32-17.43S70.51,56.9,77.55,56.8c6.75-.1,13.72-.21,19.82-2.73,6.35-2.63,11.52-7.59,16.52-12.38S124,32,128,32s9.15,4.92,14.11,9.69,10.17,9.75,16.52,12.38c6.1,2.52,13.07,2.63,19.82,2.73,7,.1,14.33.21,17.43,3.32s3.22,10.39,3.32,17.43c.1,6.75.21,13.72,2.73,19.82,2.63,6.35,7.59,11.52,12.38,16.52S224,124,224,128,219.08,137.15,214.31,142.11ZM173.66,98.34a8,8,0,0,1,0,11.32l-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35A8,8,0,0,1,173.66,98.34Z"/></symbol>
+<symbol id="i-image" viewBox="0 0 256 256"><path d="M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,16V158.75l-26.07-26.06a16,16,0,0,0-22.63,0l-20,20-44-44a16,16,0,0,0-22.62,0L40,149.37V56ZM40,172l52-52,80,80H40Zm176,28H194.63l-36-36,20-20L216,181.38V200ZM144,100a12,12,0,1,1,12,12A12,12,0,0,1,144,100Z"/></symbol>
+<symbol id="i-image-square" viewBox="0 0 256 256"><path d="M208,32H48A16,16,0,0,0,32,48V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V48A16,16,0,0,0,208,32ZM48,48H208v77.38l-24.69-24.7a16,16,0,0,0-22.62,0L53.37,208H48ZM208,208H76l96-96,36,36v60ZM96,120A24,24,0,1,0,72,96,24,24,0,0,0,96,120Zm0-32a8,8,0,1,1-8,8A8,8,0,0,1,96,88Z"/></symbol>
+<symbol id="i-video" viewBox="0 0 256 256"><path d="M164.44,105.34l-48-32A8,8,0,0,0,104,80v64a8,8,0,0,0,12.44,6.66l48-32a8,8,0,0,0,0-13.32ZM120,129.05V95l25.58,17ZM216,40H40A16,16,0,0,0,24,56V168a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,128H40V56H216V168Zm16,40a8,8,0,0,1-8,8H32a8,8,0,0,1,0-16H224A8,8,0,0,1,232,208Z"/></symbol>
+<symbol id="i-video-camera" viewBox="0 0 256 256"><path d="M251.77,73a8,8,0,0,0-8.21.39L208,97.05V72a16,16,0,0,0-16-16H32A16,16,0,0,0,16,72V184a16,16,0,0,0,16,16H192a16,16,0,0,0,16-16V159l35.56,23.71A8,8,0,0,0,248,184a8,8,0,0,0,8-8V80A8,8,0,0,0,251.77,73ZM192,184H32V72H192V184Zm48-22.95-32-21.33V116.28L240,95Z"/></symbol>
+<symbol id="i-film-strip" viewBox="0 0 256 256"><path d="M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40ZM40,88h80v80H40Zm96-16V56h32V72Zm-16,0H88V56h32Zm0,112v16H88V184Zm16,0h32v16H136Zm0-16V88h80v80Zm80-96H184V56h32ZM72,56V72H40V56ZM40,184H72v16H40Zm176,16H184V184h32v16Z"/></symbol>
+<symbol id="i-sparkle" viewBox="0 0 256 256"><path d="M197.58,129.06,146,110l-19-51.62a15.92,15.92,0,0,0-29.88,0L78,110l-51.62,19a15.92,15.92,0,0,0,0,29.88L78,178l19,51.62a15.92,15.92,0,0,0,29.88,0L146,178l51.62-19a15.92,15.92,0,0,0,0-29.88ZM137,164.22a8,8,0,0,0-4.74,4.74L112,223.85,91.78,169A8,8,0,0,0,87,164.22L32.15,144,87,123.78A8,8,0,0,0,91.78,119L112,64.15,132.22,119a8,8,0,0,0,4.74,4.74L191.85,144ZM144,40a8,8,0,0,1,8-8h16V16a8,8,0,0,1,16,0V32h16a8,8,0,0,1,0,16H184V64a8,8,0,0,1-16,0V48H152A8,8,0,0,1,144,40ZM248,88a8,8,0,0,1-8,8h-8v8a8,8,0,0,1-16,0V96h-8a8,8,0,0,1,0-16h8V72a8,8,0,0,1,16,0v8h8A8,8,0,0,1,248,88Z"/></symbol>
+<symbol id="i-star" viewBox="0 0 256 256"><path d="M239.18,97.26A16.38,16.38,0,0,0,224.92,86l-59-4.76L143.14,26.15a16.36,16.36,0,0,0-30.27,0L90.11,81.23,31.08,86a16.46,16.46,0,0,0-9.37,28.86l45,38.83L53,211.75a16.38,16.38,0,0,0,24.5,17.82L128,198.49l50.53,31.08A16.4,16.4,0,0,0,203,211.75l-13.76-58.07,45-38.83A16.43,16.43,0,0,0,239.18,97.26Zm-15.34,5.47-48.7,42a8,8,0,0,0-2.56,7.91l14.88,62.8a.37.37,0,0,1-.17.48c-.18.14-.23.11-.38,0l-54.72-33.65a8,8,0,0,0-8.38,0L69.09,215.94c-.15.09-.19.12-.38,0a.37.37,0,0,1-.17-.48l14.88-62.8a8,8,0,0,0-2.56-7.91l-48.7-42c-.12-.1-.23-.19-.13-.5s.18-.27.33-.29l63.92-5.16A8,8,0,0,0,103,91.86l24.62-59.61c.08-.17.11-.25.35-.25s.27.08.35.25L153,91.86a8,8,0,0,0,6.75,4.92l63.92,5.16c.15,0,.24,0,.33.29S224,102.63,223.84,102.73Z"/></symbol>
+<symbol id="i-lightning" viewBox="0 0 256 256"><path d="M215.79,118.17a8,8,0,0,0-5-5.66L153.18,90.9l14.66-73.33a8,8,0,0,0-13.69-7l-112,120a8,8,0,0,0,3,13l57.63,21.61L88.16,238.43a8,8,0,0,0,13.69,7l112-120A8,8,0,0,0,215.79,118.17ZM109.37,214l10.47-52.38a8,8,0,0,0-5-9.06L62,132.71l84.62-90.66L136.16,94.43a8,8,0,0,0,5,9.06l52.8,19.8Z"/></symbol>
+<symbol id="i-magic-wand" viewBox="0 0 256 256"><path d="M48,64a8,8,0,0,1,8-8H72V40a8,8,0,0,1,16,0V56h16a8,8,0,0,1,0,16H88V88a8,8,0,0,1-16,0V72H56A8,8,0,0,1,48,64ZM184,192h-8v-8a8,8,0,0,0-16,0v8h-8a8,8,0,0,0,0,16h8v8a8,8,0,0,0,16,0v-8h8a8,8,0,0,0,0-16Zm56-48H224V128a8,8,0,0,0-16,0v16H192a8,8,0,0,0,0,16h16v16a8,8,0,0,0,16,0V160h16a8,8,0,0,0,0-16ZM219.31,80,80,219.31a16,16,0,0,1-22.62,0L36.68,198.63a16,16,0,0,1,0-22.63L176,36.69a16,16,0,0,1,22.63,0l20.68,20.68A16,16,0,0,1,219.31,80Zm-54.63,32L144,91.31l-96,96L68.68,208ZM208,68.69,187.31,48l-32,32L176,100.69Z"/></symbol>
+<symbol id="i-sun" viewBox="0 0 256 256"><path d="M120,40V16a8,8,0,0,1,16,0V40a8,8,0,0,1-16,0Zm72,88a64,64,0,1,1-64-64A64.07,64.07,0,0,1,192,128Zm-16,0a48,48,0,1,0-48,48A48.05,48.05,0,0,0,176,128ZM58.34,69.66A8,8,0,0,0,69.66,58.34l-16-16A8,8,0,0,0,42.34,53.66Zm0,116.68-16,16a8,8,0,0,0,11.32,11.32l16-16a8,8,0,0,0-11.32-11.32ZM192,72a8,8,0,0,0,5.66-2.34l16-16a8,8,0,0,0-11.32-11.32l-16,16A8,8,0,0,0,192,72Zm5.66,114.34a8,8,0,0,0-11.32,11.32l16,16a8,8,0,0,0,11.32-11.32ZM48,128a8,8,0,0,0-8-8H16a8,8,0,0,0,0,16H40A8,8,0,0,0,48,128Zm80,80a8,8,0,0,0-8,8v24a8,8,0,0,0,16,0V216A8,8,0,0,0,128,208Zm112-88H216a8,8,0,0,0,0,16h24a8,8,0,0,0,0-16Z"/></symbol>
+<symbol id="i-moon" viewBox="0 0 256 256"><path d="M233.54,142.23a8,8,0,0,0-8-2,88.08,88.08,0,0,1-109.8-109.8,8,8,0,0,0-10-10,104.84,104.84,0,0,0-52.91,37A104,104,0,0,0,136,224a103.09,103.09,0,0,0,62.52-20.88,104.84,104.84,0,0,0,37-52.91A8,8,0,0,0,233.54,142.23ZM188.9,190.34A88,88,0,0,1,65.66,67.11a89,89,0,0,1,31.4-26A106,106,0,0,0,96,56,104.11,104.11,0,0,0,200,160a106,106,0,0,0,14.92-1.06A89,89,0,0,1,188.9,190.34Z"/></symbol>
+<symbol id="i-squares-four" viewBox="0 0 256 256"><path d="M104,40H56A16,16,0,0,0,40,56v48a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V56A16,16,0,0,0,104,40Zm0,64H56V56h48v48Zm96-64H152a16,16,0,0,0-16,16v48a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V56A16,16,0,0,0,200,40Zm0,64H152V56h48v48Zm-96,32H56a16,16,0,0,0-16,16v48a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V152A16,16,0,0,0,104,136Zm0,64H56V152h48v48Zm96-64H152a16,16,0,0,0-16,16v48a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V152A16,16,0,0,0,200,136Zm0,64H152V152h48v48Z"/></symbol>
+<symbol id="i-folder" viewBox="0 0 256 256"><path d="M216,72H131.31L104,44.69A15.86,15.86,0,0,0,92.69,40H40A16,16,0,0,0,24,56V200.62A15.4,15.4,0,0,0,39.38,216H216.89A15.13,15.13,0,0,0,232,200.89V88A16,16,0,0,0,216,72ZM40,56H92.69l16,16H40ZM216,200H40V88H216Z"/></symbol>
+<symbol id="i-folder-open" viewBox="0 0 256 256"><path d="M245,110.64A16,16,0,0,0,232,104H216V88a16,16,0,0,0-16-16H130.67L102.94,51.2a16.14,16.14,0,0,0-9.6-3.2H40A16,16,0,0,0,24,64V208h0a8,8,0,0,0,8,8H211.1a8,8,0,0,0,7.59-5.47l28.49-85.47A16.05,16.05,0,0,0,245,110.64ZM93.34,64,123.2,86.4A8,8,0,0,0,128,88h72v16H69.77a16,16,0,0,0-15.18,10.94L40,158.7V64Zm112,136H43.1l26.67-80H232Z"/></symbol>
+<symbol id="i-images" viewBox="0 0 256 256"><path d="M216,40H72A16,16,0,0,0,56,56V72H40A16,16,0,0,0,24,88V200a16,16,0,0,0,16,16H184a16,16,0,0,0,16-16V184h16a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40ZM72,56H216v62.75l-10.07-10.06a16,16,0,0,0-22.63,0l-20,20-44-44a16,16,0,0,0-22.62,0L72,109.37ZM184,200H40V88H56v80a16,16,0,0,0,16,16H184Zm32-32H72V132l36-36,49.66,49.66a8,8,0,0,0,11.31,0L194.63,120,216,141.38V168ZM160,84a12,12,0,1,1,12,12A12,12,0,0,1,160,84Z"/></symbol>
+<symbol id="i-storefront" viewBox="0 0 256 256"><path d="M232,96a7.89,7.89,0,0,0-.3-2.2L217.35,43.6A16.07,16.07,0,0,0,202,32H54A16.07,16.07,0,0,0,38.65,43.6L24.31,93.8A7.89,7.89,0,0,0,24,96h0v16a40,40,0,0,0,16,32v72a8,8,0,0,0,8,8H208a8,8,0,0,0,8-8V144a40,40,0,0,0,16-32V96ZM54,48H202l11.42,40H42.61Zm50,56h48v8a24,24,0,0,1-48,0Zm-16,0v8a24,24,0,0,1-35.12,21.26,7.88,7.88,0,0,0-1.82-1.06A24,24,0,0,1,40,112v-8ZM200,208H56V151.2a40.57,40.57,0,0,0,8,.8,40,40,0,0,0,32-16,40,40,0,0,0,64,0,40,40,0,0,0,32,16,40.57,40.57,0,0,0,8-.8Zm4.93-75.8a8.08,8.08,0,0,0-1.8,1.05A24,24,0,0,1,168,112v-8h48v8A24,24,0,0,1,204.93,132.2Z"/></symbol>
+<symbol id="i-tag" viewBox="0 0 256 256"><path d="M243.31,136,144,36.69A15.86,15.86,0,0,0,132.69,32H40a8,8,0,0,0-8,8v92.69A15.86,15.86,0,0,0,36.69,144L136,243.31a16,16,0,0,0,22.63,0l84.68-84.68a16,16,0,0,0,0-22.63Zm-96,96L48,132.69V48h84.69L232,147.31ZM96,84A12,12,0,1,1,84,72,12,12,0,0,1,96,84Z"/></symbol>
+<symbol id="i-flag" viewBox="0 0 256 256"><path d="M42.76,50A8,8,0,0,0,40,56V224a8,8,0,0,0,16,0V179.77c26.79-21.16,49.87-9.75,76.45,3.41,16.4,8.11,34.06,16.85,53,16.85,13.93,0,28.54-4.75,43.82-18a8,8,0,0,0,2.76-6V56A8,8,0,0,0,218.76,50c-28,24.23-51.72,12.49-79.21-1.12C111.07,34.76,78.78,18.79,42.76,50ZM216,172.25c-26.79,21.16-49.87,9.74-76.45-3.41-25-12.35-52.81-26.13-83.55-8.4V59.79c26.79-21.16,49.87-9.75,76.45,3.4,25,12.35,52.82,26.13,83.55,8.4Z"/></symbol>
+<symbol id="i-broadcast" viewBox="0 0 256 256"><path d="M128,88a40,40,0,1,0,40,40A40,40,0,0,0,128,88Zm0,64a24,24,0,1,1,24-24A24,24,0,0,1,128,152Zm73.71,7.14a80,80,0,0,1-14.08,22.2,8,8,0,0,1-11.92-10.67,63.95,63.95,0,0,0,0-85.33,8,8,0,1,1,11.92-10.67,80.08,80.08,0,0,1,14.08,84.47ZM69,103.09a64,64,0,0,0,11.26,67.58,8,8,0,0,1-11.92,10.67,79.93,79.93,0,0,1,0-106.67A8,8,0,1,1,80.29,85.34,63.77,63.77,0,0,0,69,103.09ZM248,128a119.58,119.58,0,0,1-34.29,84,8,8,0,1,1-11.42-11.2,103.9,103.9,0,0,0,0-145.56A8,8,0,1,1,213.71,44,119.58,119.58,0,0,1,248,128ZM53.71,200.78A8,8,0,1,1,42.29,212a119.87,119.87,0,0,1,0-168,8,8,0,1,1,11.42,11.2,103.9,103.9,0,0,0,0,145.56Z"/></symbol>
+<symbol id="i-headphones" viewBox="0 0 256 256"><path d="M201.89,54.66A103.43,103.43,0,0,0,128.79,24H128A104,104,0,0,0,24,128v56a24,24,0,0,0,24,24H64a24,24,0,0,0,24-24V144a24,24,0,0,0-24-24H40.36A88,88,0,0,1,128,40h.67a87.71,87.71,0,0,1,87,80H192a24,24,0,0,0-24,24v40a24,24,0,0,0,24,24h16a24,24,0,0,0,24-24V128A103.41,103.41,0,0,0,201.89,54.66ZM64,136a8,8,0,0,1,8,8v40a8,8,0,0,1-8,8H48a8,8,0,0,1-8-8V136Zm152,48a8,8,0,0,1-8,8H192a8,8,0,0,1-8-8V144a8,8,0,0,1,8-8h24Z"/></symbol>
+<symbol id="i-timer" viewBox="0 0 256 256"><path d="M128,40a96,96,0,1,0,96,96A96.11,96.11,0,0,0,128,40Zm0,176a80,80,0,1,1,80-80A80.09,80.09,0,0,1,128,216ZM173.66,90.34a8,8,0,0,1,0,11.32l-40,40a8,8,0,0,1-11.32-11.32l40-40A8,8,0,0,1,173.66,90.34ZM96,16a8,8,0,0,1,8-8h48a8,8,0,0,1,0,16H104A8,8,0,0,1,96,16Z"/></symbol>
+<symbol id="i-device-mobile" viewBox="0 0 256 256"><path d="M176,16H80A24,24,0,0,0,56,40V216a24,24,0,0,0,24,24h96a24,24,0,0,0,24-24V40A24,24,0,0,0,176,16ZM72,64H184V192H72Zm8-32h96a8,8,0,0,1,8,8v8H72V40A8,8,0,0,1,80,32Zm96,192H80a8,8,0,0,1-8-8v-8H184v8A8,8,0,0,1,176,224Z"/></symbol>
+<symbol id="i-desktop" viewBox="0 0 256 256"><path d="M208,40H48A24,24,0,0,0,24,64V176a24,24,0,0,0,24,24h72v16H96a8,8,0,0,0,0,16h64a8,8,0,0,0,0-16H136V200h72a24,24,0,0,0,24-24V64A24,24,0,0,0,208,40ZM48,56H208a8,8,0,0,1,8,8v80H40V64A8,8,0,0,1,48,56ZM208,184H48a8,8,0,0,1-8-8V160H216v16A8,8,0,0,1,208,184Z"/></symbol>
+<symbol id="i-monitor-play" viewBox="0 0 256 256"><path d="M208,40H48A24,24,0,0,0,24,64V176a24,24,0,0,0,24,24H208a24,24,0,0,0,24-24V64A24,24,0,0,0,208,40Zm8,136a8,8,0,0,1-8,8H48a8,8,0,0,1-8-8V64a8,8,0,0,1,8-8H208a8,8,0,0,1,8,8Zm-48,48a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,224Zm-3.56-110.66-48-32A8,8,0,0,0,104,88v64a8,8,0,0,0,12.44,6.66l48-32a8,8,0,0,0,0-13.32ZM120,137.05V103l25.58,17Z"/></symbol>
+<symbol id="i-camera" viewBox="0 0 256 256"><path d="M208,56H180.28L166.65,35.56A8,8,0,0,0,160,32H96a8,8,0,0,0-6.65,3.56L75.71,56H48A24,24,0,0,0,24,80V192a24,24,0,0,0,24,24H208a24,24,0,0,0,24-24V80A24,24,0,0,0,208,56Zm8,136a8,8,0,0,1-8,8H48a8,8,0,0,1-8-8V80a8,8,0,0,1,8-8H80a8,8,0,0,0,6.66-3.56L100.28,48h55.43l13.63,20.44A8,8,0,0,0,176,72h32a8,8,0,0,1,8,8ZM128,88a44,44,0,1,0,44,44A44.05,44.05,0,0,0,128,88Zm0,72a28,28,0,1,1,28-28A28,28,0,0,1,128,160Z"/></symbol>
+<symbol id="i-scissors" viewBox="0 0 256 256"><path d="M157.73,113.13A8,8,0,0,1,159.82,102L227.48,55.7a8,8,0,0,1,9,13.21l-67.67,46.3a7.92,7.92,0,0,1-4.51,1.4A8,8,0,0,1,157.73,113.13Zm80.87,85.09a8,8,0,0,1-11.12,2.08L136,137.7,93.49,166.78a36,36,0,1,1-9-13.19L121.83,128,84.44,102.41a35.86,35.86,0,1,1,9-13.19l143,97.87A8,8,0,0,1,238.6,198.22ZM80,180a20,20,0,1,0-5.86,14.14A19.85,19.85,0,0,0,80,180ZM74.14,90.13a20,20,0,1,0-28.28,0A19.85,19.85,0,0,0,74.14,90.13Z"/></symbol>
+<symbol id="i-palette" viewBox="0 0 256 256"><path d="M200.77,53.89A103.27,103.27,0,0,0,128,24h-1.07A104,104,0,0,0,24,128c0,43,26.58,79.06,69.36,94.17A32,32,0,0,0,136,192a16,16,0,0,1,16-16h46.21a31.81,31.81,0,0,0,31.2-24.88,104.43,104.43,0,0,0,2.59-24A103.28,103.28,0,0,0,200.77,53.89Zm13,93.71A15.89,15.89,0,0,1,198.21,160H152a32,32,0,0,0-32,32,16,16,0,0,1-21.31,15.07C62.49,194.3,40,164,40,128a88,88,0,0,1,87.09-88h.9a88.35,88.35,0,0,1,88,87.25A88.86,88.86,0,0,1,213.81,147.6ZM140,76a12,12,0,1,1-12-12A12,12,0,0,1,140,76ZM96,100A12,12,0,1,1,84,88,12,12,0,0,1,96,100Zm0,56a12,12,0,1,1-12-12A12,12,0,0,1,96,156Zm88-56a12,12,0,1,1-12-12A12,12,0,0,1,184,100Z"/></symbol>
+<symbol id="i-paint-brush" viewBox="0 0 256 256"><path d="M232,32a8,8,0,0,0-8-8c-44.08,0-89.31,49.71-114.43,82.63A60,60,0,0,0,32,164c0,30.88-19.54,44.73-20.47,45.37A8,8,0,0,0,16,224H92a60,60,0,0,0,57.37-77.57C182.3,121.31,232,76.08,232,32ZM92,208H34.63C41.38,198.41,48,183.92,48,164a44,44,0,1,1,44,44Zm32.42-94.45q5.14-6.66,10.09-12.55A76.23,76.23,0,0,1,155,121.49q-5.9,4.94-12.55,10.09A60.54,60.54,0,0,0,124.42,113.55Zm42.7-2.68a92.57,92.57,0,0,0-22-22c31.78-34.53,55.75-45,69.9-47.91C212.17,55.12,201.65,79.09,167.12,110.87Z"/></symbol>
+<symbol id="i-plant" viewBox="0 0 256 256"><path d="M247.63,47.89a8,8,0,0,0-7.52-7.52c-51.76-3-93.32,12.74-111.18,42.22-11.8,19.49-11.78,43.16-.16,65.74a71.34,71.34,0,0,0-14.17,27L98.33,159c7.82-16.33,7.52-33.35-1-47.49-13.2-21.79-43.67-33.47-81.5-31.25a8,8,0,0,0-7.52,7.52c-2.23,37.83,9.46,68.3,31.25,81.5A45.82,45.82,0,0,0,63.44,176,54.58,54.58,0,0,0,87,170.33l25,25V224a8,8,0,0,0,16,0V194.51a55.61,55.61,0,0,1,12.27-35,73.91,73.91,0,0,0,33.31,8.4,60.9,60.9,0,0,0,31.83-8.86C234.89,141.21,250.67,99.65,247.63,47.89ZM47.81,155.6C32.47,146.31,23.79,124.32,24,96c28.32-.24,50.31,8.47,59.6,23.81,4.85,8,5.64,17.33,2.46,26.94L61.65,122.34a8,8,0,0,0-11.31,11.31l24.41,24.41C65.14,161.24,55.82,160.45,47.81,155.6Zm149.31-10.22c-13.4,8.11-29.15,8.73-45.15,2l53.69-53.7a8,8,0,0,0-11.31-11.31L140.65,136c-6.76-16-6.15-31.76,2-45.15,13.94-23,47-35.82,89.33-34.83C232.94,98.34,220.14,131.44,197.12,145.38Z"/></symbol>
+<symbol id="i-flower-lotus" viewBox="0 0 256 256"><path d="M245.83,121.63a15.53,15.53,0,0,0-9.52-7.33,73.51,73.51,0,0,0-22.17-2.22c4-19.85,1-35.55-2.06-44.86a16.15,16.15,0,0,0-18.79-10.88,85.53,85.53,0,0,0-28.55,12.12,94.58,94.58,0,0,0-27.11-33.25,16.05,16.05,0,0,0-19.26,0A94.48,94.48,0,0,0,91.26,68.46,85.53,85.53,0,0,0,62.71,56.34,16.15,16.15,0,0,0,43.92,67.22c-3,9.31-6,25-2.06,44.86a73.51,73.51,0,0,0-22.17,2.22,15.53,15.53,0,0,0-9.52,7.33,16,16,0,0,0-1.6,12.27c3.39,12.57,13.8,36.48,45.33,55.32S113.13,208,128.05,208s42.67,0,74-18.78c31.53-18.84,41.94-42.75,45.33-55.32A16,16,0,0,0,245.83,121.63ZM59.14,72.14a.2.2,0,0,1,.23-.15A70.43,70.43,0,0,1,85.18,83.66,118.65,118.65,0,0,0,80,119.17c0,18.74,3.77,34,9.11,46.28A123.59,123.59,0,0,1,69.57,140C51.55,108.62,55.3,84,59.14,72.14Zm3,103.35C35.47,159.57,26.82,140.05,24,129.7a59.82,59.82,0,0,1,22.5-1.17,129.08,129.08,0,0,0,9.15,19.41,142.28,142.28,0,0,0,34,39.56A114.92,114.92,0,0,1,62.1,175.49ZM128,190.4c-9.33-6.94-32-28.23-32-71.23C96,76.7,118.38,55.24,128,48c9.62,7.26,32,28.72,32,71.19C160,162.17,137.33,183.46,128,190.4ZM170.82,83.66A70.43,70.43,0,0,1,196.63,72a.2.2,0,0,1,.23.15C200.7,84,204.45,108.62,186.43,140a123.32,123.32,0,0,1-19.54,25.48c5.34-12.26,9.11-27.54,9.11-46.28A118.65,118.65,0,0,0,170.82,83.66ZM232,129.72c-2.77,10.25-11.4,29.81-38.09,45.77a114.92,114.92,0,0,1-27.55,12,142.28,142.28,0,0,0,34-39.56,129.08,129.08,0,0,0,9.15-19.41A59.69,59.69,0,0,1,232,129.71Z"/></symbol>
+<symbol id="i-butterfly" viewBox="0 0 256 256"><path d="M232.7,50.48C229,45.7,221.84,40,209,40c-16.85,0-38.46,11.28-57.81,30.16A140.07,140.07,0,0,0,136,87.53V56a8,8,0,0,0-16,0V87.53a140.07,140.07,0,0,0-15.15-17.37C85.49,51.28,63.88,40,47,40,34.16,40,27,45.7,23.3,50.48c-6.82,8.77-12.18,24.08-.21,71.2,6.05,23.83,19.51,33,30.63,36.42A44,44,0,0,0,128,205.27a44,44,0,0,0,74.28-47.17c11.12-3.4,24.57-12.59,30.63-36.42C239.63,95.24,244.85,66.1,232.7,50.48ZM92,208A28.12,28.12,0,0,1,88.86,152a8,8,0,1,0-1.76-15.9A43.64,43.64,0,0,0,66.36,144c-8.43.09-22-3.57-27.76-26.26C35.72,106.39,27,71.86,35.94,60.3,37.37,58.46,40.09,56,47,56c27.27,0,73,44.88,73,71.67V180A28,28,0,0,1,92,208ZM217.4,117.74c-5.77,22.69-19.33,26.34-27.77,26.26a43.6,43.6,0,0,0-20.74-7.95,8,8,0,1,0-1.76,15.9A28.11,28.11,0,1,1,136,180V127.67C136,100.88,181.69,56,209,56c6.95,0,9.66,2.46,11.1,4.3C229.05,71.86,220.28,106.39,217.4,117.74Z"/></symbol>
+<symbol id="i-drop" viewBox="0 0 256 256"><path d="M174,47.75a254.19,254.19,0,0,0-41.45-38.3,8,8,0,0,0-9.18,0A254.19,254.19,0,0,0,82,47.75C54.51,79.32,40,112.6,40,144a88,88,0,0,0,176,0C216,112.6,201.49,79.32,174,47.75ZM128,216a72.08,72.08,0,0,1-72-72c0-57.23,55.47-105,72-118,16.53,13,72,60.75,72,118A72.08,72.08,0,0,1,128,216Zm55.89-62.66a57.6,57.6,0,0,1-46.56,46.55A8.75,8.75,0,0,1,136,200a8,8,0,0,1-1.32-15.89c16.57-2.79,30.63-16.85,33.44-33.45a8,8,0,0,1,15.78,2.68Z"/></symbol>
+<symbol id="i-coffee" viewBox="0 0 256 256"><path d="M80,56V24a8,8,0,0,1,16,0V56a8,8,0,0,1-16,0Zm40,8a8,8,0,0,0,8-8V24a8,8,0,0,0-16,0V56A8,8,0,0,0,120,64Zm32,0a8,8,0,0,0,8-8V24a8,8,0,0,0-16,0V56A8,8,0,0,0,152,64Zm96,56v8a40,40,0,0,1-37.51,39.91,96.59,96.59,0,0,1-27,40.09H208a8,8,0,0,1,0,16H32a8,8,0,0,1,0-16H56.54A96.3,96.3,0,0,1,24,136V88a8,8,0,0,1,8-8H208A40,40,0,0,1,248,120ZM200,96H40v40a80.27,80.27,0,0,0,45.12,72h69.76A80.27,80.27,0,0,0,200,136Zm32,24a24,24,0,0,0-16-22.62V136a95.78,95.78,0,0,1-1.2,15A24,24,0,0,0,232,128Z"/></symbol>
+<symbol id="i-globe" viewBox="0 0 256 256"><path d="M128,24h0A104,104,0,1,0,232,128,104.12,104.12,0,0,0,128,24Zm88,104a87.61,87.61,0,0,1-3.33,24H174.16a157.44,157.44,0,0,0,0-48h38.51A87.61,87.61,0,0,1,216,128ZM102,168H154a115.11,115.11,0,0,1-26,45A115.27,115.27,0,0,1,102,168Zm-3.9-16a140.84,140.84,0,0,1,0-48h59.88a140.84,140.84,0,0,1,0,48ZM40,128a87.61,87.61,0,0,1,3.33-24H81.84a157.44,157.44,0,0,0,0,48H43.33A87.61,87.61,0,0,1,40,128ZM154,88H102a115.11,115.11,0,0,1,26-45A115.27,115.27,0,0,1,154,88Zm52.33,0H170.71a135.28,135.28,0,0,0-22.3-45.6A88.29,88.29,0,0,1,206.37,88ZM107.59,42.4A135.28,135.28,0,0,0,85.29,88H49.63A88.29,88.29,0,0,1,107.59,42.4ZM49.63,168H85.29a135.28,135.28,0,0,0,22.3,45.6A88.29,88.29,0,0,1,49.63,168Zm98.78,45.6a135.28,135.28,0,0,0,22.3-45.6h35.66A88.29,88.29,0,0,1,148.41,213.6Z"/></symbol>
+<symbol id="i-translate" viewBox="0 0 256 256"><path d="M247.15,212.42l-56-112a8,8,0,0,0-14.31,0l-21.71,43.43A88,88,0,0,1,108,126.93,103.65,103.65,0,0,0,135.69,64H160a8,8,0,0,0,0-16H104V32a8,8,0,0,0-16,0V48H32a8,8,0,0,0,0,16h87.63A87.76,87.76,0,0,1,96,116.35a87.74,87.74,0,0,1-19-31,8,8,0,1,0-15.08,5.34A103.63,103.63,0,0,0,84,127a87.55,87.55,0,0,1-52,17,8,8,0,0,0,0,16,103.46,103.46,0,0,0,64-22.08,104.18,104.18,0,0,0,51.44,21.31l-26.6,53.19a8,8,0,0,0,14.31,7.16L148.94,192h70.11l13.79,27.58A8,8,0,0,0,240,224a8,8,0,0,0,7.15-11.58ZM156.94,176,184,121.89,211.05,176Z"/></symbol>
+<symbol id="i-users" viewBox="0 0 256 256"><path d="M117.25,157.92a60,60,0,1,0-66.5,0A95.83,95.83,0,0,0,3.53,195.63a8,8,0,1,0,13.4,8.74,80,80,0,0,1,134.14,0,8,8,0,0,0,13.4-8.74A95.83,95.83,0,0,0,117.25,157.92ZM40,108a44,44,0,1,1,44,44A44.05,44.05,0,0,1,40,108Zm210.14,98.7a8,8,0,0,1-11.07-2.33A79.83,79.83,0,0,0,172,168a8,8,0,0,1,0-16,44,44,0,1,0-16.34-84.87,8,8,0,1,1-5.94-14.85,60,60,0,0,1,55.53,105.64,95.83,95.83,0,0,1,47.22,37.71A8,8,0,0,1,250.14,206.7Z"/></symbol>
+<symbol id="i-thumbs-up" viewBox="0 0 256 256"><path d="M234,80.12A24,24,0,0,0,216,72H160V56a40,40,0,0,0-40-40,8,8,0,0,0-7.16,4.42L75.06,96H32a16,16,0,0,0-16,16v88a16,16,0,0,0,16,16H204a24,24,0,0,0,23.82-21l12-96A24,24,0,0,0,234,80.12ZM32,112H72v88H32ZM223.94,97l-12,96a8,8,0,0,1-7.94,7H88V105.89l36.71-73.43A24,24,0,0,1,144,56V80a8,8,0,0,0,8,8h64a8,8,0,0,1,7.94,9Z"/></symbol>
+<symbol id="i-arrow-square-out" viewBox="0 0 256 256"><path d="M224,104a8,8,0,0,1-16,0V59.32l-66.33,66.34a8,8,0,0,1-11.32-11.32L196.68,48H152a8,8,0,0,1,0-16h64a8,8,0,0,1,8,8Zm-40,24a8,8,0,0,0-8,8v72H48V80h72a8,8,0,0,0,0-16H48A16,16,0,0,0,32,80V208a16,16,0,0,0,16,16H176a16,16,0,0,0,16-16V136A8,8,0,0,0,184,128Z"/></symbol>
+<symbol id="i-chart-donut" viewBox="0 0 256 256"><path d="M128,24a8,8,0,0,0-8,8V88a8,8,0,0,0,8,8,32,32,0,1,1-27.72,16,8,8,0,0,0-2.93-10.93l-48.5-28A8,8,0,0,0,37.92,76,104,104,0,1,0,128,24ZM48.09,91.1,83,111.26A48.09,48.09,0,0,0,80,128c0,1.53.08,3,.22,4.52L41.28,143A88.16,88.16,0,0,1,48.09,91.1Zm-2.67,67.31,39-10.44A48.1,48.1,0,0,0,120,175.32v40.31A88.2,88.2,0,0,1,45.42,158.41ZM136,215.63V175.32a48,48,0,0,0,0-94.65V40.36a88,88,0,0,1,0,175.27Z"/></symbol>
+<symbol id="i-list-dashes" viewBox="0 0 256 256"><path d="M88,64a8,8,0,0,1,8-8H216a8,8,0,0,1,0,16H96A8,8,0,0,1,88,64Zm128,56H96a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Zm0,64H96a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16ZM56,56H40a8,8,0,0,0,0,16H56a8,8,0,0,0,0-16Zm0,64H40a8,8,0,0,0,0,16H56a8,8,0,0,0,0-16Zm0,64H40a8,8,0,0,0,0,16H56a8,8,0,0,0,0-16Z"/></symbol>
+<symbol id="i-cards-three" viewBox="0 0 256 256"><path d="M208,88H48a16,16,0,0,0-16,16v96a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V104A16,16,0,0,0,208,88Zm0,112H48V104H208v96ZM48,64a8,8,0,0,1,8-8H200a8,8,0,0,1,0,16H56A8,8,0,0,1,48,64ZM64,32a8,8,0,0,1,8-8H184a8,8,0,0,1,0,16H72A8,8,0,0,1,64,32Z"/></symbol>
+<symbol id="i-cube" viewBox="0 0 256 256"><path d="M223.68,66.15,135.68,18h0a15.88,15.88,0,0,0-15.36,0l-88,48.17a16,16,0,0,0-8.32,14v95.64a16,16,0,0,0,8.32,14l88,48.17a15.88,15.88,0,0,0,15.36,0l88-48.17a16,16,0,0,0,8.32-14V80.18A16,16,0,0,0,223.68,66.15ZM128,32h0l80.34,44L128,120,47.66,76ZM40,90l80,43.78v85.79L40,175.82Zm96,129.57V133.82L216,90v85.78Z"/></symbol>
+<symbol id="i-vinyl-record" viewBox="0 0 256 256"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm0-144a56.06,56.06,0,0,0-56,56,8,8,0,0,1-16,0,72.08,72.08,0,0,1,72-72,8,8,0,0,1,0,16Zm72,56a72.08,72.08,0,0,1-72,72,8,8,0,0,1,0-16,56.06,56.06,0,0,0,56-56,8,8,0,0,1,16,0Zm-40,0a32,32,0,1,0-32,32A32,32,0,0,0,160,128Zm-48,0a16,16,0,1,1,16,16A16,16,0,0,1,112,128Z"/></symbol>
+<symbol id="i-equalizer" viewBox="0 0 256 256"><path d="M80,96a8,8,0,0,1-8,8H24a8,8,0,0,1,0-16H72A8,8,0,0,1,80,96Zm-8,24H24a8,8,0,0,0,0,16H72a8,8,0,0,0,0-16Zm0,32H24a8,8,0,0,0,0,16H72a8,8,0,0,0,0-16Zm0,32H24a8,8,0,0,0,0,16H72a8,8,0,0,0,0-16Zm80-64H104a8,8,0,0,0,0,16h48a8,8,0,0,0,0-16Zm0,32H104a8,8,0,0,0,0,16h48a8,8,0,0,0,0-16Zm0,32H104a8,8,0,0,0,0,16h48a8,8,0,0,0,0-16Zm80-96H184a8,8,0,0,0,0,16h48a8,8,0,0,0,0-16ZM184,72h48a8,8,0,0,0,0-16H184a8,8,0,0,0,0,16Zm48,48H184a8,8,0,0,0,0,16h48a8,8,0,0,0,0-16Zm0,32H184a8,8,0,0,0,0,16h48a8,8,0,0,0,0-16Zm0,32H184a8,8,0,0,0,0,16h48a8,8,0,0,0,0-16Z"/></symbol>
+<symbol id="i-waveform" viewBox="0 0 256 256"><path d="M56,96v64a8,8,0,0,1-16,0V96a8,8,0,0,1,16,0ZM88,24a8,8,0,0,0-8,8V224a8,8,0,0,0,16,0V32A8,8,0,0,0,88,24Zm40,32a8,8,0,0,0-8,8V192a8,8,0,0,0,16,0V64A8,8,0,0,0,128,56Zm40,32a8,8,0,0,0-8,8v64a8,8,0,0,0,16,0V96A8,8,0,0,0,168,88Zm40-16a8,8,0,0,0-8,8v96a8,8,0,0,0,16,0V80A8,8,0,0,0,208,72Z"/></symbol>
+<symbol id="i-microphone" viewBox="0 0 256 256"><path d="M128,176a48.05,48.05,0,0,0,48-48V64a48,48,0,0,0-96,0v64A48.05,48.05,0,0,0,128,176ZM96,64a32,32,0,0,1,64,0v64a32,32,0,0,1-64,0Zm40,143.6V240a8,8,0,0,1-16,0V207.6A80.11,80.11,0,0,1,48,128a8,8,0,0,1,16,0,64,64,0,0,0,128,0,8,8,0,0,1,16,0A80.11,80.11,0,0,1,136,207.6Z"/></symbol>
+<symbol id="i-record" viewBox="0 0 256 256"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm0-160a72,72,0,1,0,72,72A72.08,72.08,0,0,0,128,56Zm0,128a56,56,0,1,1,56-56A56.06,56.06,0,0,1,128,184Z"/></symbol>
+<symbol id="i-pause-circle" viewBox="0 0 256 256"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216ZM112,96v64a8,8,0,0,1-16,0V96a8,8,0,0,1,16,0Zm48,0v64a8,8,0,0,1-16,0V96a8,8,0,0,1,16,0Z"/></symbol>
+<symbol id="i-check-circle" viewBox="0 0 256 256"><path d="M173.66,98.34a8,8,0,0,1,0,11.32l-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35A8,8,0,0,1,173.66,98.34ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></symbol>
+<symbol id="i-x-circle" viewBox="0 0 256 256"><path d="M165.66,101.66,139.31,128l26.35,26.34a8,8,0,0,1-11.32,11.32L128,139.31l-26.34,26.35a8,8,0,0,1-11.32-11.32L116.69,128,90.34,101.66a8,8,0,0,1,11.32-11.32L128,116.69l26.34-26.35a8,8,0,0,1,11.32,11.32ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></symbol>
+<symbol id="i-info" viewBox="0 0 256 256"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm16-40a8,8,0,0,1-8,8,16,16,0,0,1-16-16V128a8,8,0,0,1,0-16,16,16,0,0,1,16,16v40A8,8,0,0,1,144,176ZM112,84a12,12,0,1,1,12,12A12,12,0,0,1,112,84Z"/></symbol>
+<symbol id="i-question" viewBox="0 0 256 256"><path d="M140,180a12,12,0,1,1-12-12A12,12,0,0,1,140,180ZM128,72c-22.06,0-40,16.15-40,36v4a8,8,0,0,0,16,0v-4c0-11,10.77-20,24-20s24,9,24,20-10.77,20-24,20a8,8,0,0,0-8,8v8a8,8,0,0,0,16,0v-.72c18.24-3.35,32-17.9,32-35.28C168,88.15,150.06,72,128,72Zm104,56A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></symbol>
+<symbol id="i-graduation-cap" viewBox="0 0 256 256"><path d="M251.76,88.94l-120-64a8,8,0,0,0-7.52,0l-120,64a8,8,0,0,0,0,14.12L32,117.87v48.42a15.91,15.91,0,0,0,4.06,10.65C49.16,191.53,78.51,216,128,216a130,130,0,0,0,48-8.76V240a8,8,0,0,0,16,0V199.51a115.63,115.63,0,0,0,27.94-22.57A15.91,15.91,0,0,0,224,166.29V117.87l27.76-14.81a8,8,0,0,0,0-14.12ZM128,200c-43.27,0-68.72-21.14-80-33.71V126.4l76.24,40.66a8,8,0,0,0,7.52,0L176,143.47v46.34C163.4,195.69,147.52,200,128,200Zm80-33.75a97.83,97.83,0,0,1-16,14.25V134.93l16-8.53ZM188,118.94l-.22-.13-56-29.87a8,8,0,0,0-7.52,14.12L171,128l-43,22.93L25,96,128,41.07,231,96Z"/></symbol>
+<symbol id="i-trophy" viewBox="0 0 256 256"><path d="M232,64H208V48a8,8,0,0,0-8-8H56a8,8,0,0,0-8,8V64H24A16,16,0,0,0,8,80V96a40,40,0,0,0,40,40h3.65A80.13,80.13,0,0,0,120,191.61V216H96a8,8,0,0,0,0,16h64a8,8,0,0,0,0-16H136V191.58c31.94-3.23,58.44-25.64,68.08-55.58H208a40,40,0,0,0,40-40V80A16,16,0,0,0,232,64ZM48,120A24,24,0,0,1,24,96V80H48v32q0,4,.39,8Zm144-8.9c0,35.52-29,64.64-64,64.9a64,64,0,0,1-64-64V56H192ZM232,96a24,24,0,0,1-24,24h-.5a81.81,81.81,0,0,0,.5-8.9V80h24Z"/></symbol>
+<symbol id="i-coin" viewBox="0 0 256 256"><path d="M207.58,63.84C186.85,53.48,159.33,48,128,48S69.15,53.48,48.42,63.84,16,88.78,16,104v48c0,15.22,11.82,29.85,32.42,40.16S96.67,208,128,208s58.85-5.48,79.58-15.84S240,167.22,240,152V104C240,88.78,228.18,74.15,207.58,63.84ZM128,64c62.64,0,96,23.23,96,40s-33.36,40-96,40-96-23.23-96-40S65.36,64,128,64Zm-8,95.86v32c-19-.62-35-3.42-48-7.49V153.05A203.43,203.43,0,0,0,120,159.86Zm16,0a203.43,203.43,0,0,0,48-6.81v31.31c-13,4.07-29,6.87-48,7.49ZM32,152V133.53a82.88,82.88,0,0,0,16.42,10.63c2.43,1.21,5,2.35,7.58,3.43V178C40.17,170.16,32,160.29,32,152Zm168,26V147.59c2.61-1.08,5.15-2.22,7.58-3.43A82.88,82.88,0,0,0,224,133.53V152C224,160.29,215.83,170.16,200,178Z"/></symbol>
+<symbol id="i-heart" viewBox="0 0 256 256"><path d="M178,40c-20.65,0-38.73,8.88-50,23.89C116.73,48.88,98.65,40,78,40a62.07,62.07,0,0,0-62,62c0,70,103.79,126.66,108.21,129a8,8,0,0,0,7.58,0C136.21,228.66,240,172,240,102A62.07,62.07,0,0,0,178,40ZM128,214.8C109.74,204.16,32,155.69,32,102A46.06,46.06,0,0,1,78,56c19.45,0,35.78,10.36,42.6,27a8,8,0,0,0,14.8,0c6.82-16.67,23.15-27,42.6-27a46.06,46.06,0,0,1,46,46C224,155.61,146.24,204.15,128,214.8Z"/></symbol>
+<symbol id="i-book-open" viewBox="0 0 256 256"><path d="M232,48H160a40,40,0,0,0-32,16A40,40,0,0,0,96,48H24a8,8,0,0,0-8,8V200a8,8,0,0,0,8,8H96a24,24,0,0,1,24,24,8,8,0,0,0,16,0,24,24,0,0,1,24-24h72a8,8,0,0,0,8-8V56A8,8,0,0,0,232,48ZM96,192H32V64H96a24,24,0,0,1,24,24V200A39.81,39.81,0,0,0,96,192Zm128,0H160a39.81,39.81,0,0,0-24,8V88a24,24,0,0,1,24-24h64Z"/></symbol>
+<symbol id="i-puzzle-piece" viewBox="0 0 256 256"><path d="M220.27,158.54a8,8,0,0,0-7.7-.46,20,20,0,1,1,0-36.16A8,8,0,0,0,224,114.69V72a16,16,0,0,0-16-16H171.78a35.36,35.36,0,0,0,.22-4,36.11,36.11,0,0,0-11.36-26.24,36,36,0,0,0-60.55,23.62,36.56,36.56,0,0,0,.14,6.62H64A16,16,0,0,0,48,72v32.22a35.36,35.36,0,0,0-4-.22,36.12,36.12,0,0,0-26.24,11.36,35.7,35.7,0,0,0-9.69,27,36.08,36.08,0,0,0,33.31,33.6,35.68,35.68,0,0,0,6.62-.14V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V165.31A8,8,0,0,0,220.27,158.54ZM208,208H64V165.31a8,8,0,0,0-11.43-7.23,20,20,0,1,1,0-36.16A8,8,0,0,0,64,114.69V72h46.69a8,8,0,0,0,7.23-11.43,20,20,0,1,1,36.16,0A8,8,0,0,0,161.31,72H208v32.23a35.68,35.68,0,0,0-6.62-.14A36,36,0,0,0,204,176a35.36,35.36,0,0,0,4-.22Z"/></symbol>
+<symbol id="i-package" viewBox="0 0 256 256"><path d="M223.68,66.15,135.68,18a15.88,15.88,0,0,0-15.36,0l-88,48.17a16,16,0,0,0-8.32,14v95.64a16,16,0,0,0,8.32,14l88,48.17a15.88,15.88,0,0,0,15.36,0l88-48.17a16,16,0,0,0,8.32-14V80.18A16,16,0,0,0,223.68,66.15ZM128,32l80.34,44-29.77,16.3-80.35-44ZM128,120,47.66,76l33.9-18.56,80.34,44ZM40,90l80,43.78v85.79L40,175.82Zm176,85.78h0l-80,43.79V133.82l32-17.51V152a8,8,0,0,0,16,0V107.55L216,90v85.77Z"/></symbol>
+<symbol id="i-lightbulb" viewBox="0 0 256 256"><path d="M176,232a8,8,0,0,1-8,8H88a8,8,0,0,1,0-16h80A8,8,0,0,1,176,232Zm40-128a87.55,87.55,0,0,1-33.64,69.21A16.24,16.24,0,0,0,176,186v6a16,16,0,0,1-16,16H96a16,16,0,0,1-16-16v-6a16,16,0,0,0-6.23-12.66A87.59,87.59,0,0,1,40,104.49C39.74,56.83,78.26,17.14,125.88,16A88,88,0,0,1,216,104Zm-16,0a72,72,0,0,0-73.74-72c-39,.92-70.47,33.39-70.26,72.39a71.65,71.65,0,0,0,27.64,56.3A32,32,0,0,1,96,186v6h64v-6a32.15,32.15,0,0,1,12.47-25.35A71.65,71.65,0,0,0,200,104Zm-16.11-9.34a57.6,57.6,0,0,0-46.56-46.55,8,8,0,0,0-2.66,15.78c16.57,2.79,30.63,16.85,33.44,33.45A8,8,0,0,0,176,104a9,9,0,0,0,1.35-.11A8,8,0,0,0,183.89,94.66Z"/></symbol>
+<symbol id="i-gift" viewBox="0 0 256 256"><path d="M216,72H180.92c.39-.33.79-.65,1.17-1A29.53,29.53,0,0,0,192,49.57,32.62,32.62,0,0,0,158.44,16,29.53,29.53,0,0,0,137,25.91a54.94,54.94,0,0,0-9,14.48,54.94,54.94,0,0,0-9-14.48A29.53,29.53,0,0,0,97.56,16,32.62,32.62,0,0,0,64,49.57,29.53,29.53,0,0,0,73.91,71c.38.33.78.65,1.17,1H40A16,16,0,0,0,24,88v32a16,16,0,0,0,16,16v64a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V136a16,16,0,0,0,16-16V88A16,16,0,0,0,216,72ZM149,36.51a13.69,13.69,0,0,1,10-4.5h.49A16.62,16.62,0,0,1,176,49.08a13.69,13.69,0,0,1-4.5,10c-9.49,8.4-25.24,11.36-35,12.4C137.7,60.89,141,45.5,149,36.51Zm-64.09.36A16.63,16.63,0,0,1,96.59,32h.49a13.69,13.69,0,0,1,10,4.5c8.39,9.48,11.35,25.2,12.39,34.92-9.72-1-25.44-4-34.92-12.39a13.69,13.69,0,0,1-4.5-10A16.6,16.6,0,0,1,84.87,36.87ZM40,88h80v32H40Zm16,48h64v64H56Zm144,64H136V136h64Zm16-80H136V88h80v32Z"/></symbol>
+<symbol id="i-arrow-left" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"/></symbol>
+<symbol id="i-calendar-dots" viewBox="0 0 256 256"><path d="M208,32H184V24a8,8,0,0,0-16,0v8H88V24a8,8,0,0,0-16,0v8H48A16,16,0,0,0,32,48V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V48A16,16,0,0,0,208,32ZM72,48v8a8,8,0,0,0,16,0V48h80v8a8,8,0,0,0,16,0V48h24V80H48V48ZM208,208H48V96H208V208Zm-68-76a12,12,0,1,1-12-12A12,12,0,0,1,140,132Zm44,0a12,12,0,1,1-12-12A12,12,0,0,1,184,132ZM96,172a12,12,0,1,1-12-12A12,12,0,0,1,96,172Zm44,0a12,12,0,1,1-12-12A12,12,0,0,1,140,172Zm44,0a12,12,0,1,1-12-12A12,12,0,0,1,184,172Z"/></symbol>
+<symbol id="i-file-text" viewBox="0 0 256 256"><path d="M213.66,82.34l-56-56A8,8,0,0,0,152,24H56A16,16,0,0,0,40,40V216a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V88A8,8,0,0,0,213.66,82.34ZM160,51.31,188.69,80H160ZM200,216H56V40h88V88a8,8,0,0,0,8,8h48V216Zm-32-80a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,136Zm0,32a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,168Z"/></symbol>
+<symbol id="i-map-pin" viewBox="0 0 256 256"><path d="M128,64a40,40,0,1,0,40,40A40,40,0,0,0,128,64Zm0,64a24,24,0,1,1,24-24A24,24,0,0,1,128,128Zm0-112a88.1,88.1,0,0,0-88,88c0,31.4,14.51,64.68,42,96.25a254.19,254.19,0,0,0,41.45,38.3,8,8,0,0,0,9.18,0A254.19,254.19,0,0,0,174,200.25c27.45-31.57,42-64.85,42-96.25A88.1,88.1,0,0,0,128,16Zm0,206c-16.53-13-72-60.75-72-118a72,72,0,0,1,144,0C200,161.23,144.53,209,128,222Z"/></symbol>
+</svg>
+
+<div class="lv-body">
+  <aside class="lv-nav" id="lvNav" aria-label="LibTV 导航">
+    <div class="lv-brand">
+      <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+        <rect x="1" y="1" width="30" height="30" rx="8" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M13 10.5 L23 16 L13 21.5 Z" fill="currentColor"/>
+        <path d="M8.5 10.5 L8.5 21.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <b>LibTV</b>
+      <button class="lv-nav-close" id="lvNavClose" type="button" aria-label="关闭导航">
+        <svg class="icon" aria-hidden="true"><use href="#i-x"/></svg>
+      </button>
+    </div>
+
+    <nav class="lv-nav-list" aria-label="主导航">
+      <button class="lv-item" type="button">
+        <svg class="icon" aria-hidden="true"><use href="#i-paint-brush"/></svg>
+        <span class="lv-item-label">创作</span>
+      </button>
+      <button class="lv-item" type="button">
+        <svg class="icon" aria-hidden="true"><use href="#i-folder"/></svg>
+        <span class="lv-item-label">项目</span>
+      </button>
+      <button class="lv-item" type="button">
+        <svg class="icon" aria-hidden="true"><use href="#i-images"/></svg>
+        <span class="lv-item-label">资产</span>
+      </button>
+      <button class="lv-item" type="button">
+        <svg class="icon" aria-hidden="true"><use href="#i-cube"/></svg>
+        <span class="lv-item-label">3D-BOX</span>
+        <span class="chip neutral lv-mini" title="MiniMax M4">M4</span>
+      </button>
+      <button class="lv-item" type="button">
+        <svg class="icon" aria-hidden="true"><use href="#i-puzzle-piece"/></svg>
+        <span class="lv-item-label">插件</span>
+        <svg class="icon lv-caret" aria-hidden="true"><use href="#i-caret-down"/></svg>
+      </button>
+    </nav>
+
+    <div class="lv-group">社区</div>
+
+    <nav class="lv-nav-list" aria-label="社区">
+      <button class="lv-item" type="button">
+        <svg class="icon" aria-hidden="true"><use href="#i-graduation-cap"/></svg>
+        <span class="lv-item-label">学院</span>
+        <span class="lv-flag">名师亲授</span>
+      </button>
+      <button class="lv-item is-active" type="button" aria-current="page">
+        <svg class="icon" aria-hidden="true"><use href="#i-fire"/></svg>
+        <span class="lv-item-label">创作精选</span>
+        <span class="lv-flag">全网爆款</span>
+      </button>
+      <button class="lv-item" type="button">
+        <svg class="icon" aria-hidden="true"><use href="#i-trophy"/></svg>
+        <span class="lv-item-label">创作者挑战赛</span>
+      </button>
+    </nav>
+
+    <div class="lv-side-foot">
+      <div class="lv-promo glass">
+        <div class="lv-promo-art">
+          <svg viewBox="0 0 196 88" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="lvpa" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1B2330"/><stop offset="1" stop-color="#0B0E15"/></linearGradient>
+              <radialGradient id="lvpb" cx="0.72" cy="0.3" r="0.6"><stop offset="0" stop-color="#5B8CFF" stop-opacity="0.55"/><stop offset="1" stop-color="#5B8CFF" stop-opacity="0"/></radialGradient>
+            </defs>
+            <rect width="196" height="88" fill="url(#lvpa)"/>
+            <ellipse cx="150" cy="26" rx="80" ry="60" fill="url(#lvpb)"/>
+            <path d="M0 88 L0 66 C 40 54 76 68 110 58 C 140 50 170 60 196 52 L196 88 Z" fill="#10151F"/>
+            <text x="12" y="32" font-size="12" fill="#E8EEFB">一部手机</text>
+            <text x="12" y="48" font-size="12" fill="#E8EEFB">挑战百万级大片</text>
+            <text x="12" y="68" font-size="9" letter-spacing="1.5" fill="#93A6C4">LibTV APP · 随时开拍</text>
+          </svg>
+        </div>
+        <div class="lv-promo-t">LibTV App 首映创作赛</div>
+        <div class="lv-promo-sub">上传作品即参与评选</div>
+        <button class="lv-dl" type="button">
+          <svg class="icon" aria-hidden="true"><use href="#i-device-mobile"/></svg>
+          <span>移动端</span>
+          <span class="lv-credit">送 400 积分</span>
+        </button>
+        <button class="lv-dl" type="button">
+          <svg class="icon" aria-hidden="true"><use href="#i-desktop"/></svg>
+          <span>桌面端</span>
+          <span class="lv-credit">送 600 积分</span>
+        </button>
+      </div>
+      <div class="lv-side-row">
+        <button class="lv-ver" type="button">版本更新记录 <span class="mono">v1.5.1</span></button>
+        <button class="lv-help" type="button" aria-label="帮助与反馈">
+          <svg class="icon" aria-hidden="true"><use href="#i-question"/></svg>
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <header class="lv-top">
+    <button class="lv-menu" id="lvMenu" type="button" aria-label="打开导航" aria-expanded="false" aria-controls="lvNav">
+      <svg class="icon icon-20" aria-hidden="true"><use href="#i-list-dashes"/></svg>
+    </button>
+    <div class="lv-top-actions">
+      <button class="lv-toplink lv-hide-md" type="button">
+        <svg class="icon" aria-hidden="true"><use href="#i-storefront"/></svg>企业采购
+      </button>
+      <button class="lv-toplink lv-hide-sm" type="button">
+        <svg class="icon" aria-hidden="true"><use href="#i-coin"/></svg>积分超市
+        <span class="lv-credit">1,360</span>
+      </button>
+      <button class="lv-member lv-hide-md" type="button">
+        <svg class="icon" aria-hidden="true"><use href="#i-sparkle"/></svg>开通会员
+        <em>HappyWay 特惠</em>
+      </button>
+      <button class="btn btn-brand lv-login" type="button">注册 / 登录</button>
+      <span class="lv-sep" aria-hidden="true"></span>
+      <a class="btn btn-ghost btn-sm" href="../index.html">返回索引</a>
+      <button class="btn btn-ghost btn-sm" id="themeToggle" type="button" aria-pressed="true" aria-label="切换浅色模式">
+        <span class="tt tt-dark"><svg class="icon" aria-hidden="true"><use href="#i-sun"/></svg><span>浅色</span></span>
+        <span class="tt tt-light"><svg class="icon" aria-hidden="true"><use href="#i-moon"/></svg><span>深色</span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="lv-main">
+    <div class="lv-titlebar">
+      <h1 class="lv-h1">创作精选</h1>
+      <div class="lv-search">
+        <input id="lvSearch" type="search" placeholder="搜索创作精选" aria-label="搜索创作精选" autocomplete="off">
+        <svg class="icon" aria-hidden="true"><use href="#i-magnifying-glass"/></svg>
+      </div>
+    </div>
+
+    <nav class="lv-tabs" role="tablist" aria-label="创作分类">
+      <button class="lv-tab" id="tab-all" role="tab" type="button" data-cat="all" aria-selected="true" aria-controls="lvGrid" tabindex="0">全部</button>
+      <button class="lv-tab" id="tab-hot" role="tab" type="button" data-cat="hot" aria-selected="false" aria-controls="lvGrid" tabindex="-1">
+        <svg class="icon" aria-hidden="true"><use href="#i-fire"/></svg>全网爆款
+      </button>
+      <button class="lv-tab" id="tab-canvas" role="tab" type="button" data-cat="canvas" aria-selected="false" aria-controls="lvGrid" tabindex="-1">精选画布</button>
+      <button class="lv-tab" id="tab-ad" role="tab" type="button" data-cat="ad" aria-selected="false" aria-controls="lvGrid" tabindex="-1">商业广告</button>
+      <button class="lv-tab" id="tab-teach" role="tab" type="button" data-cat="teach" aria-selected="false" aria-controls="lvGrid" tabindex="-1">教学教程</button>
+      <button class="lv-tab" id="tab-film" role="tab" type="button" data-cat="film" aria-selected="false" aria-controls="lvGrid" tabindex="-1">专业影视</button>
+      <button class="lv-tab" id="tab-anime" role="tab" type="button" data-cat="anime" aria-selected="false" aria-controls="lvGrid" tabindex="-1">动漫游戏</button>
+      <button class="lv-tab" id="tab-life" role="tab" type="button" data-cat="life" aria-selected="false" aria-controls="lvGrid" tabindex="-1">教育生活</button>
+      <button class="lv-tab" id="tab-hack" role="tab" type="button" data-cat="hack" aria-selected="false" aria-controls="lvGrid" tabindex="-1">LibTV「首届手机 AI 黑客松」</button>
+      <button class="lv-tab" id="tab-theater" role="tab" type="button" data-cat="theater" aria-selected="false" aria-controls="lvGrid" tabindex="-1">王者无界剧场计划</button>
+    </nav>
+
+    <div class="lv-grid" id="lvGrid" role="tabpanel" aria-labelledby="tab-all">
+      <button class="lv-card" type="button" data-cat="hot ad teach" data-title="旷野之声" data-author="油条" aria-label="旷野之声，作者 油条，打开作品详情">
+        <span class="lv-cover">
+          <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="c1a" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#241C13"/><stop offset="1" stop-color="#09080A"/></linearGradient>
+              <radialGradient id="c1b" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFE2B4"/><stop offset="0.55" stop-color="#E39A4E"/><stop offset="1" stop-color="#C0642A" stop-opacity="0"/></radialGradient>
+              <radialGradient id="c1c" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFB067" stop-opacity="0.55"/><stop offset="1" stop-color="#FFB067" stop-opacity="0"/></radialGradient>
+            </defs>
+            <rect width="640" height="360" fill="url(#c1a)"/>
+            <ellipse cx="500" cy="210" rx="260" ry="210" fill="url(#c1c)"/>
+            <circle cx="498" cy="196" r="96" fill="url(#c1b)"/>
+            <path d="M372 360 C 372 286 402 244 452 238 C 506 232 556 266 566 360 Z" fill="#0A0807"/>
+            <ellipse cx="498" cy="196" rx="60" ry="72" fill="#0B0908"/>
+            <path d="M438 196 C 438 150 462 124 498 124 C 534 124 558 150 558 196" fill="none" stroke="#FFC888" stroke-opacity="0.55" stroke-width="3"/>
+            <text x="48" y="108" font-size="11" letter-spacing="6" fill="#C9B79E">A SOUND STUDY</text>
+            <text x="44" y="198" font-size="64" font-weight="700" letter-spacing="1" fill="#F6EFE4">WILD</text>
+            <text x="44" y="258" font-size="64" font-weight="700" letter-spacing="1" fill="#F6EFE4">SOUND</text>
+            <text x="46" y="292" font-size="12" letter-spacing="2" fill="#B9A791">旷野之声 · 三段式实验短片</text>
+            <text x="600" y="330" font-size="11" letter-spacing="3" fill="#8C7E6C" text-anchor="end">NO.01 / 00:15</text>
+          </svg>
+          <span class="lv-dur">00:15</span>
+        </span>
+        <span class="lv-meta">
+          <span class="lv-title">旷野之声</span>
+          <span class="lv-author">
+            <span class="lv-avatar" aria-hidden="true" style="background:linear-gradient(135deg,#8A6238,#2E2016)">油</span>
+            <span class="lv-author-name">油条</span>
+            <svg class="icon lv-dots" aria-hidden="true"><use href="#i-dots-three"/></svg>
+          </span>
+        </span>
+      </button>
+
+      <button class="lv-card" type="button" data-cat="hot canvas" data-title="无事集-序" data-author="迷幻大王" aria-label="无事集-序，作者 迷幻大王，打开作品详情">
+        <span class="lv-cover">
+          <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="c2a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1B0A14"/><stop offset="1" stop-color="#310F12"/></linearGradient>
+              <radialGradient id="c2b" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FF6A2A" stop-opacity="0.85"/><stop offset="1" stop-color="#FF6A2A" stop-opacity="0"/></radialGradient>
+              <radialGradient id="c2c" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FF2D77" stop-opacity="0.68"/><stop offset="1" stop-color="#FF2D77" stop-opacity="0"/></radialGradient>
+              <radialGradient id="c2d" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFC24A" stop-opacity="0.72"/><stop offset="1" stop-color="#FFC24A" stop-opacity="0"/></radialGradient>
+            </defs>
+            <rect width="640" height="360" fill="url(#c2a)"/>
+            <ellipse cx="210" cy="150" rx="210" ry="170" fill="url(#c2b)"/>
+            <ellipse cx="470" cy="230" rx="230" ry="180" fill="url(#c2c)"/>
+            <ellipse cx="350" cy="80" rx="180" ry="120" fill="url(#c2d)"/>
+            <path d="M40 268 C 150 120 260 330 386 168 C 446 94 500 150 600 96" fill="none" stroke="#FFB070" stroke-opacity="0.4" stroke-width="3"/>
+            <path d="M20 210 C 140 300 250 120 360 250 C 430 330 520 250 620 300" fill="none" stroke="#FF5A8A" stroke-opacity="0.3" stroke-width="2"/>
+            <path d="M330 360 L330 268 C 330 250 340 236 352 236 C 364 236 374 250 374 268 L374 360 Z" fill="#180810" opacity="0.85"/>
+            <circle cx="352" cy="220" r="15" fill="#180810" opacity="0.85"/>
+            <text x="320" y="212" font-size="56" font-weight="700" fill="#FFF3E6" transform="rotate(-8 320 212)">无事集</text>
+            <text x="356" y="252" font-size="13" letter-spacing="9" fill="#F7CDB4" transform="rotate(-8 356 252)">序 · PROLOGUE</text>
+            <text x="46" y="322" font-size="11" letter-spacing="4" fill="#E7A98C" opacity="0.8">迷幻大王 · 一组关于失序的影像</text>
+          </svg>
+          <span class="lv-dur">00:15</span>
+        </span>
+        <span class="lv-meta">
+          <span class="lv-title">无事集-序</span>
+          <span class="lv-author">
+            <span class="lv-avatar" aria-hidden="true" style="background:linear-gradient(135deg,#C2447A,#3A1020)">迷</span>
+            <span class="lv-author-name">迷幻大王</span>
+            <svg class="icon lv-dots" aria-hidden="true"><use href="#i-dots-three"/></svg>
+          </span>
+        </span>
+      </button>
+
+      <button class="lv-card" type="button" data-cat="hot film" data-title="《烧给他》" data-author="折叠镜像" aria-label="《烧给他》，作者 折叠镜像，打开作品详情">
+        <span class="lv-cover">
+          <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="c3a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#160C08"/><stop offset="1" stop-color="#22110A"/></linearGradient>
+              <radialGradient id="c3b" cx="0.5" cy="0.9" r="0.7"><stop offset="0" stop-color="#FF9A46" stop-opacity="0.72"/><stop offset="1" stop-color="#FF9A46" stop-opacity="0"/></radialGradient>
+              <linearGradient id="c3c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD27A"/><stop offset="1" stop-color="#D63A12"/></linearGradient>
+            </defs>
+            <rect width="640" height="360" fill="url(#c3a)"/>
+            <ellipse cx="320" cy="330" rx="300" ry="170" fill="url(#c3b)"/>
+            <rect x="302" y="150" width="36" height="66" fill="#0F0A07"/>
+            <rect x="258" y="212" width="124" height="112" rx="6" fill="#120D09" stroke="#3B2A1C" stroke-width="2"/>
+            <rect x="282" y="234" width="76" height="50" rx="4" fill="url(#c3c)"/>
+            <ellipse cx="320" cy="234" rx="76" ry="26" fill="#FFB469" opacity="0.18"/>
+            <path d="M28 360 L28 296 C 28 254 58 230 92 230 C 122 230 146 250 148 284 L148 360 Z" fill="#070503"/>
+            <circle cx="92" cy="208" r="25" fill="#070503"/>
+            <path d="M612 360 L612 296 C 612 254 582 230 548 230 C 518 230 494 250 492 284 L492 360 Z" fill="#070503"/>
+            <circle cx="548" cy="208" r="25" fill="#070503"/>
+            <path d="M148 262 C 168 250 188 246 210 246" stroke="#FFB469" stroke-opacity="0.45" stroke-width="2" fill="none"/>
+            <path d="M492 262 C 472 250 452 246 430 246" stroke="#FFB469" stroke-opacity="0.45" stroke-width="2" fill="none"/>
+            <text x="198" y="114" font-size="34" fill="#FFE9CF">烧</text>
+            <text x="198" y="154" font-size="34" fill="#FFE9CF">给</text>
+            <text x="198" y="194" font-size="34" fill="#FFE9CF">他</text>
+            <text x="198" y="224" font-size="11" letter-spacing="3" fill="#C79B76">BURN FOR HIM</text>
+          </svg>
+          <span class="lv-dur">00:15</span>
+        </span>
+        <span class="lv-meta">
+          <span class="lv-title">《烧给他》</span>
+          <span class="lv-author">
+            <span class="lv-avatar" aria-hidden="true" style="background:linear-gradient(135deg,#9A4A2A,#241009)">折</span>
+            <span class="lv-author-name">折叠镜像</span>
+            <svg class="icon lv-dots" aria-hidden="true"><use href="#i-dots-three"/></svg>
+          </span>
+        </span>
+      </button>
+
+      <button class="lv-card" type="button" data-cat="hot anime hack" data-title="《第三十七号窗，和梦里那只》" data-author="CheerGo" aria-label="《第三十七号窗，和梦里那只》，作者 CheerGo，打开作品详情">
+        <span class="lv-cover">
+          <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="c4a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070C1E"/><stop offset="1" stop-color="#141C3E"/></linearGradient>
+              <radialGradient id="c4b" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#5A78FF" stop-opacity="0.45"/><stop offset="1" stop-color="#5A78FF" stop-opacity="0"/></radialGradient>
+              <radialGradient id="c4c" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFC978" stop-opacity="0.8"/><stop offset="1" stop-color="#FFC978" stop-opacity="0"/></radialGradient>
+              <pattern id="c4w" width="34" height="26" patternUnits="userSpaceOnUse"><rect width="20" height="13" fill="#8FA4D8" fill-opacity="0.22"/></pattern>
+            </defs>
+            <rect width="640" height="360" fill="url(#c4a)"/>
+            <ellipse cx="500" cy="70" rx="200" ry="140" fill="url(#c4b)"/>
+            <g fill="#CBD6FF" opacity="0.7"><circle cx="80" cy="60" r="1.4"/><circle cx="150" cy="40" r="1"/><circle cx="230" cy="72" r="1.2"/><circle cx="330" cy="50" r="1"/><circle cx="470" cy="34" r="1.3"/><circle cx="590" cy="46" r="1"/><circle cx="610" cy="120" r="1.2"/><circle cx="60" cy="150" r="1"/></g>
+            <path d="M250 360 L250 140 L580 140 L580 360 Z" fill="#0A1028"/>
+            <rect x="270" y="158" width="290" height="190" fill="url(#c4w)"/>
+            <circle cx="430" cy="190" r="46" fill="url(#c4c)"/>
+            <rect x="419" y="183" width="22" height="14" fill="#FFD79A"/>
+            <rect x="419" y="183" width="22" height="14" fill="none" stroke="#FFE9BF" stroke-width="1" stroke-opacity="0.7"/>
+            <path d="M250 140 L580 140" stroke="#2A3566" stroke-width="2"/>
+            <text x="44" y="300" font-size="32" fill="#EAF0FF">第三十七号窗</text>
+            <text x="46" y="326" font-size="11" letter-spacing="4" fill="#93A6D6">WINDOW 37 · 和梦里那只</text>
+          </svg>
+          <span class="lv-dur">00:15</span>
+        </span>
+        <span class="lv-meta">
+          <span class="lv-title">《第三十七号窗，和梦里那只》</span>
+          <span class="lv-author">
+            <span class="lv-avatar" aria-hidden="true" style="background:linear-gradient(135deg,#4A5FA8,#121A38)">C</span>
+            <span class="lv-author-name">CheerGo</span>
+            <svg class="icon lv-dots" aria-hidden="true"><use href="#i-dots-three"/></svg>
+          </span>
+        </span>
+      </button>
+
+      <button class="lv-card" type="button" data-cat="canvas film teach" data-title="绫 Ling" data-author="Zorq" aria-label="绫 Ling，作者 Zorq，打开作品详情">
+        <span class="lv-cover">
+          <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="c5a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0C0506"/><stop offset="1" stop-color="#1B0708"/></linearGradient>
+              <radialGradient id="c5b" cx="0.3" cy="0.45" r="0.55"><stop offset="0" stop-color="#C8142A" stop-opacity="0.85"/><stop offset="1" stop-color="#C8142A" stop-opacity="0"/></radialGradient>
+            </defs>
+            <rect width="640" height="360" fill="url(#c5a)"/>
+            <ellipse cx="170" cy="170" rx="220" ry="200" fill="url(#c5b)"/>
+            <path d="M120 360 C 150 300 170 240 210 200" stroke="#F0E9E2" stroke-opacity="0.12" stroke-width="40" fill="none"/>
+            <g fill="#F3EFEA">
+              <circle cx="352" cy="168" r="9"/>
+              <path d="M344 180 L360 180 L366 236 L372 330 L332 330 L338 236 Z"/>
+            </g>
+            <text x="60" y="238" font-size="150" font-weight="600" fill="#F5F0EA">绫</text>
+            <text x="238" y="140" font-size="12" letter-spacing="12" fill="#D9B7B4" transform="rotate(90 238 140)">LING</text>
+            <text x="44" y="330" font-size="11" letter-spacing="4" fill="#B48C88">ZORQ · 一段留白里的行走</text>
+          </svg>
+          <span class="lv-dur">00:15</span>
+        </span>
+        <span class="lv-meta">
+          <span class="lv-title">绫 Ling</span>
+          <span class="lv-author">
+            <span class="lv-avatar" aria-hidden="true" style="background:linear-gradient(135deg,#A01A2E,#1C0809)">Z</span>
+            <span class="lv-author-name">Zorq</span>
+            <svg class="icon lv-dots" aria-hidden="true"><use href="#i-dots-three"/></svg>
+          </span>
+        </span>
+      </button>
+
+      <button class="lv-card" type="button" data-cat="life film canvas" data-title="妈妈的四十九封信" data-author="阿样的AI故事" aria-label="妈妈的四十九封信，作者 阿样的AI故事，打开作品详情">
+        <span class="lv-cover">
+          <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="c6a" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#33243F"/><stop offset="0.42" stop-color="#8E4E52"/><stop offset="0.56" stop-color="#D9835A"/><stop offset="0.575" stop-color="#7A4340"/><stop offset="0.8" stop-color="#3B2430"/><stop offset="1" stop-color="#22141C"/>
+              </linearGradient>
+              <radialGradient id="c6b" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFE0AE" stop-opacity="0.95"/><stop offset="1" stop-color="#FFB36B" stop-opacity="0"/></radialGradient>
+            </defs>
+            <rect width="640" height="360" fill="url(#c6a)"/>
+            <circle cx="452" cy="196" r="76" fill="url(#c6b)"/>
+            <circle cx="452" cy="196" r="34" fill="#FFE7BB"/>
+            <g stroke="#F7C79A" stroke-opacity="0.28" stroke-width="2"><path d="M40 236 L600 236"/><path d="M70 256 L570 256"/><path d="M110 276 L530 276"/><path d="M150 296 L490 296"/></g>
+            <path d="M196 360 L196 300 C 196 278 208 264 224 264 C 240 264 252 278 252 300 L252 360 Z" fill="#1E1016"/>
+            <circle cx="224" cy="246" r="16" fill="#1E1016"/>
+            <path d="M276 360 L276 322 C 276 308 284 298 294 298 C 304 298 312 308 312 322 L312 360 Z" fill="#1E1016"/>
+            <circle cx="294" cy="288" r="10" fill="#1E1016"/>
+            <text x="46" y="92" font-size="34" font-style="italic" fill="#FFF4E6">妈妈的四十九封信</text>
+            <text x="48" y="118" font-size="11" letter-spacing="4" fill="#F3CBAA" opacity="0.85">49 LETTERS FROM THE COAST</text>
+          </svg>
+          <span class="lv-dur">00:15</span>
+        </span>
+        <span class="lv-meta">
+          <span class="lv-title">妈妈的四十九封信</span>
+          <span class="lv-author">
+            <span class="lv-avatar" aria-hidden="true" style="background:linear-gradient(135deg,#C07450,#2C1620)">阿</span>
+            <span class="lv-author-name">阿样的AI故事</span>
+            <svg class="icon lv-dots" aria-hidden="true"><use href="#i-dots-three"/></svg>
+          </span>
+        </span>
+      </button>
+
+      <button class="lv-card" type="button" data-cat="film canvas" data-title="《聊斋·荒诞志：积善暮 上卷·善念起》" data-author="胖马PangMa" aria-label="《聊斋·荒诞志：积善暮 上卷·善念起》，作者 胖马PangMa，打开作品详情">
+        <span class="lv-cover">
+          <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+            <defs>
+              <radialGradient id="c7a" cx="0.5" cy="0.45" r="0.75"><stop offset="0" stop-color="#F2E8D2"/><stop offset="0.7" stop-color="#E5D6B8"/><stop offset="1" stop-color="#C9B48D"/></radialGradient>
+            </defs>
+            <rect width="640" height="360" fill="url(#c7a)"/>
+            <path d="M0 360 L0 268 C 70 246 120 262 170 240 C 220 218 260 236 320 214 C 390 190 440 220 500 200 C 550 184 600 200 640 188 L640 360 Z" fill="#3A2F20" opacity="0.16"/>
+            <g fill="#2B2318">
+              <path d="M96 300 L96 214 L108 214 L108 300 Z"/>
+              <path d="M150 300 L150 196 L162 196 L162 300 Z"/>
+              <path d="M96 214 C 118 196 140 196 162 196" stroke="#2B2318" stroke-width="6" fill="none"/>
+              <path d="M60 300 L210 300 L210 312 L60 312 Z"/>
+              <path d="M300 318 L300 262 C 300 248 314 238 330 238 C 346 238 360 248 360 262 L360 318 Z"/>
+            </g>
+            <g fill="none" stroke="#2B2318" stroke-width="1.2" stroke-opacity="0.45">
+              <path d="M30 330 L610 330"/><path d="M50 340 L590 340"/><path d="M70 350 L570 350"/>
+              <path d="M420 120 L600 96"/><path d="M420 132 L600 108"/><path d="M420 144 L600 120"/>
+            </g>
+            <rect x="70" y="120" width="34" height="34" fill="#B23A2C"/>
+            <text x="87" y="145" font-size="20" fill="#F7EEDB" text-anchor="middle">善</text>
+            <text x="420" y="92" font-size="13" letter-spacing="4" fill="#5A4A33">聊斋 · 荒诞志</text>
+            <text x="514" y="152" font-size="38" fill="#231C12">积</text>
+            <text x="514" y="198" font-size="38" fill="#231C12">善</text>
+            <text x="514" y="244" font-size="38" fill="#231C12">暮</text>
+            <text x="440" y="286" font-size="11" letter-spacing="2" fill="#6B583C">上卷 · 善念起</text>
+          </svg>
+          <span class="lv-dur">00:15</span>
+        </span>
+        <span class="lv-meta">
+          <span class="lv-title">《聊斋·荒诞志：积善暮 上卷·善念起》</span>
+          <span class="lv-author">
+            <span class="lv-avatar" aria-hidden="true" style="background:linear-gradient(135deg,#9C8656,#3A2E1A)">胖</span>
+            <span class="lv-author-name">胖马PangMa</span>
+            <svg class="icon lv-dots" aria-hidden="true"><use href="#i-dots-three"/></svg>
+          </span>
+        </span>
+      </button>
+
+      <button class="lv-card" type="button" data-cat="canvas ad life" data-title="昼核：昨日晴｜风格化视觉美学" data-author="小眠" aria-label="昼核：昨日晴｜风格化视觉美学，作者 小眠，打开作品详情">
+        <span class="lv-cover">
+          <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="c8a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#151E27"/><stop offset="1" stop-color="#41505C"/></linearGradient>
+              <linearGradient id="c8b" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0E151C"/><stop offset="1" stop-color="#2C3A45"/></linearGradient>
+            </defs>
+            <rect width="640" height="360" fill="url(#c8a)"/>
+            <path d="M0 360 L640 360 L640 268 L0 292 Z" fill="#4E5D69" opacity="0.6"/>
+            <path d="M0 0 L180 0 L180 292 L0 312 Z" fill="url(#c8b)" opacity="0.75"/>
+            <path d="M640 0 L470 0 L470 278 L640 262 Z" fill="url(#c8b)" opacity="0.75"/>
+            <g fill="#0F171E" opacity="0.55">
+              <path d="M196 0 L216 0 L216 300 L196 306 Z"/><path d="M280 0 L296 0 L296 290 L280 294 Z"/>
+              <path d="M380 0 L394 0 L394 288 L380 291 Z"/><path d="M440 0 L452 0 L452 284 L440 287 Z"/>
+            </g>
+            <path d="M420 0 L560 0 L470 240 Z" fill="#FFFFFF" opacity="0.1"/>
+            <g fill="#EEF1F4">
+              <ellipse cx="330" cy="244" rx="58" ry="23"/>
+              <path d="M374 236 C 388 218 398 204 402 194 L 420 192 C 418 208 410 224 394 244 Z"/>
+              <path d="M404 196 C 414 184 424 178 436 180 L 450 190 L 440 200 C 430 196 420 200 412 206 Z"/>
+              <path d="M418 184 L 421 172 L 426 184 Z"/>
+              <path d="M368 260 L 360 302 L 367 302 L 377 262 Z"/>
+              <path d="M346 262 L 338 304 L 345 304 L 356 264 Z"/>
+              <path d="M300 262 L 292 304 L 299 304 L 309 264 Z"/>
+              <path d="M322 260 L 315 302 L 322 302 L 331 262 Z"/>
+              <path d="M276 234 C 258 238 246 250 240 266 L 248 270 C 256 256 266 246 282 244 Z"/>
+            </g>
+            <text x="44" y="316" font-size="30" fill="#E9EEF2">昨日晴</text>
+            <text x="46" y="338" font-size="11" letter-spacing="4" fill="#9FB0BC">DAYCORE · 风格化视觉美学</text>
+          </svg>
+          <span class="lv-dur">00:15</span>
+        </span>
+        <span class="lv-meta">
+          <span class="lv-title">昼核：昨日晴｜风格化视觉美学</span>
+          <span class="lv-author">
+            <span class="lv-avatar" aria-hidden="true" style="background:linear-gradient(135deg,#5B7286,#16202A)">小</span>
+            <span class="lv-author-name">小眠</span>
+            <svg class="icon lv-dots" aria-hidden="true"><use href="#i-dots-three"/></svg>
+          </span>
+        </span>
+      </button>
+
+      <button class="lv-card" type="button" data-cat="film ad theater" data-title="命环" data-author="FATES HALO" aria-label="命环，作者 FATES HALO，打开作品详情">
+        <span class="lv-cover">
+          <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+            <defs>
+              <radialGradient id="c9a" cx="0.5" cy="0.45" r="0.6"><stop offset="0" stop-color="#1A2438"/><stop offset="1" stop-color="#03050A"/></radialGradient>
+              <linearGradient id="c9b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F2F7FF"/><stop offset="0.45" stop-color="#93A7C4"/><stop offset="1" stop-color="#DCE7F7"/></linearGradient>
+              <radialGradient id="c9c" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#DDEBFF" stop-opacity="0.9"/><stop offset="1" stop-color="#DDEBFF" stop-opacity="0"/></radialGradient>
+            </defs>
+            <rect width="640" height="360" fill="url(#c9a)"/>
+            <g fill="#DCE7F7" opacity="0.55"><circle cx="90" cy="70" r="1.3"/><circle cx="200" cy="40" r="1"/><circle cx="520" cy="60" r="1.4"/><circle cx="580" cy="150" r="1"/><circle cx="60" cy="200" r="1"/><circle cx="470" cy="300" r="1.2"/><circle cx="150" cy="290" r="1"/></g>
+            <circle cx="320" cy="178" r="86" fill="url(#c9c)"/>
+            <g transform="rotate(-14 320 178)" fill="none" stroke="url(#c9b)">
+              <ellipse cx="320" cy="178" rx="176" ry="64" stroke-width="22" stroke-opacity="0.9"/>
+              <ellipse cx="320" cy="178" rx="146" ry="50" stroke-width="8" stroke-opacity="0.55"/>
+              <ellipse cx="320" cy="178" rx="112" ry="36" stroke-width="3" stroke-opacity="0.4"/>
+            </g>
+            <circle cx="320" cy="178" r="20" fill="#F4F9FF"/>
+            <text x="320" y="306" font-size="40" text-anchor="middle" fill="#EAF2FF" letter-spacing="6">命环</text>
+            <text x="320" y="332" font-size="11" text-anchor="middle" letter-spacing="10" fill="#9FB4CE">FATES HALO</text>
+          </svg>
+          <span class="lv-dur">00:15</span>
+        </span>
+        <span class="lv-meta">
+          <span class="lv-title">命环</span>
+          <span class="lv-author">
+            <span class="lv-avatar" aria-hidden="true" style="background:linear-gradient(135deg,#6B7E99,#0D131C)">F</span>
+            <span class="lv-author-name">FATES HALO</span>
+            <svg class="icon lv-dots" aria-hidden="true"><use href="#i-dots-three"/></svg>
+          </span>
+        </span>
+      </button>
+
+      <button class="lv-card" type="button" data-cat="anime theater life" data-title="云上仙班" data-author="阿乐" aria-label="云上仙班，作者 阿乐，打开作品详情">
+        <span class="lv-cover">
+          <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="c10a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22364A"/><stop offset="0.45" stop-color="#7A93A4"/><stop offset="0.72" stop-color="#DCC9AE"/><stop offset="1" stop-color="#EFE2CC"/></linearGradient>
+              <radialGradient id="c10b" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFF3D8" stop-opacity="0.95"/><stop offset="1" stop-color="#FFD9A0" stop-opacity="0"/></radialGradient>
+            </defs>
+            <rect width="640" height="360" fill="url(#c10a)"/>
+            <circle cx="486" cy="118" r="86" fill="url(#c10b)"/>
+            <circle cx="486" cy="118" r="30" fill="#FFF6E2"/>
+            <path d="M120 330 C 180 250 240 236 300 250 C 340 259 380 300 400 330 Z" fill="#243240"/>
+            <g fill="#1C2832">
+              <path d="M232 252 C 244 246 252 238 260 228 L340 228 C 348 238 356 246 368 252 Z"/>
+              <path d="M258 228 L342 228 C 348 224 350 220 350 214 L250 214 C 250 220 252 224 258 228 Z"/>
+              <path d="M298 214 L302 200 L306 214 Z"/>
+              <path d="M258 256 L270 256 L270 300 L258 300 Z"/>
+              <path d="M330 256 L342 256 L342 300 L330 300 Z"/>
+              <path d="M300 242 L304 242 L304 300 L300 300 Z" opacity="0.5"/>
+            </g>
+            <g stroke="#F4EBDD" stroke-linecap="round" fill="none" opacity="0.9">
+              <path d="M400 128 q 14 -14 28 -4" stroke-width="2"/>
+              <path d="M418 110 q 12 -12 24 -3" stroke-width="1.6" opacity="0.7"/>
+            </g>
+            <g fill="#F6EEDF">
+              <path d="M0 320 C 120 292 220 306 320 296 C 420 286 520 300 640 284 L640 360 L0 360 Z" opacity="0.55"/>
+              <path d="M0 340 C 140 316 260 328 360 320 C 460 312 560 324 640 314 L640 360 L0 360 Z" opacity="0.8"/>
+            </g>
+            <text x="60" y="92" font-size="30" fill="#F6EEDF">云</text>
+            <text x="60" y="130" font-size="30" fill="#F6EEDF">上</text>
+            <text x="60" y="168" font-size="30" fill="#F6EEDF">仙</text>
+            <text x="60" y="206" font-size="30" fill="#F6EEDF">班</text>
+            <text x="46" y="330" font-size="11" letter-spacing="4" fill="#F2E7D2" opacity="0.85">阿乐 · 云海楼阁与一只鹤</text>
+          </svg>
+          <span class="lv-dur">00:15</span>
+        </span>
+        <span class="lv-meta">
+          <span class="lv-title">云上仙班</span>
+          <span class="lv-author">
+            <span class="lv-avatar" aria-hidden="true" style="background:linear-gradient(135deg,#7E9AA8,#243440)">阿</span>
+            <span class="lv-author-name">阿乐</span>
+            <svg class="icon lv-dots" aria-hidden="true"><use href="#i-dots-three"/></svg>
+          </span>
+        </span>
+      </button>
+
+      <button class="lv-card" type="button" data-cat="anime hack life" data-title="外星人来的那一天" data-author="南栀" aria-label="外星人来的那一天，作者 南栀，打开作品详情">
+        <span class="lv-cover">
+          <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="c11a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EADDBE"/><stop offset="1" stop-color="#D9C79F"/></linearGradient>
+              <linearGradient id="c11b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0F2530"/><stop offset="1" stop-color="#254A52"/></linearGradient>
+              <linearGradient id="c11c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF0C4" stop-opacity="0.55"/><stop offset="1" stop-color="#FFF0C4" stop-opacity="0"/></linearGradient>
+            </defs>
+            <rect width="640" height="360" fill="url(#c11a)"/>
+            <rect x="14" y="14" width="612" height="332" fill="none" stroke="#23201A" stroke-width="2"/>
+            <circle cx="430" cy="150" r="94" fill="url(#c11b)"/>
+            <circle cx="430" cy="150" r="94" fill="none" stroke="#23201A" stroke-width="2"/>
+            <g fill="#EADDBE"><circle cx="392" cy="108" r="1.6"/><circle cx="470" cy="96" r="1.2"/><circle cx="500" cy="170" r="1.4"/><circle cx="380" cy="168" r="1"/></g>
+            <path d="M430 118 L430 150" stroke="#7FA88F" stroke-width="2" stroke-opacity="0.5"/>
+            <path d="M400 118 L460 118 L500 300 L360 300 Z" fill="url(#c11c)"/>
+            <ellipse cx="430" cy="112" rx="22" ry="7" fill="#9FB8A8"/>
+            <path d="M414 110 a16 16 0 0 1 32 0 Z" fill="#C7D8CB"/>
+            <rect x="96" y="238" width="330" height="34" rx="12" fill="#D4664E"/>
+            <rect x="96" y="252" width="330" height="72" rx="12" fill="#C4553F"/>
+            <circle cx="160" cy="222" r="17" fill="#2E5A54"/>
+            <rect x="142" y="234" width="36" height="30" fill="#2E5A54" opacity="0.9"/>
+            <circle cx="252" cy="218" r="17" fill="#D8A24A"/>
+            <rect x="234" y="230" width="36" height="34" fill="#D8A24A" opacity="0.9"/>
+            <circle cx="344" cy="222" r="17" fill="#6B4A7A"/>
+            <rect x="326" y="234" width="36" height="30" fill="#6B4A7A" opacity="0.9"/>
+            <text x="44" y="86" font-size="28" fill="#23201A">外星人来的那一天</text>
+            <text x="46" y="108" font-size="10" letter-spacing="4" fill="#5E5442">THE DAY THE VISITORS CAME</text>
+            <text x="44" y="322" font-size="10" letter-spacing="3" fill="#5E5442">南栀 · 复古套色海报</text>
+          </svg>
+          <span class="lv-dur">00:15</span>
+        </span>
+        <span class="lv-meta">
+          <span class="lv-title">外星人来的那一天</span>
+          <span class="lv-author">
+            <span class="lv-avatar" aria-hidden="true" style="background:linear-gradient(135deg,#4E7A70,#14282A)">南</span>
+            <span class="lv-author-name">南栀</span>
+            <svg class="icon lv-dots" aria-hidden="true"><use href="#i-dots-three"/></svg>
+          </span>
+        </span>
+      </button>
+
+      <button class="lv-card" type="button" data-cat="ad theater teach" data-title="星海之眼" data-author="岚" aria-label="星海之眼，作者 岚，打开作品详情">
+        <span class="lv-cover">
+          <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="c12a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A1420"/><stop offset="0.4" stop-color="#7A2E2E"/><stop offset="0.62" stop-color="#D2703F"/><stop offset="0.8" stop-color="#E9A25C"/><stop offset="1" stop-color="#B9703C"/></linearGradient>
+              <radialGradient id="c12b" cx="0.5" cy="0.55" r="0.5"><stop offset="0" stop-color="#FFE9C4" stop-opacity="0.75"/><stop offset="1" stop-color="#FFB877" stop-opacity="0"/></radialGradient>
+            </defs>
+            <rect width="640" height="360" fill="url(#c12a)"/>
+            <circle cx="330" cy="196" r="130" fill="url(#c12b)"/>
+            <path d="M0 300 C 110 258 190 290 290 272 C 390 254 500 292 640 268 L640 360 L0 360 Z" fill="#4A2024"/>
+            <path d="M0 330 C 120 302 240 330 360 310 C 470 292 560 320 640 306 L640 360 L0 360 Z" fill="#2A1214"/>
+            <path d="M212 196 Q 330 116 448 196 Q 330 276 212 196 Z" fill="#F6E3C8" opacity="0.94"/>
+            <circle cx="330" cy="196" r="36" fill="#6B3524"/>
+            <circle cx="330" cy="196" r="15" fill="#150909"/>
+            <circle cx="344" cy="184" r="6" fill="#FFE9C4"/>
+            <rect x="0" y="300" width="640" height="60" fill="#120A0A" opacity="0.28"/>
+            <text x="320" y="330" font-size="15" text-anchor="middle" fill="#FFF6E8" letter-spacing="1">在星海尽头，我们看见彼此。</text>
+            <text x="46" y="84" font-size="16" letter-spacing="6" fill="#F6DFC4">星海之眼</text>
+            <text x="46" y="106" font-size="10" letter-spacing="5" fill="#E2B488">THE EYES IN THE STAR SEA</text>
+          </svg>
+          <span class="lv-dur">00:15</span>
+        </span>
+        <span class="lv-meta">
+          <span class="lv-title">星海之眼</span>
+          <span class="lv-author">
+            <span class="lv-avatar" aria-hidden="true" style="background:linear-gradient(135deg,#C0703E,#3A1A12)">岚</span>
+            <span class="lv-author-name">岚</span>
+            <svg class="icon lv-dots" aria-hidden="true"><use href="#i-dots-three"/></svg>
+          </span>
+        </span>
+      </button>
+    </div>
+
+    <div class="lv-empty" id="lvEmpty" hidden>
+      <span class="lv-empty-orb"><svg class="icon" aria-hidden="true"><use href="#i-magnifying-glass"/></svg></span>
+      <p class="lv-empty-t" id="lvEmptyText">没有匹配的创作。</p>
+      <button class="btn btn-ghost btn-sm" id="lvClear" type="button">清除筛选</button>
+    </div>
+  </main>
+
+  <footer class="lv-foot">
+    <span>LibTV · 用 AI 把想象拍成片子</span>
+    <span>© 2026 LibTV 创作社区 · 作品版权归原作者所有</span>
+  </footer>
+</div>
+
+<div class="lv-navscrim" id="lvNavScrim" aria-hidden="true"></div>
+<div class="lv-scrim" id="lvScrim" aria-hidden="true"></div>
+
+<aside class="lv-drawer" id="lvDrawer" role="dialog" aria-modal="true" aria-labelledby="dwTitle" aria-hidden="true">
+  <div class="dw-top">
+    <span class="dw-top-label">创作精选 · 模板详情</span>
+    <button class="dw-close" id="dwClose" type="button" aria-label="关闭详情">
+      <svg class="icon" aria-hidden="true"><use href="#i-x"/></svg>
+    </button>
+  </div>
+  <div class="dw-scroll">
+    <div class="dw-hero" id="dwHero" aria-hidden="true"></div>
+    <h2 class="dw-title" id="dwTitle">作品标题</h2>
+    <div class="dw-byline">
+      <span class="lv-avatar" id="dwAvatar" aria-hidden="true">L</span>
+      <span class="dw-author" id="dwAuthor">作者</span>
+      <span aria-hidden="true">·</span>
+      <span>2026-12-06 发布</span>
+    </div>
+    <div class="dw-tags" id="dwTags"></div>
+    <div class="dw-facts">
+      <div class="dw-fact"><span class="dw-fact-k">时长</span><span class="dw-fact-v mono">00:15</span></div>
+      <div class="dw-fact"><span class="dw-fact-k">画幅</span><span class="dw-fact-v">1080p · 16:9</span></div>
+      <div class="dw-fact"><span class="dw-fact-k">生成消耗</span><span class="dw-fact-v tnum">10 积分</span></div>
+    </div>
+    <p class="dw-status status ok">
+      <svg class="icon" aria-hidden="true"><use href="#i-check-circle"/></svg>已通过 · 合规校验
+    </p>
+    <div class="dw-actions">
+      <button class="btn btn-brand dw-use" id="dwUse" type="button">使用此模板</button>
+      <button class="btn btn-ghost dw-fav" id="dwFav" type="button" aria-pressed="false">
+        <svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg><span id="dwFavText">收藏</span>
+      </button>
+    </div>
+
+    <button class="dw-ai-entry" id="dwAiStart" type="button">
+      <svg class="icon" aria-hidden="true"><use href="#i-sparkle"/></svg>
+      AI 生成同款
+      <span class="dw-ai-entry-hint">1 次生成 · 10 积分</span>
+    </button>
+
+    <section class="dw-ai" id="dwAiPanel" hidden aria-labelledby="aiHead">
+      <div class="dw-ai-head">
+        <h3 class="dw-ai-title" id="aiHead"><svg class="icon" aria-hidden="true"><use href="#i-sparkle"/></svg>AI 生成同款</h3>
+        <span class="dw-ai-hint">按模板抽取镜头与角色</span>
+      </div>
+      <ol class="dw-stages" id="dwStages">
+        <li class="dw-stage" data-state="wait"><span class="dw-stage-dot"></span>解析模板</li>
+        <li class="dw-stage" data-state="wait"><span class="dw-stage-dot"></span>匹配素材</li>
+        <li class="dw-stage" data-state="wait"><span class="dw-stage-dot"></span>合成预览</li>
+      </ol>
+      <div class="dw-out" id="dwOut" aria-live="polite">
+        <p class="dw-out-idle" id="dwOutIdle">准备生成 3 条 15 秒横版候选。</p>
+      </div>
+      <div class="dw-ai-foot">
+        <button class="btn btn-ghost btn-sm" id="dwStop" type="button" hidden>
+          <svg class="icon" aria-hidden="true"><use href="#i-stop"/></svg>停止
+        </button>
+        <button class="btn btn-ghost btn-sm" id="dwRegen" type="button" hidden>
+          <svg class="icon" aria-hidden="true"><use href="#i-arrow-clockwise"/></svg>重新生成
+        </button>
+        <span class="dw-ai-cost">预计 10 积分</span>
+      </div>
+      <p class="dw-disclaimer">本内容由 AI 辅助生成，仅供营销素材参考，不构成任何投资建议。市场有风险，投资需谨慎。</p>
+    </section>
+  </div>
+  <div class="dw-toast" id="dwToast" role="status" aria-live="polite"></div>
+</aside>
+
+<script>
+(function () {
+  'use strict';
+
+  var root = document.documentElement;
+  var CAT = {
+    all: '全部', hot: '全网爆款', canvas: '精选画布', ad: '商业广告', teach: '教学教程',
+    film: '专业影视', anime: '动漫游戏', life: '教育生活',
+    hack: 'LibTV「首届手机 AI 黑客松」', theater: '王者无界剧场计划'
+  };
+
+  /* ---------- 主题 ---------- */
+  var themeBtn = document.getElementById('themeToggle');
+  function syncTheme() {
+    var dark = root.getAttribute('data-theme') === 'dark';
+    themeBtn.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    themeBtn.setAttribute('aria-label', dark ? '切换浅色模式' : '切换深色模式');
+  }
+  themeBtn.addEventListener('click', function () {
+    root.setAttribute('data-theme', root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+    syncTheme();
+  });
+  syncTheme();
+
+  /* ---------- 移动端侧栏 ---------- */
+  var navBtn = document.getElementById('lvMenu');
+  var navScrim = document.getElementById('lvNavScrim');
+  function setNav(open) {
+    document.body.classList.toggle('nav-open', open);
+    navBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navScrim.classList.toggle('on', open);
+  }
+  navBtn.addEventListener('click', function () {
+    setNav(!document.body.classList.contains('nav-open'));
+  });
+  navScrim.addEventListener('click', function () { setNav(false); });
+  document.getElementById('lvNavClose').addEventListener('click', function () { setNav(false); });
+  Array.prototype.forEach.call(document.querySelectorAll('.lv-item'), function (item) {
+    item.addEventListener('click', function () {
+      if (document.body.classList.contains('nav-open')) setNav(false);
+    });
+  });
+
+  /* ---------- 筛选与搜索 ---------- */
+  var grid = document.getElementById('lvGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.lv-card'));
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.lv-tab'));
+  var search = document.getElementById('lvSearch');
+  var empty = document.getElementById('lvEmpty');
+  var emptyText = document.getElementById('lvEmptyText');
+  var clearBtn = document.getElementById('lvClear');
+  var state = { cat: 'all', q: '' };
+
+  function isMatch(card) {
+    var cats = (card.getAttribute('data-cat') || '').split(/\s+/);
+    if (state.cat !== 'all' && cats.indexOf(state.cat) < 0) return false;
+    if (!state.q) return true;
+    var hay = (card.getAttribute('data-title') + ' ' + card.getAttribute('data-author')).toLowerCase();
+    return hay.indexOf(state.q) >= 0;
+  }
+
+  function applyFilter(animate) {
+    var shown = 0;
+    cards.forEach(function (card) {
+      var on = isMatch(card);
+      if (on) {
+        shown++;
+        if (card.hidden) {
+          card.hidden = false;
+          if (animate) {
+            card.classList.remove('lv-in');
+            void card.offsetWidth;
+            card.classList.add('lv-in');
+          }
+        }
+      } else {
+        card.hidden = true;
+        card.classList.remove('lv-in');
+      }
+    });
+    grid.hidden = shown === 0;
+    empty.hidden = shown > 0;
+    var label = CAT[state.cat] || '全部';
+    if (shown === 0 && state.q) {
+      emptyText.textContent = '没有找到与「' + search.value.trim() + '」相关的创作，换个词试试。';
+    } else if (shown === 0) {
+      emptyText.textContent = '「' + label + '」暂时没有新作品，换个分类看看。';
+    }
+  }
+
+  function selectTab(index, focus) {
+    tabs.forEach(function (tab, i) {
+      var on = i === index;
+      tab.setAttribute('aria-selected', on ? 'true' : 'false');
+      tab.tabIndex = on ? 0 : -1;
+    });
+    state.cat = tabs[index].getAttribute('data-cat');
+    grid.setAttribute('aria-labelledby', tabs[index].id || '');
+    if (focus) tabs[index].focus();
+    applyFilter(true);
+  }
+
+  tabs.forEach(function (tab, i) {
+    tab.addEventListener('click', function () { selectTab(i, false); });
+    tab.addEventListener('keydown', function (e) {
+      var n = i;
+      if (e.key === 'ArrowRight') n = (i + 1) % tabs.length;
+      else if (e.key === 'ArrowLeft') n = (i - 1 + tabs.length) % tabs.length;
+      else if (e.key === 'Home') n = 0;
+      else if (e.key === 'End') n = tabs.length - 1;
+      else return;
+      e.preventDefault();
+      selectTab(n, true);
+    });
+  });
+
+  search.addEventListener('input', function () {
+    state.q = search.value.trim().toLowerCase();
+    applyFilter(true);
+  });
+
+  clearBtn.addEventListener('click', function () {
+    search.value = '';
+    state.q = '';
+    selectTab(0, false);
+    search.focus();
+  });
+
+  applyFilter(false);
+
+  /* ---------- 抽屉 ---------- */
+  var drawer = document.getElementById('lvDrawer');
+  var scrim = document.getElementById('lvScrim');
+  var dwClose = document.getElementById('dwClose');
+  var dwHero = document.getElementById('dwHero');
+  var dwTitle = document.getElementById('dwTitle');
+  var dwAuthor = document.getElementById('dwAuthor');
+  var dwAvatar = document.getElementById('dwAvatar');
+  var dwTags = document.getElementById('dwTags');
+  var dwFav = document.getElementById('dwFav');
+  var dwFavText = document.getElementById('dwFavText');
+  var dwUse = document.getElementById('dwUse');
+  var dwToast = document.getElementById('dwToast');
+  var lastFocus = null;
+  var toastTimer = null;
+  var useTimer = null;
+
+  function stampSvg(raw) {
+    var ids = [];
+    var re = /\sid="([^"]+)"/g;
+    var m;
+    while ((m = re.exec(raw)) !== null) ids.push(m[1]);
+    var out = raw;
+    ids.forEach(function (id) {
+      out = out.split('id="' + id + '"').join('id="' + id + '-d"');
+      out = out.split('url(#' + id + ')').join('url(#' + id + '-d)');
+    });
+    return out;
+  }
+
+  function showToast(msg) {
+    dwToast.textContent = msg;
+    dwToast.classList.add('on');
+    if (toastTimer) window.clearTimeout(toastTimer);
+    toastTimer = window.setTimeout(hideToast, 2600);
+  }
+  function hideToast() {
+    if (toastTimer) { window.clearTimeout(toastTimer); toastTimer = null; }
+    dwToast.classList.remove('on');
+  }
+
+  function openDrawer(card) {
+    lastFocus = card;
+    var title = card.getAttribute('data-title');
+    var author = card.getAttribute('data-author');
+    var cats = (card.getAttribute('data-cat') || '').split(/\s+/);
+    var avatar = card.querySelector('.lv-avatar');
+
+    dwTitle.textContent = title;
+    dwAuthor.textContent = author;
+    dwAvatar.textContent = author.charAt(0);
+    if (avatar) dwAvatar.setAttribute('style', avatar.getAttribute('style'));
+    dwTags.innerHTML = cats.map(function (key) {
+      return '<span class="chip neutral">' + (CAT[key] || key) + '</span>';
+    }).join('');
+    dwHero.innerHTML = stampSvg(card.querySelector('.lv-cover svg').outerHTML);
+
+    dwFav.setAttribute('aria-pressed', 'false');
+    dwFavText.textContent = '收藏';
+    dwUse.textContent = '使用此模板';
+    resetAI(title);
+
+    setNav(false);
+    drawer.classList.add('on');
+    drawer.setAttribute('aria-hidden', 'false');
+    scrim.classList.add('on');
+    document.body.classList.add('lv-locked');
+    window.setTimeout(function () { dwClose.focus(); }, 40);
+  }
+
+  function closeDrawer() {
+    if (!drawer.classList.contains('on')) return;
+    stopAI();
+    if (useTimer) { window.clearTimeout(useTimer); useTimer = null; }
+    hideToast();
+    drawer.classList.remove('on');
+    drawer.setAttribute('aria-hidden', 'true');
+    scrim.classList.remove('on');
+    document.body.classList.remove('lv-locked');
+    if (lastFocus) { lastFocus.focus(); lastFocus = null; }
+  }
+
+  cards.forEach(function (card) {
+    card.addEventListener('click', function () { openDrawer(card); });
+  });
+  dwClose.addEventListener('click', closeDrawer);
+  scrim.addEventListener('click', closeDrawer);
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    if (drawer.classList.contains('on')) { closeDrawer(); return; }
+    if (document.body.classList.contains('nav-open')) setNav(false);
+  });
+
+  drawer.addEventListener('keydown', function (e) {
+    if (e.key !== 'Tab') return;
+    var nodes = drawer.querySelectorAll('button:not([disabled]), a[href], [tabindex]:not([tabindex="-1"])');
+    var list = [];
+    for (var i = 0; i < nodes.length; i++) {
+      if (!nodes[i].hidden && nodes[i].getClientRects().length) list.push(nodes[i]);
+    }
+    if (!list.length) return;
+    var first = list[0];
+    var last = list[list.length - 1];
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+  });
+
+  dwFav.addEventListener('click', function () {
+    var on = dwFav.getAttribute('aria-pressed') === 'true';
+    dwFav.setAttribute('aria-pressed', on ? 'false' : 'true');
+    dwFavText.textContent = on ? '收藏' : '已收藏';
+  });
+
+  dwUse.addEventListener('click', function () {
+    dwUse.textContent = '已应用模板';
+    showToast('模板已加入「我的项目」，可在创作台继续改镜头');
+    if (useTimer) window.clearTimeout(useTimer);
+    useTimer = window.setTimeout(function () { dwUse.textContent = '使用此模板'; }, 2400);
+  });
+
+  /* ---------- AI 生成同款 ---------- */
+  var aiStart = document.getElementById('dwAiStart');
+  var aiPanel = document.getElementById('dwAiPanel');
+  var aiOut = document.getElementById('dwOut');
+  var aiIdle = document.getElementById('dwOutIdle');
+  var aiStop = document.getElementById('dwStop');
+  var aiRegen = document.getElementById('dwRegen');
+  var stages = Array.prototype.slice.call(document.querySelectorAll('.dw-stage'));
+  var timers = [];
+  var aiState = 'idle';
+  var aiRun = 0;
+
+  function later(fn, ms) {
+    timers.push(window.setTimeout(fn, ms));
+  }
+  function clearTimers() {
+    timers.forEach(function (id) { window.clearTimeout(id); });
+    timers = [];
+  }
+  function setStage(i, s) { stages[i].setAttribute('data-state', s); }
+
+  function resetAI(title) {
+    aiRun++;
+    clearTimers();
+    aiState = 'idle';
+    stages.forEach(function (el) { el.setAttribute('data-state', 'wait'); });
+    aiOut.innerHTML = '';
+    aiOut.appendChild(aiIdle);
+    aiIdle.textContent = '将按《' + title + '》的构图、光位与运镜，生成 3 条 15 秒横版候选。';
+    aiPanel.hidden = true;
+    aiStart.hidden = false;
+    aiStop.hidden = true;
+    aiRegen.hidden = true;
+  }
+
+  function lines() {
+    return [
+      '方案 A · 逆光推轨：沿用封面主光位，4 秒推近，收在人物近景',
+      '方案 B · 跳切三镜：保留原片色彩，8 秒完成三段转场',
+      '方案 C · 固定长镜：大面积留白，字幕压在下方安全区'
+    ];
+  }
+
+  function typeLine(el, text, done) {
+    var i = 0;
+    (function step() {
+      if (aiState !== 'streaming') return;
+      el.textContent = text.slice(0, i);
+      if (i >= text.length) { done(); return; }
+      i++;
+      later(step, 22);
+    })();
+  }
+
+  function streamLines() {
+    var list = lines();
+    var i = 0;
+    function next() {
+      if (aiState !== 'streaming') return;
+      if (i >= list.length) { finishAI(); return; }
+      var row = document.createElement('div');
+      row.className = 'dw-line';
+      var idx = document.createElement('span');
+      idx.className = 'idx';
+      idx.textContent = '0' + (i + 1);
+      var txt = document.createElement('span');
+      txt.className = 'txt';
+      row.appendChild(idx);
+      row.appendChild(txt);
+      aiOut.appendChild(row);
+      var cur = i;
+      i++;
+      typeLine(txt, list[cur], function () { later(next, 180); });
+    }
+    next();
+  }
+
+  function startAI() {
+    aiRun++;
+    var run = aiRun;
+    clearTimers();
+    aiState = 'streaming';
+    aiPanel.hidden = false;
+    aiStop.hidden = false;
+    aiRegen.hidden = true;
+    stages.forEach(function (el) { el.setAttribute('data-state', 'wait'); });
+    aiOut.innerHTML = '';
+    aiPanel.scrollIntoView({ block: 'start' });
+    later(function () { if (run === aiRun) setStage(0, 'run'); }, 60);
+    later(function () { if (run === aiRun) { setStage(0, 'done'); setStage(1, 'run'); } }, 700);
+    later(function () { if (run === aiRun) { setStage(1, 'done'); setStage(2, 'run'); } }, 1350);
+    later(function () {
+      if (run !== aiRun) return;
+      setStage(2, 'done');
+      streamLines();
+    }, 2000);
+  }
+
+  function finishAI() {
+    aiState = 'done';
+    stages.forEach(function (el) { el.setAttribute('data-state', 'done'); });
+    aiStop.hidden = true;
+    aiRegen.hidden = false;
+    window.setTimeout(revealAI, 40);
+  }
+
+  function revealAI() {
+    if (aiRegen.hidden) return;
+    aiRegen.scrollIntoView({ block: 'nearest' });
+  }
+
+  function stopAI() {
+    aiRun++;
+    clearTimers();
+    if (aiState !== 'streaming') return;
+    aiState = 'stopped';
+    stages.forEach(function (el) {
+      if (el.getAttribute('data-state') === 'run') el.setAttribute('data-state', 'wait');
+    });
+    aiStop.hidden = true;
+    aiRegen.hidden = false;
+    var note = document.createElement('p');
+    note.className = 'dw-note';
+    note.textContent = '已停止 · 保留已生成片段，可重新生成。';
+    aiOut.appendChild(note);
+    window.setTimeout(revealAI, 40);
+  }
+
+  aiStart.addEventListener('click', function () {
+    aiStart.hidden = true;
+    startAI();
+  });
+  aiStop.addEventListener('click', stopAI);
+  aiRegen.addEventListener('click', startAI);
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && aiState === 'streaming') stopAI();
+  });
+})();
+</script>
+</body>
+</html>
